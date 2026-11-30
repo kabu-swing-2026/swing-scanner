@@ -2125,18 +2125,143 @@
   "fetched": "2026-11-27"
  },
  "8876.T": {
-  "marketCap": 363098996736,
-  "trailingPE": 17.981474,
-  "forwardPE": 16.697886,
-  "priceToBook": 4.503333,
-  "dividendYield": 1.44,
+  "marketCap": 363702386688,
+  "trailingPE": 18.011354,
+  "forwardPE": 16.725634,
+  "priceToBook": 4.510817,
+  "dividendYield": 1.43,
   "returnOnEquity": 0.26986998,
   "revenueGrowth": 0.063,
   "operatingMargins": 0.17972,
   "fullTimeEmployees": 3451,
   "website": "https://www.relo.jp",
   "longBusinessSummary": "Relo Group, Inc. provides property management services in Japan. The company is involved in the leased corporate housing management business, including consulting on dormitories and corporate housing, unattended house management services, rental brokerage, and other real estate services. It also offers global relocation support services, such as consulting and training regarding overseas transfers and business trips, support for the acceptance of foreign employees, and services related to overseas transfer regulations and compensation; solutions for HR activities; research, sales, and consulting on various indices; and serviced apartment operation and management. In addition, the company provides consulting of fringe benefit and customer treatment, immediate living assistance, outsourcing, and travel services, as well as consulting for insurance. Further, it operates resorts, hotels, vacation homes, lodging facilities, and rental meeting rooms. The company was formerly known as Relo Holdings, Inc. and changed its name to Relo Group, Inc. in July 2016. Relo Group, Inc. was incorporated in 1967 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "リログループ",
+   "extract": "株式会社リログループ は、リロケーションによる留守宅管理や、企業の福利厚生運営代行等を行う会社を傘下とする持株会社である。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%AD%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97"
+  },
+  "fetched": "2026-11-30"
+ },
+ "3774.T": {
+  "marketCap": 666980712448,
+  "trailingPE": 26.83989,
+  "forwardPE": 26.282679,
+  "priceToBook": 3.9238768,
+  "dividendYield": 1.15,
+  "returnOnEquity": 0.15642999,
+  "revenueGrowth": 0.325,
+  "operatingMargins": 0.09142,
+  "fullTimeEmployees": 5533,
+  "website": "https://www.iij.ad.jp",
+  "longBusinessSummary": "Internet Initiative Japan Inc. provides Internet connectivity, WAN, outsourcing, and systems integration services in Japan. The company offers mobile communication and remote access/telework services; WAN/network services, including SDN, multi-cloud network, closed connection, internet VPN, SEIL, remote access, wireless LAN, and GIGA-school; leased line and broadband services; IIJ DNS platform, and domain registration services; account management; IIJ access ID management, and IIJ IPv6 fiber access services; and security solutions for IIJ managed firewall, DDoS protection, and managed IPS/IDS services. It also provides cloud solutions, such as HaaS/IaaS, cloud platform and storage, monitoring/operation, virtual desktop, Paas/Saas, solution for Microsoft and AWS, IoT/M2M, ID management and authentication, network, global, mobile, license, and specialized solutions; integrated, network, mail, and web security, endpoint, security assessment/consulting, web and mail hosting, online storage, content delivery/CDN/CMS, and system integration; IoT services and solutions for industrial, agriculture, energy, and IoT-oriented mobile communication; industry-specific solution; content delivery; and global/privacy products. In addition, the company offers IIJ PC deployment support, IIJ EMM utilization support, IIJ DWP device supply, and IIK flex resilience service; IT outsourcing, IIJ consulting, cognitive factory, network solutions, IIJ PaaS solution, human resources assessment, talent find and growth, security audit, malware analysis, content management, identity and access management, DataVisualization, cloud integration solution, Microsoft 365 transition support solution, and EMM utilization support; and data center services. The company was incorporated in 1992 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "インターネットイニシアティブ",
+   "extract": "株式会社インターネットイニシアティブ は、東京都千代田区に本社を置く日本の電気通信事業者である。東京証券取引所プライム市場に上場しておりJPX日経インデックス400の構成銘柄の一つである。外資 に続き、商用サービスを開始したインターネットサービスプロバイダ（ISP）であり、インターネット接続、仮想移動体通信事業者（MVNO）、システム・インテグレーション、アウトソーシングなど法人向けが主要事業である。ISP事業者に対する、ISP事業のOEM・移動体通信事業者（MNO）とのL2接続による仮想移動体サービス提供者（MV…",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88%E3%82%A4%E3%83%8B%E3%82%B7%E3%82%A2%E3%83%86%E3%82%A3%E3%83%96"
+  },
+  "fetched": "2026-11-30"
+ },
+ "6592.T": {
+  "marketCap": 412875423744,
+  "trailingPE": 16.665092,
+  "forwardPE": 13.429484,
+  "priceToBook": 1.2693952,
+  "dividendYield": 4.03,
+  "returnOnEquity": 0.08372,
+  "revenueGrowth": 0.181,
+  "operatingMargins": 0.12304,
+  "fullTimeEmployees": 760,
+  "website": "https://www.mabuchi-motor.co.jp",
+  "longBusinessSummary": "Mabuchi Motor Co., Ltd. manufacture and sale of small motors in Japan, Europe, and North America, and internationally. It offers small electric motors for use in automotive appliances, light electric vehicles, precision and office equipment, home appliances, power tools, and medical products. Mabuchi Motor Co., Ltd. was incorporated in 1926 and is headquartered in Matsudo, Japan.",
+  "wiki": {
+   "title": "マブチモーター",
+   "extract": "マブチモーター株式会社は、千葉県松戸市に本社を置く、小型モーターを製造販売する電気機器メーカーである。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%96%E3%83%81%E3%83%A2%E3%83%BC%E3%82%BF%E3%83%BC"
+  },
+  "fetched": "2026-11-30"
+ },
+ "3401.T": {
+  "marketCap": 335073017856,
+  "trailingPE": 17.313448,
+  "forwardPE": 4.8284783,
+  "priceToBook": 0.799466,
+  "dividendYield": 2.96,
+  "returnOnEquity": 0.047670003,
+  "revenueGrowth": 0.047,
+  "operatingMargins": 0.06525,
+  "fullTimeEmployees": 15689,
+  "website": "https://www.teijin.com",
+  "longBusinessSummary": "Teijin Limited engages in the fibers, films and sheets, composites, healthcare, and IT businesses in Japan and internationally. The company provides aramid fibers; glass and carbon fibers, composite materials, infusion resins, adhesives, fillers and resin films, and oxidized PAN fibers; polycarbonate sheets and films; high-density polyethylene porous films and materials; and microporous films. It also offers PC resins, polyphenylene sulfide resins, molded parts, flame retardant, and additives; lightweight glass and carbon fiber reinforced composites for automotive applications; and polytrimethylene telephthalate products, artificial leather materials, polyester nanofibers, and recycled polyester fibers. In addition, the company provides pharmaceuticals for bone and joint, respiratory, cardiovascular and metabolic, and other diseases; home oxygen therapy, non-invasive positive pressure ventilation, continuous positive airway pressure, respiratory support, and sleep disordered breathing related devices, as well as sonic accelerated fracture healing system and community-based integrated care system businesses. Further, the company provides implantable medical devices and regenerative medical products. Additionally, it develops and implements engineering solutions for various issues, such as environmental pollution, energy supply stability, and aging-related workforce population decline. Teijin Limited was incorporated in 1918 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "帝人",
+   "extract": "帝人株式会社 は、登記上の本店・大阪本社を大阪府大阪市北区中之島、東京本社を東京都千代田区霞が関に置く、日本の大手総合化学メーカー。帝人グループの中核企業であり、事業持株会社である。日経平均株価およびJPX日経インデックス400の構成銘柄の一つ。",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B8%9D%E4%BA%BA"
+  },
+  "fetched": "2026-11-30"
+ },
+ "2121.T": {
+  "marketCap": 262876168192,
+  "trailingPE": 11.984517,
+  "forwardPE": 20.788143,
+  "priceToBook": 1.3655196,
+  "dividendYield": 4.82,
+  "returnOnEquity": 0.1086,
+  "revenueGrowth": 0.356,
+  "operatingMargins": 0.14267,
+  "fullTimeEmployees": 2116,
+  "website": "https://mixi.co.jp",
+  "longBusinessSummary": "MIXI, Inc. engages in the sports, lifestyle, digital entertainment, and investment businesses in Japan. The company owns and operates TIPSTAR, a social networking service that offers tips, place bets, and watch live streams of Keirin and auto race; Fansta, a service for finding sports bars; Chariloto, a site to sell Keirin and auto race betting tickets; Chiba Jets Funabashi, a professional basketball team in the B.LEAGUE; F.C.Tokyo, a Japan professional football league club team; netkeiba.com, a horse racing media; Weekly Baseball Online, a baseball information site; and netkeirin that provides various content. It also provides mixi, a social networking service that offers space for communication; minimo, an app that provides discounts for beauty salons; FamilyAlbum, a family photo and video sharing app; Romi, an autonomous conversation robot; mixi2, a social network to share the moment and come together; and OKURU, a photo gift service. In addition, the company offers Monster Strike and Strike World, a hunting action RPG; Kotodaman, a world-battle RPG; MSonic!; MONSTORE, a monster strike online store; PROMARE, an animated movie; and Fight League: Gear Gadget Generator, an animated series. The company was formerly known as eMecury Co., Ltd. and changed its name to MIXI, Inc. in February 2006. MIXI, Inc. was founded in 1997 and is based in Shibuya, Japan.",
+  "wiki": {
+   "title": "MIXI",
+   "extract": "株式会社MIXI は、東京都渋谷区に本社を置く、日本のIT関連企業。コンピュータエンターテインメント協会・日本オンラインゲーム協会正会員。",
+   "url": "https://ja.wikipedia.org/wiki/MIXI"
+  },
+  "fetched": "2026-11-30"
+ },
+ "9533.T": {
+  "marketCap": 434020745216,
+  "trailingPE": 25.735754,
+  "forwardPE": 5.5478067,
+  "priceToBook": 0.8756972,
+  "dividendYield": 1.84,
+  "returnOnEquity": 0.03786,
+  "revenueGrowth": 0.128,
+  "operatingMargins": 0.01165,
+  "fullTimeEmployees": 6131,
+  "website": "https://www.tohogas.co.jp",
+  "longBusinessSummary": "Toho Gas Co., Ltd. engages in the gas, LPG and other energy, electric power, and other businesses in Japan and internationally. The company is involved in the extraction and trade of natural gas and other energy resources; sale of coke, tar products, petroleum products, paving materials, automobiles, daily necessities, food, and beverages; design, supervision, and construction of civil engineering, architectural, electrical, plumbing, and machinery installation works; and sale, leasing, and management of real estate. It also manufactures, transports, and sells high-pressure gases, including liquefied natural gas, liquefied petroleum gas, and liquefied carbon dioxide; gas appliances, air conditioning equipment, kitchen equipment, water supply and drainage equipment, and household electrical appliances; and methanol and plasticizers. In addition, the company engages in the design, manufacture, and sale of air pollution prevention equipment, water pollution prevention equipment, and waste treatment equipment for environmental conservation; soil regeneration treatment; production, sale, and rental of computer-related hardware and software; and sale and rental of crime prevention and disaster prevention equipment. Further, it provides information processing and provision services, communication services, and security services, as well as surveys, research, and consulting services. Additionally, the company is involved in the management of cooking classes, cultural classes, sports facilities, hot spring facilities, training facilities, rental conference rooms, and accommodation facilities; restaurant business and travel agency business; general leasing, finance, advertising, labor dispatch and truck transportation; and non-life insurance agency and life insurance solicitation businesses. Toho Gas Co., Ltd. was incorporated in 1922 and is headquartered in Nagoya, Japan.",
   "wiki": null,
-  "fetched": "2026-11-27"
+  "fetched": "2026-11-30"
+ },
+ "6809.T": {
+  "marketCap": 66586238976,
+  "trailingPE": 14.5358095,
+  "forwardPE": 27.128714,
+  "priceToBook": 1.1022203,
+  "dividendYield": 4.97,
+  "returnOnEquity": 0.084130004,
+  "revenueGrowth": 0.107,
+  "operatingMargins": 0.10465,
+  "fullTimeEmployees": 3083,
+  "website": "https://www.toa-global.com",
+  "longBusinessSummary": "TOA Corporation production and sale of public and broadcasting, communication, and other information transmission equipment in Japan. The company offers megaphones, PA systems, wireless systems, emergency/commercial broadcasting equipment, conference and meeting hall systems, video and audio systems for schools, wired microphones, speakers, maintenance systems, network-type content distribution terminals, and other audio equipment. It also provides video equipment, including network camera systems, town recorders, coaxial cable camera systems, and dummy cameras; network broadcasting and communication systems comprising IP audio, voice network equipment, and IP communication systems, as well as announcement creator, network-based content distribution terminal, and multilingual broadcasting services. In addition, the company offers disaster prevention, security, public address system, sound, and communication system solutions. Further, the company engages in the production, sale, rental, design, and installation of audio and visual equipment and other electrical and electronic devices; planning, production, and sale of audio and video software; telecommunications business; and rental and management of performance halls and studios, as well as planning and management of musical events. TOA Corporation was founded in 1934 and is headquartered in Kobe, Japan.",
+  "wiki": null,
+  "fetched": "2026-11-30"
+ },
+ "7921.T": {
+  "marketCap": 54677041152,
+  "trailingPE": 15.059727,
+  "forwardPE": null,
+  "priceToBook": 1.6406872,
+  "dividendYield": 13.32,
+  "returnOnEquity": 0.11404,
+  "revenueGrowth": 0.047,
+  "operatingMargins": 0.15325,
+  "fullTimeEmployees": 1284,
+  "website": "https://www.takara-company.co.jp",
+  "longBusinessSummary": "Takara & Company Ltd. operates disclosure-related businesses, and interpretation and translation businesses in Japan. It produces, consults, prints, and translates disclosure and IR-related materials. The company offers project proposal, design creation, proofreading, printing, electronic, and other services for statutory disclosure documents; and voluntary disclosure documents created for shareholders and investors. It is also involved in the provision of support services for general shareholders meetings; creation of examples; and provision of various information and seminars for persons in charge of disclosure, as well as for acquiring certifications. In addition, the company develops and offers automation tools; WizLaboBudget, a budget management support tool; support services for the preparation of listing application documents required for initial public offering companies and support for audit responses; and advisory services related to the creation of ESG and integrated reports that create corporate social value, as well as develops applications and systems, corporate sites, such as ER/SR tools. Further, it provides support services for the transition to IFRS disclosure; disclosure of corrections and settlement of accounts and early settlement of accounts; advisory services, such as M&A support and listing examinations services on the TOKYO PRO Market; translation services covering a range of fields, including translation of confidential information and IR materials related to M&A; localization services; and support for customers global business development. Additionally, the company develops and sells AI translation systems, and support in setting up the translation environment. Takara & Company Ltd. was founded in 1952 and is headquartered in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-11-30"
  }
 }
