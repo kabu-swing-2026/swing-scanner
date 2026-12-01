@@ -2250,18 +2250,132 @@
   "fetched": "2026-11-30"
  },
  "7921.T": {
-  "marketCap": 54677041152,
-  "trailingPE": 15.059727,
+  "marketCap": null,
+  "trailingPE": null,
   "forwardPE": null,
-  "priceToBook": 1.6406872,
-  "dividendYield": 13.32,
-  "returnOnEquity": 0.11404,
-  "revenueGrowth": 0.047,
-  "operatingMargins": 0.15325,
-  "fullTimeEmployees": 1284,
-  "website": "https://www.takara-company.co.jp",
-  "longBusinessSummary": "Takara & Company Ltd. operates disclosure-related businesses, and interpretation and translation businesses in Japan. It produces, consults, prints, and translates disclosure and IR-related materials. The company offers project proposal, design creation, proofreading, printing, electronic, and other services for statutory disclosure documents; and voluntary disclosure documents created for shareholders and investors. It is also involved in the provision of support services for general shareholders meetings; creation of examples; and provision of various information and seminars for persons in charge of disclosure, as well as for acquiring certifications. In addition, the company develops and offers automation tools; WizLaboBudget, a budget management support tool; support services for the preparation of listing application documents required for initial public offering companies and support for audit responses; and advisory services related to the creation of ESG and integrated reports that create corporate social value, as well as develops applications and systems, corporate sites, such as ER/SR tools. Further, it provides support services for the transition to IFRS disclosure; disclosure of corrections and settlement of accounts and early settlement of accounts; advisory services, such as M&A support and listing examinations services on the TOKYO PRO Market; translation services covering a range of fields, including translation of confidential information and IR materials related to M&A; localization services; and support for customers global business development. Additionally, the company develops and sells AI translation systems, and support in setting up the translation environment. Takara & Company Ltd. was founded in 1952 and is headquartered in Tokyo, Japan.",
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
   "wiki": null,
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-01"
+ },
+ "5108.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "ブリヂストン",
+   "extract": "株式会社ブリヂストン は、東京都中央区京橋に本社を置く日本のタイヤメーカー。石橋正二郎 によって創設された。日経平均株価およびTOPIX Large70、JPX日経インデックス400の構成銘柄の一つ。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AA%E3%83%82%E3%82%B9%E3%83%88%E3%83%B3"
+  },
+  "fetched": "2026-12-01"
+ },
+ "9020.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "東日本旅客鉄道",
+   "extract": "東日本旅客鉄道株式会社 は、東日本を中心として旅客鉄道等を運営する日本の鉄道事業者。JRグループの旅客鉄道会社の一つ。通称はJR東日本（ジェイアールひがしにほん）、英語略称はJR East。きっぷの地紋には「E」と記されている。コーポレートカラーは緑色。本社は東京都渋谷区。東京証券取引所プライム市場上場企業。日経平均株価およびTOPIX Large70の構成銘柄の一つ。",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%97%A5%E6%9C%AC%E6%97%85%E5%AE%A2%E9%89%84%E9%81%93"
+  },
+  "fetched": "2026-12-01"
+ },
+ "9022.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "東海旅客鉄道",
+   "extract": "東海旅客鉄道株式会社 は、東海地方を中心として旅客鉄道等を運営する日本の鉄道事業者。JRグループの旅客鉄道会社の一つ。通称はJR東海（ジェイアールとうかい）、英語略称はJR Central。コーポレートカラーはオレンジ色。本社は愛知県名古屋市（JRセントラルタワーズ）と東京都港区（JR東海品川ビル）。東京証券取引所プライム市場・名古屋証券取引所プレミア市場上場企業。日経平均株価およびTOPIX Large70、JPX日経インデックス400の構成銘柄の一つ。",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%B5%B7%E6%97%85%E5%AE%A2%E9%89%84%E9%81%93"
+  },
+  "fetched": "2026-12-01"
+ },
+ "2502.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "アサヒグループホールディングス",
+   "extract": "アサヒグループホールディングス株式会社 はアサヒビール、アサヒ飲料、アサヒグループ食品などを傘下に持つ持株会社である。東京都墨田区吾妻橋に本社を置く。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B5%E3%83%92%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
+  },
+  "fetched": "2026-12-01"
+ },
+ "9531.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "東京瓦斯",
+   "extract": "東京ガス株式会社 は、東京都港区に本社を置くガス会社。関東地方1都6県の主要都市をガス小売営業区域とする。都市ガス事業者として世界最大、日本最大手で、大阪ガス、東邦ガス、西部ガスと並ぶ大手4大都市ガス事業者の一角を占める。導管部門の子会社に東京ガスネットワークがある。",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E3%82%AC%E3%82%B9"
+  },
+  "fetched": "2026-12-01"
+ },
+ "3547.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "ユニシアホールディングス",
+   "extract": "株式会社串カツ田中（くしカツたなか）は、東京都品川区東五反田に本社を置く、関東圏を中心に外食チェーン店を展開する企業。大阪伝統の味である串かつが主力。",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%B2%E3%82%AB%E3%83%84%E7%94%B0%E4%B8%AD"
+  },
+  "fetched": "2026-12-01"
  }
 }
