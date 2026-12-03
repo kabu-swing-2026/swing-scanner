@@ -603,19 +603,23 @@
   "fetched": "2026-11-16"
  },
  "9041.T": {
-  "marketCap": 705640464384,
-  "trailingPE": 12.88855,
-  "forwardPE": 13.819685,
-  "priceToBook": 1.1535635,
-  "dividendYield": 1.94,
+  "marketCap": 668181266432,
+  "trailingPE": 10.800344,
+  "forwardPE": 13.0860615,
+  "priceToBook": 1.0488676,
+  "dividendYield": 2.01,
   "returnOnEquity": 0.103870004,
   "revenueGrowth": 0.095,
   "operatingMargins": 0.05138,
   "fullTimeEmployees": 44759,
   "website": "https://www.kintetsu-g-hd.co.jp",
   "longBusinessSummary": "Kintetsu Group Holdings Co.,Ltd. engages in the transportation, real estate, logistics, merchandise, hotel, leisure, and other businesses in Japan, the United States, China, and internationally. The company provides railway, bus and taxi, logistics and delivery, marine, ropeway, car rental, and other transportation services. It is also involved in the sale, leasing, and renovation of real estate properties; and mega solar power generation and agricultural businesses, as well as air, sea, and third-party logistics. In addition, the company operates department stores; convenience stores, cafes, drug stores, supermarkets, etc.; and hotels under the Miyako Hotels & Resorts brand name, as well as resorts and leisure facilities. Further, it engages in the tourism; and manufacturing and construction, and other service businesses. The company was formerly known as Kintetsu Corporation and changed its name to Kintetsu Group Holdings Co.,Ltd. in April 2015. Kintetsu Group Holdings Co.,Ltd. was founded in 1910 and is headquartered in Osaka, Japan.",
-  "wiki": null,
-  "fetched": "2026-11-16"
+  "wiki": {
+   "title": "近鉄グループホールディングス",
+   "extract": "近鉄グループホールディングス株式会社 は、大阪府大阪市天王寺区に本社を置く大手私鉄の近畿日本鉄道（近鉄）などを中核とする「近鉄グループ」の持株会社。東京証券取引所プライム市場の上場企業であり、JPX日経インデックス400の構成銘柄の一つ。",
+   "url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E9%89%84%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
+  },
+  "fetched": "2026-12-03"
  },
  "4919.T": {
   "marketCap": 116001742848,
@@ -2487,5 +2491,190 @@
   "longBusinessSummary": "Meito Co., Ltd. engages in the manufacture and sale of confectionery, beverages, seasoned foods, food additives, and other food products in Japan and internationally. It provides chocolates, such as alphabet, nut, best assortment, strawberry, adult-oriented liquor, crunchy dome, creamy, cookie crunch, peanut, donut, and acorn picnic chocolates; and premix such as lemon, apple, peach, royal milk, stickmate rooibos and jasmine, warm ginger, and melting fruit tea; lemonade, masala chai, stickmate assortment, aquamate, milk cocoa, and jelly. The company also offers candies, which includes soda mix, fruit drops, butter salt, crushed slated lemon, mineral salt candy; vitamin C, herb mint ice creams, milk, ginger, and manuka honey throat lozenges; chocolate balls, café au lait, chocolate-flavored shine muscat grapes, chocolate banana, melon soda, black sugar kinako stick, berele vanilla and strawberry multi, white berele, strawberry ice bar, grappestro and soda, and grape cafe au lait and melon; coffee, pudding and vanilla ice cream; chewy and bouncy fruit bar white peach, grape, and pineapple; and strawberry, uji kintoki, and coffee float. In addition, it provides nutritious food products, such as watermate apple and grape, hot mate honey lemon, kudzu jelly mix with iron and zinc, black sugar flavor, delicious and healthy throat lozenges blueberry flavor and lemon herb, delicious and healthy chocolate and strawberry flavor, delicious and healthy cocoa and café au lait. Further, the company manufactures and sells pharmaceuticals, quasi-drugs, medical devices, veterinary drugs, cosmetics, and other chemical products. Further, the company constructs and manages public golf courses; and rents real estate properties. The company was formerly known as Meito Sangyo Co., Ltd. and changed its name to Meito Co., Ltd. in September 2025. Meito Co., Ltd. was incorporated in 1945 and is headquartered in Nagoya, Japan.",
   "wiki": null,
   "fetched": "2026-12-02"
+ },
+ "6758.T": {
+  "marketCap": 25288792604672,
+  "trailingPE": 20.559109,
+  "forwardPE": 23.684498,
+  "priceToBook": 2.9635084,
+  "dividendYield": 0.81,
+  "returnOnEquity": 0.15049,
+  "revenueGrowth": 0.103,
+  "operatingMargins": 0.15024,
+  "fullTimeEmployees": 94900,
+  "website": "https://www.sony.com",
+  "longBusinessSummary": "Sony Group Corporation develops, designs, produces, manufactures, supplies, and sells electronic equipment, instruments, and devices for consumer, professional, and industrial use in Japan, the United States, Europe, China, the Asia-Pacific, and internationally. The company operates through Game & Network Services, Music, Pictures, Entertainment Technology & Services, and Imaging & Sensing Solutions. It develops, designs, produces, manufactures, provides, and sells smartphones and image sensors; plans, produces, manufactures, and sells music software, performances and merchandise, song lyrics and music management, licensing, animation works, and game applications. The company is also involved in the production, acquisition, sale, and distribution of motion pictures and television programs; operates television networks and direct-to-consumer distribution services; insurance business, including life insurance and non-life insurance; internet banking; production and sale of digital software add-on content; manufacturing and sales of home video game consoles; and interchangeable lens, projectors, and medical equipment. It has a strategic partnership with TCL Electronics Holdings Limited in the home entertainment sector; and a non-binding memorandum of understanding with Taiwan Semiconductor Manufacturing Company Limited for a strategic partnership regarding the development and manufacturing of image sensors. The company was formerly known as Sony Corporation and changed its name to Sony Group Corporation in April 2021. Sony Group Corporation was incorporated in 1946 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "ソニーグループ",
+   "extract": "ソニーグループ株式会社 は、ソニー株式会社などを傘下に持つ持株会社。テクノロジーとエンターテインメントを中心として世界的に事業を展開する日本の多国籍コングロマリット企業である。東京都港区港南（品川駅前）のソニーシティに本社を置く。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%8B%E3%83%BC%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97"
+  },
+  "fetched": "2026-12-03"
+ },
+ "9064.T": {
+  "marketCap": 729076465664,
+  "trailingPE": 92.56132,
+  "forwardPE": 21.28919,
+  "priceToBook": 1.3123412,
+  "dividendYield": 2.02,
+  "returnOnEquity": 0.01442,
+  "revenueGrowth": -0.013,
+  "operatingMargins": 0.01626,
+  "fullTimeEmployees": 174696,
+  "website": "https://www.yamato-hd.co.jp",
+  "longBusinessSummary": "Yamato Holdings Co., Ltd. provides logistics shipping services in Japan and internationally. It operates through Express Business, Contract logistics Business, Global Business, Mobility Business, and Other segments. The Express Business segment engages in the truck transportation, and chartered roll box pallet transportation businesses, as well as provides home delivery services for individuals and corporate customers. The Contract and logistics Business segment engages in the third party and real estate business. The Global Business segment engages in truck transportation business for corporate customers; planning and operation of logistics centers; and import/export customs clearance, and air transport agency services. The Mobility Business segment engages in automobile maintenance, fuel sales, and non-life insurance agency business. The Other engages in the development and operation management of IT system, call center, and financial services business. Yamato Holdings Co., Ltd. was founded in 1919 and is headquartered in Chuo, Japan.",
+  "wiki": {
+   "title": "ヤマトホールディングス",
+   "extract": "ヤマトホールディングス株式会社 は、東京都中央区銀座に本社を置く持株会社。大手運送会社のヤマト運輸を所有する。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%9E%E3%83%88%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
+  },
+  "fetched": "2026-12-03"
+ },
+ "2871.T": {
+  "marketCap": 577288667136,
+  "trailingPE": 21.612238,
+  "forwardPE": 9.773798,
+  "priceToBook": 2.0155256,
+  "dividendYield": 2.13,
+  "returnOnEquity": 0.09467,
+  "revenueGrowth": 0.064,
+  "operatingMargins": 0.04955,
+  "fullTimeEmployees": 17763,
+  "website": "https://www.nichirei.co.jp",
+  "longBusinessSummary": "Nichirei Corporation, through its subsidiaries, engages in the processed food, logistics, marine products, meat and poultry products, bioscience, and real estate businesses in Japan and internationally. The company engages in the manufacture, processing, and sale of frozen, retort packaged, and canned foods, as well as packaged ice and other products. It also manufactures and sells marine, meat, and poultry products, as well as processed products. In addition, the company offers logistics services, such as temperature-controlled storage, cargo handling, distribution processing, transportation and delivery, and 3PL. Further, it engages in the manufacture and sale of diagnostics and raw materials for cosmetics, as well as offers real estate management services. The company was formerly known as Nippon Reizo Co. Ltd. and changed its name to Nichirei Corporation in February 1985. Nichirei Corporation was incorporated in 1942 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "ニチレイ",
+   "extract": "株式会社ニチレイ は、東京都中央区築地に本社を置く、ニチレイグループを統括する持株会社である。旧社名は「日本冷蔵」（日冷）で低温物流、冷蔵倉庫事業を祖業とし、今日ではこのインフラを活用した冷凍食品事業（事業会社はニチレイフーズ）と、低温物流事業（事業会社はニチレイロジグループ）の両分野が、売上および営業利益で比肩する主力事業となっており、ともに国内最大手に位置している。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%81%E3%83%AC%E3%82%A4"
+  },
+  "fetched": "2026-12-03"
+ },
+ "4812.T": {
+  "marketCap": 559776595968,
+  "trailingPE": 31.866667,
+  "forwardPE": 10.096458,
+  "priceToBook": 5.325826,
+  "dividendYield": 1.57,
+  "returnOnEquity": 0.17726,
+  "revenueGrowth": 0.102,
+  "operatingMargins": 0.13807,
+  "fullTimeEmployees": 4618,
+  "website": "https://www.dentsusoken.com",
+  "longBusinessSummary": "Dentsu Soken Inc. provides information technology solutions. It operates through four segments: Financial Solutions, Business Solutions, Manufacturing Solutions, and Communication IT. The Financial Solutions segment offers IT solutions that support various financial operation at financial institution and other companies. The Business Solutions segment provides human capital management and accounting management solutions. The Manufacturing Solutions segment develops performance evaluation methods for air mobility, researches and develops solutions in product lifecycle management. The Communication IT segment provides software services. Dentsu Soken Inc. was formerly known as Information Services International-Dentsu, Ltd. and changed its name to Dentsu Soken Inc. in January 2024. The company was incorporated in 1975 and is headquartered in Tokyo, Japan. Dentsu Soken Inc. operates as a subsidiary Dentsu Group Inc.",
+  "wiki": {
+   "title": "電通総研",
+   "extract": "株式会社電通総研 は、東京都港区に本社を置く電通グループのシンクタンク。JPX日経インデックス400の構成銘柄の一つ。",
+   "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E9%80%9A%E7%B7%8F%E7%A0%94"
+  },
+  "fetched": "2026-12-03"
+ },
+ "9513.T": {
+  "marketCap": 729348440064,
+  "trailingPE": 14.351531,
+  "forwardPE": 11.469464,
+  "priceToBook": 0.4971402,
+  "dividendYield": 2.69,
+  "returnOnEquity": 0.04401,
+  "revenueGrowth": 0.28,
+  "operatingMargins": 0.09912,
+  "fullTimeEmployees": 7202,
+  "website": "https://www.jpower.co.jp",
+  "longBusinessSummary": "Electric Power Development Co., Ltd. operates as electric utility company in Japan. The company operates through Power generation business, Power transmission and transformation business, Electricity-related businesses, and Other business segments. It develops and operates hydroelectric power plants with total owned capacity of 8,560 MW; wind power with total owned capacity of 485 MW; geothermal power with total owned capacity of 100 MW; thermal power; solar; biomass; wind power; and nuclear business; as well as provides consulting services. Electric Power Development Co., Ltd. was incorporated in 1952 and is headquartered in Chuo, Japan.",
+  "wiki": {
+   "title": "電源開発",
+   "extract": "電源開発株式会社 は、東京都中央区銀座に本店を置く電力会社（発電事業者、送電事業者）である。愛称としてJ-POWER（ジェイパワー）が使われる。",
+   "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%BA%90%E9%96%8B%E7%99%BA"
+  },
+  "fetched": "2026-12-03"
+ },
+ "256A.T": {
+  "marketCap": 48543551488,
+  "trailingPE": 9.879292,
+  "forwardPE": null,
+  "priceToBook": 0.8963486,
+  "dividendYield": 4.57,
+  "returnOnEquity": 0.09277,
+  "revenueGrowth": -0.03,
+  "operatingMargins": 0.052589998,
+  "fullTimeEmployees": 1596,
+  "website": "https://www.tobishimahd.co.jp/",
+  "longBusinessSummary": "TOBISHIMA HOLDINGS Inc. engages in the construction business in Japan and internationally. The company is involved in the research, survey, planning, drafting, designing, supervision, and operation of civil engineering, construction work and contracting, as well as regional development, urban and marine development, and environmental improvement; mediation of corporate acquisitions, mergers, company splits, share exchanges and transfers, business transfers, capital alliances, and business alliances; computer-based information processing and hardware and software development; and mediation related to corporate management strategies, organizational and business restructuring, and corporate revitalization, as well as non-life insurance agency, insurance agency, and life insurance solicitation businesses. It also engages in housing, real estate transaction, and real estate leasing businesses; planning, drafting, designing, holding, maintenance, management, operation, and management of public facilities; supply of energy, such as electricity and heat; contract maintenance and management of buildings and facilities incidental to buildings; entrustment of security and security; acquisition, licensing, and sale of industrial property rights, copyrights, and know-how; planning, design, manufacture, and sale of plant factories; and research and development related to the production of agricultural, forestry, and fishery products. In addition, the company manufactures, procures, sells, and leases construction machinery and equipment, civil engineering, and construction-related materials; produces, processes, and sells agricultural, forestry, and fishery products; provides temporary staffing and paid employment placement; and engages in projects related to the remediation of environmental pollution. TOBISHIMA HOLDINGS Inc. was incorporated in 2024 and is based in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-03"
+ },
+ "4116.T": {
+  "marketCap": 93742415872,
+  "trailingPE": 9.875862,
+  "forwardPE": null,
+  "priceToBook": 0.6723693,
+  "dividendYield": 3.86,
+  "returnOnEquity": 0.072230004,
+  "revenueGrowth": 0.133,
+  "operatingMargins": 0.080699995,
+  "fullTimeEmployees": 3514,
+  "website": "https://www.daicolor.co.jp",
+  "longBusinessSummary": "Dainichiseika Color & Chemicals Mfg. Co., Ltd. manufactures and sells powders, pigment dispersions, and functional materials in Japan, Asia, and internationally. The company operates through three segments: Color & Functional Products; Polymers & Coating Materials; and Graphics & Printing Materials. It offers inorganic, organic, and prepared pigments for applications including paints, printing inks, and information display and recording materials; mass colorants for synthetic fibers, pigment printing agents, and colorants for paper and construction materials; and colorants for thermoplastic resins. The company also provides colorants for PVC, fluoropolymer, and other resins; UV and EB curable coating agents and decorative and functional coating agents, as well as functional products for the electronics and information materials, automotive and interior construction materials fields; and urethane resins and colorants used for synthetic leather and molded products, special coating agents and adhesives. In addition, it offers Chitosan polymer and its derivatives; printing inks for paper media; and inks and peripheral products for gravure printing. The company was founded in 1931 and is headquartered in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-03"
+ },
+ "7942.T": {
+  "marketCap": 87400374272,
+  "trailingPE": 8.585183,
+  "forwardPE": 13.244638,
+  "priceToBook": 0.753075,
+  "dividendYield": 3.37,
+  "returnOnEquity": 0.09066,
+  "revenueGrowth": 0.256,
+  "operatingMargins": 0.08035,
+  "fullTimeEmployees": 3096,
+  "website": "https://www.jsp.com",
+  "longBusinessSummary": "JSP Corporation manufactures and sells expanded polymers worldwide. It operates through Extrusion Business, and Bead Business segments. The company offers materials products, such as ARPRO, an impact energy management material that is used in automotive applications, multi-use transport packaging, HVAC housings, and others; STYRODIA for use in various applications comprising packaging for consumer electronics, hot and cold food containers, construction insulation, and within civil engineering materials; ARGILIX, a thermoplastic elastomer bead foam; and FOAMCORE that is used in prefabricated bathrooms and automotive components. It also provides sheet and board products under the MIRAMAT, CAPLON, P-BOARD, STYRENE PAPER, MIRABOARD, and MIRAFOAM names for advertising boards, construction, food packaging, and industrial packaging markets. JSP Corporation was incorporated in 1962 and is headquartered in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-03"
+ },
+ "9632.T": {
+  "marketCap": 75361943552,
+  "trailingPE": 33.41726,
+  "forwardPE": null,
+  "priceToBook": 1.976914,
+  "dividendYield": 1.42,
+  "returnOnEquity": 0.05874,
+  "revenueGrowth": 0.055,
+  "operatingMargins": 0.15088001,
+  "fullTimeEmployees": 704,
+  "website": "https://www.subaru-kougyou.jp",
+  "longBusinessSummary": "Subaru Enterprise Co., Ltd. engages in the maintenance and cleaning of roads and road ancillary facilities in Japan. The company is also involved in the contracting for maintenance, cleaning, repair work, and related facilities; operation of expressways and highway shops; and operation and management of marinas, cafes, and restaurants. In addition, it engages in the solar power generation business; restaurants and café management services; installation and sales of vending machines; sale of foodstuffs and drinking water, as well as sales of alcoholic beverages and disaster prevention goods; marina operation business; and real estate leasing activities. The company was founded in 1946 and is headquartered in Tokyo, Japan. Subaru Enterprise Co., Ltd. is a subsidiary of Toho Co., Ltd.",
+  "wiki": null,
+  "fetched": "2026-12-03"
+ },
+ "4465.T": {
+  "marketCap": 15170776064,
+  "trailingPE": 7.7473955,
+  "forwardPE": 14.858116,
+  "priceToBook": 0.94544923,
+  "dividendYield": 3.19,
+  "returnOnEquity": 0.12174,
+  "revenueGrowth": 0.055,
+  "operatingMargins": 0.08505999,
+  "fullTimeEmployees": 380,
+  "website": "https://www.niitaka.co.jp",
+  "longBusinessSummary": "Niitaka Co., Ltd. manufactures and sells commercial detergents, cleaning agents, disinfectants, bleach products, solid fuels, and other products in Japan. It also offers food additives products and quasi-drugs. Further, the company engages in the provision of solid fuel and hygiene management products. The company was formerly known as Niitaka Chemical Co., Ltd. and changed its name to Niitaka Co., Ltd. in 2002. The company was incorporated in 1963 and is headquartered in Osaka, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-03"
+ },
+ "2469.T": {
+  "marketCap": 30631051264,
+  "trailingPE": 11.060883,
+  "forwardPE": 4.78398,
+  "priceToBook": 2.0301077,
+  "dividendYield": 3.14,
+  "returnOnEquity": 0.19145,
+  "revenueGrowth": 0.069,
+  "operatingMargins": 0.06565,
+  "fullTimeEmployees": 1829,
+  "website": "https://www.hibino.co.jp",
+  "longBusinessSummary": "Hibino Corporation, together with its subsidiaries, designs, sells, installs, and maintains audio equipment in Japan and internationally. The company also imports, sells, and designs sound system equipment; designs and installs architectural acoustics; develops, manufactures, and sells acoustic products; and provides sound and vibration, survey, and measurement consulting services. In addition, it plans, operates, and rents audio and video systems for concerts and events; dispatches operators and engineers related to audio and video equipment and systems; designs and maintains lighting equipment for business use; and designs and installs industrial noise countermeasures. Further, the company develops, manufactures, and sells industrial noise control products; operates a live house under the Kennedy House Ginza name and a live music club; and sells LED displays and peripheral equipment. It primarily serves professionals and consumers, as well as movie theaters and halls. Hibino Corporation was formerly known as Hibino Electro Sound Inc. and changed its name to Hibino Corporation. The company was founded in 1964 and is headquartered in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-03"
  }
 }
