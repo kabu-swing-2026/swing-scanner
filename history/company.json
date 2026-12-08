@@ -2637,11 +2637,11 @@
   "fetched": "2026-12-03"
  },
  "9632.T": {
-  "marketCap": 75361943552,
-  "trailingPE": 33.41726,
+  "marketCap": 78329962496,
+  "trailingPE": 35.42664,
   "forwardPE": null,
-  "priceToBook": 1.976914,
-  "dividendYield": 1.42,
+  "priceToBook": 2.054772,
+  "dividendYield": 1.34,
   "returnOnEquity": 0.05874,
   "revenueGrowth": 0.055,
   "operatingMargins": 0.15088001,
@@ -2649,7 +2649,7 @@
   "website": "https://www.subaru-kougyou.jp",
   "longBusinessSummary": "Subaru Enterprise Co., Ltd. engages in the maintenance and cleaning of roads and road ancillary facilities in Japan. The company is also involved in the contracting for maintenance, cleaning, repair work, and related facilities; operation of expressways and highway shops; and operation and management of marinas, cafes, and restaurants. In addition, it engages in the solar power generation business; restaurants and café management services; installation and sales of vending machines; sale of foodstuffs and drinking water, as well as sales of alcoholic beverages and disaster prevention goods; marina operation business; and real estate leasing activities. The company was founded in 1946 and is headquartered in Tokyo, Japan. Subaru Enterprise Co., Ltd. is a subsidiary of Toho Co., Ltd.",
   "wiki": null,
-  "fetched": "2026-12-03"
+  "fetched": "2026-12-08"
  },
  "4465.T": {
   "marketCap": 15170776064,
@@ -2982,5 +2982,176 @@
   "longBusinessSummary": "Nihon House Holdings Co., Ltd. primarily engages in the design, construction, supervision, and sales of conventional wooden houses in Japan. The company operates through three segments: Housing, Hotel segment, and Other segment. It is also involved in the planning, design, construction, and sales of condominiums and land, as well as renovation/maintenance works. In addition, it operates hotels and restaurants; and sells electricity to electric power companies through solar power generation. The company was formerly known as Higashi Nihon House Co., Ltd. and changed its name to Nihon House Holdings Co., Ltd. in April 2015. Nihon House Holdings Co., Ltd. was incorporated in 1950 and is headquartered in Chiyoda, Japan.",
   "wiki": null,
   "fetched": "2026-12-07"
+ },
+ "8795.T": {
+  "marketCap": 2317500809216,
+  "trailingPE": 15.892829,
+  "forwardPE": 19.663649,
+  "priceToBook": 1.4409516,
+  "dividendYield": 3.38,
+  "returnOnEquity": 0.09585,
+  "revenueGrowth": 0.143,
+  "operatingMargins": 0.17235,
+  "fullTimeEmployees": 21268,
+  "website": "https://www.td-holdings.co.jp",
+  "longBusinessSummary": "T&D Holdings, Inc., through its subsidiaries, provides insurance products and services in Japan. The company offers personal, individual pension, group, group annuity; and others insurances, including asset-building, asset-building pension, medical, disability, and reinsurance; medical coverage and living benefit coverage; and in-force individual insurance and individual annuity insurances. It also offers health care, living benefit guarantees, dementia prevention and cancer and serious illness prevention insurance, as well as involved in the acquisition of investment properties. In addition, It engages in the closed book, asset management, and pet insurance businesses. The company was incorporated in 2004 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "T&Dホールディングス",
+   "extract": "株式会社T&Dホールディングス は、主に3つの生命保険会社を傘下におく金融持株会社である。",
+   "url": "https://ja.wikipedia.org/wiki/T%26D%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
+  },
+  "fetched": "2026-12-08"
+ },
+ "4540.T": {
+  "marketCap": 294033227776,
+  "trailingPE": 9.43112,
+  "forwardPE": 9.443314,
+  "priceToBook": 0.86467636,
+  "dividendYield": 4.04,
+  "returnOnEquity": 0.09696,
+  "revenueGrowth": 0.148,
+  "operatingMargins": 0.17923,
+  "fullTimeEmployees": 4923,
+  "website": "https://www.tsumura.co.jp",
+  "longBusinessSummary": "Tsumura & Co. engages in the production and sale of Kampo extract intermediates and granular Kampo formulations in Japan and internationally. The company offers products for female problems, proneness to fatigue, skin problems, gastrointestinal problems, obesity, constipation and hemorrhoids, as well as body aches, children's sickness, stress, urinary problems, and cold, cough, and nasal/throat inflammation symptoms. It is also involved in manufacturing and sales of prescription drugs and over-the-counter Kampo medicines. In addition, it produces and sells alcoholic beverages and food products. Tsumura & Co. was founded in 1893 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "ツムラ",
+   "extract": "株式会社ツムラ は、東京都港区赤坂に本社を置く漢方薬品メーカー。1893年創業。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%84%E3%83%A0%E3%83%A9"
+  },
+  "fetched": "2026-12-08"
+ },
+ "2810.T": {
+  "marketCap": 426588438528,
+  "trailingPE": 38.0297,
+  "forwardPE": 31.061855,
+  "priceToBook": 1.5107741,
+  "dividendYield": 2.07,
+  "returnOnEquity": 0.041950002,
+  "revenueGrowth": 0.043,
+  "operatingMargins": 0.060890004,
+  "fullTimeEmployees": 6683,
+  "website": "https://housefoods-group.com",
+  "longBusinessSummary": "House Foods Group Inc. engages in the manufacture, sale, import, and export of spices, seasonings, and processed foods in Japan and internationally. It operates through Spice/Seasoning/Processed Food Business, Health Food Business, Overseas Food Business, Restaurant Business, and Other Food Related Business segments. The company offers roux curry and stew, retort curry, spice products, starch noodles, retort pouched foods, processed meat products, starch, etc.; prepared dishes, baked breads, and dessert products; soy-bean products; tofu, and other health foods; starch product, mustard essential oil, spices and seasoned processed foods, etc.; agricultural products; and health foods and functional beverages. It also operates restaurants; and provides transport and warehouse, analysis service relating safety and sanitation of foods, restaurant operations consulting, transfer pricing and tax related services, trading, and services. House Foods Group Inc. was formerly known as House Foods Corp and changed its name to House Foods Group Inc. in 2013. House Foods Group Inc. was founded in 1913 and is based in Tokyo, Japan.",
+  "wiki": {
+   "title": "ハウス食品グループ本社",
+   "extract": "ハウス食品グループ本社株式会社 は大阪府東大阪市に大阪本社（登記上の本店所在地）、東京都千代田区に東京本社を置く持株会社。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%A6%E3%82%B9%E9%A3%9F%E5%93%81%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E6%9C%AC%E7%A4%BE"
+  },
+  "fetched": "2026-12-08"
+ },
+ "9409.T": {
+  "marketCap": 351916523520,
+  "trailingPE": 14.957904,
+  "forwardPE": 19.769545,
+  "priceToBook": 0.71075875,
+  "dividendYield": 2.9,
+  "returnOnEquity": 0.04975,
+  "revenueGrowth": -0.062,
+  "operatingMargins": 0.05229,
+  "fullTimeEmployees": 5622,
+  "website": "https://www.tv-asahihd.co.jp",
+  "longBusinessSummary": "TV Asahi Holdings Corporation, together with its subsidiaries, engages in the television (TV) broadcasting business in Japan. It operates through the TV Broadcasting Business, Internet Business, Shopping Business, and Other segments. The company offers media services, subscription-based video-on-demand (SVOD) service, and TVer, a video streaming service; and regular programs, such as Jun Sanpo and Gogo mo Jun Sanpo, as well as engages in the special events and music publication business. TV Asahi Holdings Corporation was incorporated in 1957 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "テレビ朝日ホールディングス",
+   "extract": "株式会社テレビ朝日ホールディングス は、日本の認定放送持株会社。株式会社朝日新聞社および東映株式会社の持分法適用関連会社であり、東京都港区六本木六丁目に本社を置く。2014年4月1日、株式会社テレビ朝日が商号を変更し、放送法に基づく基幹放送事業等を子会社に吸収分割をした。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%83%AC%E3%83%93%E6%9C%9D%E6%97%A5%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
+  },
+  "fetched": "2026-12-08"
+ },
+ "7988.T": {
+  "marketCap": 435942031360,
+  "trailingPE": 21.345911,
+  "forwardPE": 7.3669434,
+  "priceToBook": 1.6140507,
+  "dividendYield": 2.2,
+  "returnOnEquity": 0.12189,
+  "revenueGrowth": 0.086,
+  "operatingMargins": 0.13613,
+  "fullTimeEmployees": 8886,
+  "website": "https://nifco.com",
+  "longBusinessSummary": "Nifco Inc. manufactures and sells industrial plastic parts and components in Japan, Asia, North America, China, South Korea, the United States, Europe, and internationally. The company offers driver assistance systems, exterior, interiors, power train, and engine/fuel/transmission products for automobile; and products for motorcycle. It also offers household equipment, such as drawer closers, push latches, earthquake-proof latches, and door dampers; consumer electronics/office automation products that include dampers, free-stop hinges, push latches, and one-way clutches; and fashion/sport products, such as side release buckles, cord locks, and other buckles. In addition, the company provides buckles, fasteners, and speed lace systems; and manufactures and sells beds, as well as imports and sells furniture. Further, it operates automobile and motorcycle online showroom. The company was formerly known as Japan Industry Fastener Inc. and changed its name to Nifco Inc. in December 1970. Nifco Inc. was incorporated in 1946 and is headquartered in Kanagawa, Japan.",
+  "wiki": {
+   "title": "ニフコ",
+   "extract": "株式会社ニフコ（英: NIFCO INC.)は、主にプラスチック工業用ファスナー、精密生成品を中心に製造する大手部品メーカーである。東京証券取引所プライム市場上場企業。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%95%E3%82%B3"
+  },
+  "fetched": "2026-12-08"
+ },
+ "8425.T": {
+  "marketCap": 389658542080,
+  "trailingPE": 6.5516753,
+  "forwardPE": 2.4345093,
+  "priceToBook": 0.83203715,
+  "dividendYield": 3.99,
+  "returnOnEquity": 0.13368,
+  "revenueGrowth": 0.049,
+  "operatingMargins": 0.05608,
+  "fullTimeEmployees": 2434,
+  "website": "https://www.mizuho-ls.co.jp",
+  "longBusinessSummary": "Mizuho Leasing Company, Limited engages in the provision of general leasing services in Japan. The company offers finance, operating, and real estate leases, installment sales, auto leases, car care systems, payment outsourcing, domestic leasing, and the purchase of notes receivable. It also provides support services for entry into international markets and cross-border financing services, as well as is involved in buying and selling pre-owned property, equipment, and power generation businesses. Additionally, the company also engages in waste treatment and recycling; loans and investments in real estate, ships, aircraft, environment and energy sectors, etc; and factoring businesses. It serves large corporations, and small and medium-sized enterprises. The company was formerly known as IBJ Leasing Company, Limited and changed its name to Mizuho Leasing Company, Limited in October 2019. Mizuho Leasing Company, Limited was incorporated in 1947 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "みずほリース",
+   "extract": "みずほリース株式会社 は、東京都港区虎ノ門に本社を置く大手総合リース会社で、みずほフィナンシャルグループの持分法適用関連会社。丸紅と提携。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%9A%E3%81%BB%E3%83%AA%E3%83%BC%E3%82%B9"
+  },
+  "fetched": "2026-12-08"
+ },
+ "9716.T": {
+  "marketCap": 143149826048,
+  "trailingPE": 17.65597,
+  "forwardPE": 33.229652,
+  "priceToBook": 2.3532782,
+  "dividendYield": 3.44,
+  "returnOnEquity": 0.13954,
+  "revenueGrowth": -0.054,
+  "operatingMargins": 0.07195,
+  "fullTimeEmployees": 2154,
+  "website": "https://www.nomurakougei.co.jp",
+  "longBusinessSummary": "NOMURA Co., Ltd. engages in research, planning, consulting, design, layout, production and construction, and operation and management for space creation the Japan and internationally. It is also involved in interior design, specialty stores, signage, architecture, planning consulting, design, engineering, production, and other related services; planning, design, production, construction, maintenance, and operation of displays, promotions, digital media, content, and display presentation devices for customer attraction spaces. The company also engages in store management; original goods development; staffing, recruitment services, facility management, insurance services, and publishing; book editing, printing, publishing, and sales; exhibition design and construction; design for various exhibitions and events, architectural decoration design and construction: interior design and construction for stores, specialty stores, offices, fixture design, production, and procurement, technical consulting services; planning, designing, and constructing commercial spaces, such as large commercial facilities, department stores, and specialty stores, as well as providing solutions for corporate public relations activities; and exhibition and interior project management overseas. The company was founded in 1892 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "乃村工藝社",
+   "extract": "株式会社乃村工藝社 は、東京都港区台場に本社を置く大手ディスプレイデザイン会社。主に博物館等の展示空間や、博覧会等のイベント空間、商業空間等の企画・デザインや施工を手がける。",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B9%83%E6%9D%91%E5%B7%A5%E8%97%9D%E7%A4%BE"
+  },
+  "fetched": "2026-12-08"
+ },
+ "3002.T": {
+  "marketCap": 137235070976,
+  "trailingPE": 25.213232,
+  "forwardPE": 9.494358,
+  "priceToBook": 1.249204,
+  "dividendYield": 3.37,
+  "returnOnEquity": 0.049390003,
+  "revenueGrowth": -0.01,
+  "operatingMargins": 0.05763,
+  "fullTimeEmployees": 4102,
+  "website": "https://www.gunze.co.jp",
+  "longBusinessSummary": "Gunze Limited engages in the apparel, lifestyle creations, functional solutions, and medical materials businesses in japan and internationally. It offers plastic films comprising shrink films, flexible multilayer sheets, functional and multilayer film tubing, OPP films, and nylon films, as well as consulting services related to comprehensive package system; engineering plastics, such as fluoro resin heat-shrinkable tubes, thin-walled fluoro resin tubes, fiber products, and seamless belts; and medical materials consisting of bioabsorbable surgical suture threads, bone fixation devices, artificial dura mater, artificial dermis, adhesion barrier sheet, absorbable reinforcement felt, helmet, and medical stockings. The company also provides equipment for packaging and film wrapping, post-press of printing, and pharmaceuticals and cosmetics, as well as equipment for dairy, beverage, and food products; and threads and accessories, such as sewing threads for clothing, industrial materials, and automotive applications. In addition, the company offers innerwear, legwear, and lifestyle wear under the BODY WILD, YG, SEEK, KIREILABO, Tuché, Sai, Kaiteki Kobo, COOLMAGIC, HOTMAGIC, MediCure, SABRINA, and KAIMIN NAVI brands. The company is involved in leasing of shopping complexes, housing, and office buildings; developing and operating commercial facilities; operating Gunze sports clubs, fitness, junior schools, and school education; sales of plant materials and nursery trees, flowers, and gardening products; and offers technology, equipment, and funds needed for energy conservation, as well as thermal insulation materials and solar power generation systems. The company was formerly known as Gunze Silk Manufacturing Co., Ltd. and changed its name to Gunze Limited in 1967. Gunze Limited was incorporated in 1896 and is headquartered in Kita, Japan.",
+  "wiki": {
+   "title": "グンゼ",
+   "extract": "グンゼ株式会社 は、大阪府大阪市北区に大阪本社、京都府綾部市に綾部本社（登記上の本店）を置く、肌着・インナー及びストッキングを主とする日本の繊維製品メーカーである。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%B3%E3%82%BC"
+  },
+  "fetched": "2026-12-08"
+ },
+ "3632.T": {
+  "marketCap": 92278415360,
+  "trailingPE": 30.546076,
+  "forwardPE": 19.144386,
+  "priceToBook": 1.0033014,
+  "dividendYield": 5.45,
+  "returnOnEquity": 0.03147,
+  "revenueGrowth": -0.07,
+  "operatingMargins": 0.07713,
+  "fullTimeEmployees": 1474,
+  "website": "https://hd.gree.net",
+  "longBusinessSummary": "GREE Holdings, Inc., together with its subsidiaries, engages in the gaming business in Japan and internationally. The company develops, operates, and distributes various smartphone and consumer games, and a social game platform under the GREE, WFS, GREE Studios, and GREE Entertainment brands. It also offers REALITY, a smartphone-oriented metaverse; VTuber, an agency that manages and produces talents; and Web3, which develops and publishes blockchain games. In addition, the company provides various anime and manga content for consumer and corporate businesses; DADAN app for manga entertainment; and DEDEN, a cloud-based solution for e-book management operations, as well as engages in anime production and licensing; and planning, production, and sale of merchandise. Further, it develops SaaS solutions, including app marketing, social marketing, and tourism DX, as well as influencer marketing platform and DX consulting services; and invests in the internet and information technology industries through fund and startup investments. The company was formerly known as GREE, Inc. and changed its name to GREE Holdings, Inc. in January 2025. GREE Holdings, Inc. was incorporated in 2004 and is headquartered in Minato, Japan. GREE Holdings, Inc. operates as a subsidiary of Sequoia Co., Ltd.",
+  "wiki": {
+   "title": "グリーホールディングス",
+   "extract": "株式会社グリー は、東京都港区に本社を置く日本のインターネット企業。グリーホールディングス株式会社 の完全子会社。コンピュータエンターテインメント協会正会員。ソーシャル・ネットワーキング・サービス (SNS) の「GREE」を運営する。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AA%E3%83%BC_(%E4%BC%81%E6%A5%AD)"
+  },
+  "fetched": "2026-12-08"
  }
 }
