@@ -2954,19 +2954,23 @@
   "fetched": "2026-12-07"
  },
  "2910.T": {
-  "marketCap": 38400565248,
-  "trailingPE": 106.29523,
-  "forwardPE": 31.188961,
-  "priceToBook": 1.3466377,
-  "dividendYield": 2.1,
+  "marketCap": 40047423488,
+  "trailingPE": 111.743256,
+  "forwardPE": 32.52654,
+  "priceToBook": 1.4043901,
+  "dividendYield": 2.08,
   "returnOnEquity": 0.0123000005,
   "revenueGrowth": 0.034,
-  "operatingMargins": 0.01914,
+  "operatingMargins": 0.01924,
   "fullTimeEmployees": 1590,
   "website": "https://www.rockfield.co.jp",
   "longBusinessSummary": "Rock Field Co.,Ltd. engages in the manufacture and sale of delicatessen products in Japan. The company offers western-style prepared foods such as salad, fries, and dishes; japanese prepared food; croquettes; croquettes; and prepared food that specializes in asian cuisine under the RF1, Green Gourmet, Itohan, Kobe Croquette, and Yufu brand names. It also provides fresh juices and soups under the Vegetarian brand; and frozen food products under the Freshwater Bream and RFFF brand names. Rock Field Co.,Ltd. was incorporated in 1972 and is headquartered in Kobe, Japan.",
-  "wiki": null,
-  "fetched": "2026-12-07"
+  "wiki": {
+   "title": "ロック・フィールド",
+   "extract": "株式会社ロック・フィールド は、兵庫県神戸市東灘区に本社を置く、惣菜の製造ならびに販売をおこなう会社である。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%83%E3%82%AF%E3%83%BB%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89"
+  },
+  "fetched": "2026-12-10"
  },
  "1873.T": {
   "marketCap": 13799375872,
@@ -3244,5 +3248,96 @@
    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%B8%E3%83%83%E3%82%B3"
   },
   "fetched": "2026-12-09"
+ },
+ "9021.T": {
+  "marketCap": 1480574631936,
+  "trailingPE": 13.048535,
+  "forwardPE": 13.779811,
+  "priceToBook": 1.1736898,
+  "dividendYield": 3.15,
+  "returnOnEquity": 0.0896,
+  "revenueGrowth": 0.023,
+  "operatingMargins": 0.10285,
+  "fullTimeEmployees": 47225,
+  "website": "https://www.westjr.co.jp",
+  "longBusinessSummary": "West Japan Railway Company, together with its subsidiaries, engages in the railway operation business in Japan. It operates through five segments: Mobility, Distribution, Real Estate, Travel and Regional Solutions, and Others. The company offers rail passenger transportation services; sells various goods through stores inside the train stations, including convenience stores, restaurants, and souvenir shops; and develops and operates shopping centers and hotels, as well as leases and sells condominiums and other properties. It is also involved in travel arrangement services, such as train reservations, issuance of hotel vouchers, and sale of package tours, as well as tourism promotion; credit cards and electronic money; construction and electrical construction; advertising; department store business; and spatial information consulting. The company was incorporated in 1987 and is based in Kita, Japan.",
+  "wiki": {
+   "title": "西日本旅客鉄道",
+   "extract": "西日本旅客鉄道株式会社 は西日本を中心として旅客鉄道等を運営する日本の鉄道事業者。JRグループの旅客鉄道会社の一つ。通称はJR西日本（ジェイアールにしにほん）、英語略称はJR WEST。コーポレートカラーは青色。本社は大阪府大阪市北区。東京証券取引所プライム市場の上場企業。日経平均株価およびTOPIX Large70の構成銘柄の一つ。",
+   "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%97%A5%E6%9C%AC%E6%97%85%E5%AE%A2%E9%89%84%E9%81%93"
+  },
+  "fetched": "2026-12-10"
+ },
+ "5032.T": {
+  "marketCap": 201141600256,
+  "trailingPE": 13.61634,
+  "forwardPE": 17.726799,
+  "priceToBook": 7.5597386,
+  "dividendYield": 2.13,
+  "returnOnEquity": 0.50450003,
+  "revenueGrowth": 0.054,
+  "operatingMargins": 0.34601003,
+  "fullTimeEmployees": 677,
+  "website": "https://www.anycolor.co.jp",
+  "longBusinessSummary": "ANYCOLOR Inc. operates as an entertainment company in Japan and internationally. It produces NIJISANJI, a VTuber/Virtual Liver project; and other VTuber projects. The company provides management services for the virtual livers; and creates live2D and 3D NIJISANJI models, as well as develops products for site creation, web and smartphone applications, in-company systems, etc. It offers content creation, event hosting, and promotion plans to corporations, governments, and other organizations. ANYCOLOR Inc. was incorporated in 2017 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "ANYCOLOR",
+   "extract": "ANYCOLOR株式会社 は、バーチャルライバープロジェクト「にじさんじプロジェクト」の運営、コンテンツIPを活用したグッズ・デジタルコンテンツの販売、所属ライバー向けアプリ「にじさんじ」の開発を行う日本の企業。2021年5月にいちから株式会社 から社名を変更した。",
+   "url": "https://ja.wikipedia.org/wiki/ANYCOLOR"
+  },
+  "fetched": "2026-12-10"
+ },
+ "6744.T": {
+  "marketCap": 297885990912,
+  "trailingPE": 18.152466,
+  "forwardPE": 30.458075,
+  "priceToBook": 2.1392634,
+  "dividendYield": 2.52,
+  "returnOnEquity": 0.12229,
+  "revenueGrowth": 0.259,
+  "operatingMargins": 0.14784001,
+  "fullTimeEmployees": 3251,
+  "website": "https://www.nohmi.co.jp",
+  "longBusinessSummary": "Nohmi Bosai Ltd. engages in the development, marketing, installation, and maintenance of various fire protection systems in Japan. The company operates through Fire Alarm Equipment, Fire Extinguishing Equipment, and Maintenance and Inspection Services segment. It offers fire alarm systems, such as addressable systems, conventional systems, notification appliances, manual stations, IR3 flame detectors, aspirating smoke detector; engineered and package type nitrogen gas fire suppression systems; foam extinguishing systems; sprinkler systems, foam fire extinguishing systems, plant disaster prevention systems, and tunnel disaster prevention systems. The company includes the manufacture, sale, and installation of automatic fire alarm equipment, environmental monitoring systems, fire doors, smoke control equipment; as well as maintenance, inspection, and repair work related to various fire prevention equipment. Nohmi Bosai Ltd. was founded in 1916 and is headquartered in Chiyoda, Japan. Nohmi Bosai Ltd. is a subsidiary of SECOM Co., Ltd.",
+  "wiki": {
+   "title": "能美防災",
+   "extract": "能美防災株式会社 は、国内最大手の総合防災設備メーカーであり、消防施設工事業を行うサブコンである。",
+   "url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E7%BE%8E%E9%98%B2%E7%81%BD"
+  },
+  "fetched": "2026-12-10"
+ },
+ "8043.T": {
+  "marketCap": 97299103744,
+  "trailingPE": 10.316893,
+  "forwardPE": null,
+  "priceToBook": 1.0153712,
+  "dividendYield": 1.53,
+  "returnOnEquity": 0.10396,
+  "revenueGrowth": 0.053,
+  "operatingMargins": 0.02177,
+  "fullTimeEmployees": 2807,
+  "website": "https://www.starzen.co.jp",
+  "longBusinessSummary": "Starzen Company Limited engages in the processing, manufacturing, and sale of meat, meat products, and food stuffs in Japan. The company offers fish meat, ham, sausage, bacon, roast beef, roast pork, and hamburgers. It also produces, processes, and trades livestock products, such as pig; imports and exports meat and livestock products; and processes ground meat, and fish products, delicacies, etc; and manufactures and sells noodles. In addition, the company is involved in the provision of seasonings, freight transportation; and land management and leasing services. It sells its products to supermarkets, meat specialty stores, retailers, department stores, restaurants, fast food chains, convenience stores, co-operatives, food manufacturers, meat wholesale traders, and others. Starzen Company Limited was incorporated in 1948 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "スターゼン",
+   "extract": "スターゼン株式会社 は、東京都港区に本社を置く食肉専門の商社である。\n食肉の生産・加工・販売および食肉の輸入・販売のほか、ハム・ソーセージなど食肉加工品の製造・販売も行っている。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BC%E3%83%B3"
+  },
+  "fetched": "2026-12-10"
+ },
+ "6070.T": {
+  "marketCap": 32699654144,
+  "trailingPE": 9.892876,
+  "forwardPE": 14.019358,
+  "priceToBook": 1.960646,
+  "dividendYield": 4.38,
+  "returnOnEquity": 0.21250999,
+  "revenueGrowth": 0.052,
+  "operatingMargins": 0.107889995,
+  "fullTimeEmployees": 932,
+  "website": "https://www.careerlink.co.jp",
+  "longBusinessSummary": "Careerlink Co., Ltd. provides human resource services in Japan. It offers personnel services for BPO-related businesses, including dispatching of personnel to BPO businesses that are struggling from labor shortages; CRM-related services; general office work services, such as dispatching of human resources for various general administrative work and office work. Careerlink Co., Ltd. was incorporated in 1996 and is headquartered in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-10"
  }
 }
