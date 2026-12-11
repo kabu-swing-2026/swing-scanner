@@ -2228,19 +2228,23 @@
   "fetched": "2026-11-30"
  },
  "9533.T": {
-  "marketCap": 434020745216,
-  "trailingPE": 25.735754,
-  "forwardPE": 5.5478067,
-  "priceToBook": 0.8756972,
-  "dividendYield": 1.84,
-  "returnOnEquity": 0.03786,
-  "revenueGrowth": 0.128,
-  "operatingMargins": 0.01165,
-  "fullTimeEmployees": 6131,
-  "website": "https://www.tohogas.co.jp",
-  "longBusinessSummary": "Toho Gas Co., Ltd. engages in the gas, LPG and other energy, electric power, and other businesses in Japan and internationally. The company is involved in the extraction and trade of natural gas and other energy resources; sale of coke, tar products, petroleum products, paving materials, automobiles, daily necessities, food, and beverages; design, supervision, and construction of civil engineering, architectural, electrical, plumbing, and machinery installation works; and sale, leasing, and management of real estate. It also manufactures, transports, and sells high-pressure gases, including liquefied natural gas, liquefied petroleum gas, and liquefied carbon dioxide; gas appliances, air conditioning equipment, kitchen equipment, water supply and drainage equipment, and household electrical appliances; and methanol and plasticizers. In addition, the company engages in the design, manufacture, and sale of air pollution prevention equipment, water pollution prevention equipment, and waste treatment equipment for environmental conservation; soil regeneration treatment; production, sale, and rental of computer-related hardware and software; and sale and rental of crime prevention and disaster prevention equipment. Further, it provides information processing and provision services, communication services, and security services, as well as surveys, research, and consulting services. Additionally, the company is involved in the management of cooking classes, cultural classes, sports facilities, hot spring facilities, training facilities, rental conference rooms, and accommodation facilities; restaurant business and travel agency business; general leasing, finance, advertising, labor dispatch and truck transportation; and non-life insurance agency and life insurance solicitation businesses. Toho Gas Co., Ltd. was incorporated in 1922 and is headquartered in Nagoya, Japan.",
-  "wiki": null,
-  "fetched": "2026-11-30"
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "東邦瓦斯",
+   "extract": "東邦ガス株式会社 は、愛知県名古屋市熱田区桜田町に本社を置く、ガス会社である。",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E9%82%A6%E3%82%AC%E3%82%B9"
+  },
+  "fetched": "2026-12-11"
  },
  "6809.T": {
   "marketCap": 66586238976,
@@ -3339,5 +3343,164 @@
   "longBusinessSummary": "Careerlink Co., Ltd. provides human resource services in Japan. It offers personnel services for BPO-related businesses, including dispatching of personnel to BPO businesses that are struggling from labor shortages; CRM-related services; general office work services, such as dispatching of human resources for various general administrative work and office work. Careerlink Co., Ltd. was incorporated in 1996 and is headquartered in Tokyo, Japan.",
   "wiki": null,
   "fetched": "2026-12-10"
+ },
+ "9706.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "日本空港ビルデング",
+   "extract": "日本空港ビルデング株式会社（にほんくうこうビルデング）は、東京国際空港（羽田空港）の旅客ターミナルビルのうち、第1・第2旅客ターミナルビルを建設、管理運営する空港機能施設事業者（空港法第15条）である。一般的な\"Building\"のカタカナ表記は「ビルディング」であるが、当社は「ビルデング」が正しい表記である。",
+   "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E7%A9%BA%E6%B8%AF%E3%83%93%E3%83%AB%E3%83%87%E3%83%B3%E3%82%B0"
+  },
+  "fetched": "2026-12-11"
+ },
+ "9142.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "九州旅客鉄道",
+   "extract": "九州旅客鉄道株式会社 は、九州地方を中心として旅客鉄道等を運営する日本の鉄道事業者。1987年4月1日に日本国有鉄道（国鉄）から大分・熊本・鹿児島の各鉄道管理局および九州総局 が管理していた鉄道事業を引き継いで発足したJRグループの旅客鉄道会社の一つ。通称はJR九州（ジェイアールきゅうしゅう）、英語略称はJR Kyushu。コーポレートカラーは赤色。",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E5%B7%9E%E6%97%85%E5%AE%A2%E9%89%84%E9%81%93"
+  },
+  "fetched": "2026-12-11"
+ },
+ "2002.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "日清製粉グループ本社",
+   "extract": "株式会社日清製粉グループ本社 は、 東京都千代田区神田錦町に本社を置く、日清製粉グループの持株会社である。日経平均株価の構成銘柄の一つ。",
+   "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E8%A3%BD%E7%B2%89%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E6%9C%AC%E7%A4%BE"
+  },
+  "fetched": "2026-12-11"
+ },
+ "9989.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "サンドラッグ",
+   "extract": "株式会社サンドラッグ は、東京都府中市に本社を置き、ドラッグストアチェーン「サンドラッグ」を展開する企業。東京証券取引所プライム市場上場。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%83%89%E3%83%A9%E3%83%83%E3%82%B0"
+  },
+  "fetched": "2026-12-11"
+ },
+ "1762.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "高松コンストラクショングループ",
+   "extract": "株式会社髙松コンストラクショングループ は、大阪府大阪市淀川区に本社を置く純粋持株会社であり、高松建設と青木あすなろ建設を中核として、金剛組やみらい建設工業を傘下に持つ。準大手ゼネコンに分類される。",
+   "url": "https://ja.wikipedia.org/wiki/%E9%AB%99%E6%9D%BE%E3%82%B3%E3%83%B3%E3%82%B9%E3%83%88%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97"
+  },
+  "fetched": "2026-12-11"
+ },
+ "8194.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "ライフコーポレーション",
+   "extract": "株式会社ライフコーポレーション は、近畿地方・関東地方でスーパーマーケットチェーン「ライフ」を展開する大手企業。本社は大阪府大阪市淀川区と東京都品川区の2本社制（登記上の本店は大阪市淀川区）。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%83%95%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+  },
+  "fetched": "2026-12-11"
+ },
+ "9204.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": null,
+  "fetched": "2026-12-11"
+ },
+ "4914.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": null,
+  "fetched": "2026-12-11"
+ },
+ "7554.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": null,
+  "fetched": "2026-12-11"
  }
 }
