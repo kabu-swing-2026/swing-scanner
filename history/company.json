@@ -19,11 +19,11 @@
   "fetched": "2026-11-13"
  },
  "7267.T": {
-  "marketCap": 7168990904320,
+  "marketCap": 7219600424960,
   "trailingPE": null,
-  "forwardPE": 8.071798,
-  "priceToBook": 0.5955919,
-  "dividendYield": 3.86,
+  "forwardPE": 8.12878,
+  "priceToBook": 0.5997965,
+  "dividendYield": 3.89,
   "returnOnEquity": -0.01154,
   "revenueGrowth": 0.129,
   "operatingMargins": -0.0067000003,
@@ -35,7 +35,7 @@
    "extract": "本田技研工業株式会社 は、日本の自動車メーカーであり、多国籍の複合企業である。本社は東京都港区虎ノ門の虎ノ門アルセアタワーに所在する。通称「Honda」、「ホンダ」。オートバイの販売台数、売上高は世界首位。自動車の販売台数は世界8位（2015年度）、国内2位。小型ジェット機（ビジネスジェット）の出荷数世界首位。芝刈機のシェアも世界首位。発電機、除雪機、小型耕うん機のシェアは日本国内首位。",
    "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E7%94%B0%E6%8A%80%E7%A0%94%E5%B7%A5%E6%A5%AD"
   },
-  "fetched": "2026-11-13"
+  "fetched": "2026-12-14"
  },
  "9434.T": {
   "marketCap": 11505116381184,
@@ -905,19 +905,19 @@
   "fetched": "2026-11-17"
  },
  "6191.T": {
-  "marketCap": 31086233600,
-  "trailingPE": 27.505705,
-  "forwardPE": 17.555456,
-  "priceToBook": 2.3389351,
-  "dividendYield": 10.38,
-  "returnOnEquity": 0.06578,
-  "revenueGrowth": 0.323,
+  "marketCap": 33863561216,
+  "trailingPE": 29.963139,
+  "forwardPE": 19.123907,
+  "priceToBook": 2.3908937,
+  "dividendYield": 9.78,
+  "returnOnEquity": 0.06568,
+  "revenueGrowth": 0.336,
   "operatingMargins": 0.074499995,
   "fullTimeEmployees": null,
   "website": "https://www.airtrip.co.jp",
   "longBusinessSummary": "AirTrip Corp. engages in the online travel agency business in Japan. The company operates AirTrip, a website that allows users to compare and book domestic and international travel content, and offers domestic and international airline tickets and hotel products to other media outlets as travel content. It also offers inbound travel agency services and Wi-Fi router rental services for tourists visiting Japan, as well as e-mail magazine distribution, live distribution, and web media services. In addition, the company provides Kanzashi Cloud, a comprehensive accommodation plan management tool, and Wakizashi Cloud, an automation tool for cancellation fee collection. Further, it engages in IT offshore development and investment businesses, as well as regional revitalization projects, including tourism and HR tech. Additionally, the company operates a matching platform for recruitment talent, engages in the car rental business, and provides education and training for engineers and career support. The company was formerly known as Evolable Asia Corp. and changed its name to AirTrip Corp. in January 2020. AirTrip Corp. was incorporated in 2007 and is based in Tokyo, Japan.",
   "wiki": null,
-  "fetched": "2026-11-17"
+  "fetched": "2026-12-14"
  },
  "9470.T": {
   "marketCap": 46035820544,
@@ -3502,5 +3502,111 @@
   "longBusinessSummary": null,
   "wiki": null,
   "fetched": "2026-12-11"
+ },
+ "7203.T": {
+  "marketCap": 40478493900800,
+  "trailingPE": 9.995654,
+  "forwardPE": 10.640923,
+  "priceToBook": 1.0851316,
+  "dividendYield": 2.97,
+  "returnOnEquity": 0.115839995,
+  "revenueGrowth": 0.086,
+  "operatingMargins": 0.074640006,
+  "fullTimeEmployees": 367173,
+  "website": "https://global.toyota",
+  "longBusinessSummary": "Toyota Motor Corporation designs, manufactures, assembles, and sells passenger vehicles, minivans and commercial vehicles, and related parts and accessories in Japan, North America, Europe, Asia, Central and South America, Oceania, Africa, the Middle East, and internationally. The company operates through Automotive, Financial Services, and All Other segments. The company offers subcompact and compact cars; mini-vehicles; mid-size, luxury, sports, and specialty cars; recreational and sport-utility vehicles; pickup trucks; minivans; trucks; and buses. It also develops and sells battery and hybrid electric vehicles and batteries. In addition, the company provides financial services, such as retail financing and leasing, wholesale financing, insurance, and credit cards. Further, it operates GAZOO.com, a web portal for automobile information, as well as engages in telecommunications and other businesses. It offers vehicles under the Toyota and Lexus brand names. It has strategic manufacturing alliance with Joby Aviation, Inc. to establish a joint venture to realize air mobility. Toyota Motor Corporation was founded in 1933 and is headquartered in Toyota, Japan.",
+  "wiki": {
+   "title": "トヨタ自動車",
+   "extract": "トヨタ自動車株式会社 は、愛知県豊田市トヨタ町に本社を置く、日本最大手の自動車メーカー。豊田自動織機（本社:愛知県刈谷市）を源流とするトヨタグループの中核企業。ダイハツ工業の親会社であり、SUBARUの筆頭株主。通称はトヨタ、TMC。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E8%87%AA%E5%8B%95%E8%BB%8A"
+  },
+  "fetched": "2026-12-14"
+ },
+ "4502.T": {
+  "marketCap": 11589492146176,
+  "trailingPE": 325.0448,
+  "forwardPE": 13.996126,
+  "priceToBook": 1.5627295,
+  "dividendYield": 2.87,
+  "returnOnEquity": 0.00564,
+  "revenueGrowth": 0.067,
+  "operatingMargins": 0.16559,
+  "fullTimeEmployees": 47029,
+  "website": "https://www.takeda.com",
+  "longBusinessSummary": "Takeda Pharmaceutical Company Limited engages in the research, development, manufacture, marketing, and out-licensing of pharmaceutical products. It offers pharmaceutical products in the areas of gastroenterology, rare diseases, plasma-derived therapies, oncology, vaccines, and neuroscience. The company provides its products under the Entyvio, Gattex/Revestive, Takecab/Vocinti, EOHILIA, Takhzyro, Advate, Elaprase, Replagal, Vpriv, Adynovate/Adynovi, Livtencity, ADZYNMA, Gammagard Liquid/Kiovig, Hyqvia, Cuvitru, Flexbumin, Adcetris, Leuplin/Enantone, Ninlaro, Iclusig, FRUZAQLA, Alunbrig, vyvanse/elvanse, Trintellix, and QDENGA brands. It has licensing and collaboration for the development and commercialization of products with Arrowhead Pharmaceuticals, Cour Pharmaceuticals, Engitix, Halozyme, Mirum Pharmaceuticals, Ucsd/Fortis Advisors, Zedira/Dr. Falk Pharma, Ac Immune, Acurastem, Anima Biotech, Biomarin, Denali Therapeutics, Luxna Biotech, Neurocrine Biosciences, Peptidream, Abbvie, Adimab, Ascentage Pharma, Crescendo Biologics, Exelixis, F-Star, Gsk, Heidelberg Pharma, Innovent Biologics, Keros Therapeutics, Kumquat Biosciences, Protagonist Therapeutics, Halozyme, Kamada, Johnson & Johnson/Momenta Pharmaceuticals, Previpharma, Novavax, Bridgene Biosciences, Charles River Laboratories, Iambic Therapeutics, Ipsen, Km Biologics, Massachusetts Institute Of Technology, and Nabla Bio. The company operates in Japan, the United States. Europe, Canada, Latin America, China, Asia, Russia/Commonwealth of Independent States, the Middle East, Oceania, and Africa. The company was founded in 1781 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "武田薬品工業",
+   "extract": "武田薬品工業株式会社 は、大阪府大阪市中央区道修町四丁目と東京都中央区日本橋本町二丁目に本社を置く日本の多国籍製薬企業である。タケダ、Takeda、武田薬品とも略称される。日本のメガ・ファーマであり、積極的なM&Aによって業績を拡大し続けている。2024年上半期時点で、海外売上比率は約90.9%に達している。2019年に買収したイギリスの製薬大手シャイアーを傘下に持つ。",
+   "url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E7%94%B0%E8%96%AC%E5%93%81%E5%B7%A5%E6%A5%AD"
+  },
+  "fetched": "2026-12-14"
+ },
+ "4503.T": {
+  "marketCap": 5008191913984,
+  "trailingPE": 13.019765,
+  "forwardPE": 9.670994,
+  "priceToBook": 2.527204,
+  "dividendYield": 2.87,
+  "returnOnEquity": 0.21440001,
+  "revenueGrowth": 0.201,
+  "operatingMargins": 0.23541,
+  "fullTimeEmployees": 14099,
+  "website": "https://www.astellas.com",
+  "longBusinessSummary": "Astellas Pharma Inc. engages in the research, development, manufacture, sale, and supply of pharmaceuticals in Japan and internationally. The company offers XTANDI, a treatment for prostate cancer; XOSPATA, a treatment for acute myeloid leukemia; VYLOY, a treatment for gastric adenocarcinoma and esophagogastric junction adenocarcinoma; and PADCEV, a treatment for patients with metastatic urothelial carcinoma. It also provides VEOZAH, a treatment for vasomotor symptoms associated with menopause; IZERVAY, a treatment for age-related macular degeneration with geographic atrophy; Betanis/Myrabetriq/BETMIGA, a treatment for overactive bladder; and Prograf, an immunosuppressant. It offers its products to oncology, ophthalmology, urology, immunology, and women's health areas. The company was formerly known as Yamanouchi Pharmaceutical Co. Ltd. and changed its name to Astellas Pharma Inc. in April 2005. Astellas Pharma Inc. was founded in 1923 and is headquartered in Chuo, Japan.",
+  "wiki": {
+   "title": "アステラス製薬",
+   "extract": "アステラス製薬株式会社 は東京都中央区日本橋本町に本社を置く、日本の製薬会社である。2005年4月1日に山之内製薬と藤沢薬品工業が合併して発足した。日経平均株価およびTOPIX Large70、JPX日経インデックス400の構成銘柄の一つ。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B9%E3%83%86%E3%83%A9%E3%82%B9%E8%A3%BD%E8%96%AC"
+  },
+  "fetched": "2026-12-14"
+ },
+ "3549.T": {
+  "marketCap": 519870545920,
+  "trailingPE": 28.413857,
+  "forwardPE": 26.711128,
+  "priceToBook": 3.5925674,
+  "dividendYield": 1.22,
+  "returnOnEquity": 0.13188,
+  "revenueGrowth": 0.138,
+  "operatingMargins": 0.04828,
+  "fullTimeEmployees": 6355,
+  "website": "https://www.kusuri-aoki-hd.co.jp",
+  "longBusinessSummary": "Kusuri No Aoki Holdings Co., Ltd. engages in the retail sale of pharmaceutical, cosmetic, and daily good products in Japan. The company offers medicines; health foods such, as vitamin supplements and dietary supplements; first aid supplies; health management and medical supplies; beauty counseling cosmetics; and facial care products, including face washes; andbody care products, such as body soaps. It also provides shampoos; toothpaste; diapers and other baby-related products, nursing care products, sanitary products, detergents, household goods, pet food, socks and underwear, clothing, and home appliances; and processed foods, daily foods, fresh foods, seasonings, sweets, drinks, and alcohol products. In addition, the company operates prescription dispensing pharmacies and drug store. Kusuri No Aoki Holdings Co., Ltd. was founded in 1869 and is based in Hakusan, Japan.",
+  "wiki": {
+   "title": "クスリのアオキホールディングス",
+   "extract": "株式会社クスリのアオキ は、石川県白山市に本社を置き、石川県を中心に中部・関東・近畿・東北・四国にドラッグストア（薬店）チェーンを展開する企業。持株会社の株式会社クスリのアオキホールディングス が東京証券取引所スタンダード市場と名古屋証券取引所メイン市場に上場している。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%B9%E3%83%AA%E3%81%AE%E3%82%A2%E3%82%AA%E3%82%AD"
+  },
+  "fetched": "2026-12-14"
+ },
+ "9622.T": {
+  "marketCap": 38566649856,
+  "trailingPE": 9.141726,
+  "forwardPE": null,
+  "priceToBook": 1.0743233,
+  "dividendYield": 4.71,
+  "returnOnEquity": 0.12137,
+  "revenueGrowth": 0.076,
+  "operatingMargins": 0.075830005,
+  "fullTimeEmployees": 990,
+  "website": "https://www.space-tokyo.co.jp",
+  "longBusinessSummary": "Space Co.,Ltd., together with its subsidiaries, engages in the planning, design, supervision, and construction of commercial facilities in Japan. The company's commercial facilities include shopping centers, department stores, specialty stores, and restaurants. It is also involved in the planning, design, supervision, and construction of museums and other cultural, sports, and entertainment facilities, as well as urban development, regional development, and environmental improvement projects; and planning, design, production, sale, and import and export of exhibition equipment and display fixtures, indoor and outdoor decorative items, and furniture. It also engages in the purchase and sale of secondhand goods and entrusted services; and business incidental to all preceding items. In addition, the company plans, designs, supervises, and executes construction and interior finishing works; and plans, designs, supervises, and constructs projects related to shows and exhibitions. Further, it is involved in the planning, design, and production related to public relations and advertising; research, consultation, and publishing related to various items; provision of information; and real estate dealings, leasing, and brokerage activities. Space Co.,Ltd. was founded in 1948 and is headquartered in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-14"
+ },
+ "4718.T": {
+  "marketCap": 53072572416,
+  "trailingPE": 18.21039,
+  "forwardPE": 24.221312,
+  "priceToBook": 3.28643,
+  "dividendYield": 2.31,
+  "returnOnEquity": 0.18933001,
+  "revenueGrowth": 0.097,
+  "operatingMargins": 0.122480005,
+  "fullTimeEmployees": 1109,
+  "website": "https://www.waseda-ac.co.jp",
+  "longBusinessSummary": "Waseda Academy Co., Ltd. operates and manages schools for elementary, junior high, and high school students. The company operates schools; and franchise schools under the Kobetsu Shingakukan brand. Waseda Academy Co., Ltd. was incorporated in 1974 and is headquartered in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-14"
  }
 }
