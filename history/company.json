@@ -209,23 +209,23 @@
   "fetched": "2026-11-14"
  },
  "3092.T": {
-  "marketCap": 1015391584256,
-  "trailingPE": 21.054987,
-  "forwardPE": 6.8698497,
-  "priceToBook": 11.083663,
-  "dividendYield": 3.45,
-  "returnOnEquity": 0.52045,
-  "revenueGrowth": 0.064,
-  "operatingMargins": 0.30424,
-  "fullTimeEmployees": 1894,
-  "website": "https://corp.zozo.com",
-  "longBusinessSummary": "ZOZO, Inc. operates online shopping Websites in Japan. It operates ZOZOTOWN a fashion online shopping website that includes services, such as ZOZOUSED, a website for secondhand/vintage apparel; ZOZOCOSME, an online cosmetic store; ZOZOSHOES, a shoe-specialized zone; and ZOZOVILLA that brings together domestic and international brands. It also operates WEAR, an outfit-sharing app; ZOZOFIT, a 3D body scanning technology solution; ZOZOMO, and online merges offline platform that offers fulfillment support and reservation services; ZOZOMETRY that offers measurement process optimization service for businesses; ZOZOGLASS, a skin tone capturing device that solves customers' challenge of cosmetic product color selection; ZOZOMAT, a 3D feet measuring tool; ZOZOSUIT, a 3D body measurement service; and PayPay mall. In addition, it engages in the advertisement business. The company was formerly known as Start Today Co., Ltd. and changed its name to ZOZO, Inc. in October 2018. ZOZO, Inc. was incorporated in 1998 and is headquartered in Chiba, Japan. ZOZO, Inc. is a subsidiary of Z Intermediate Holdings Co.,Ltd.",
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
   "wiki": {
    "title": "ZOZO",
    "extract": "株式会社ZOZO は、千葉県千葉市稲毛区に本社を置く、ファッション通販サイトを運営するインターネット企業。LINEヤフー（ソフトバンクグループ）の連結子会社である。",
    "url": "https://ja.wikipedia.org/wiki/ZOZO"
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-16"
  },
  "9042.T": {
   "marketCap": 1146559135744,
@@ -3608,5 +3608,145 @@
   "longBusinessSummary": "Waseda Academy Co., Ltd. operates and manages schools for elementary, junior high, and high school students. The company operates schools; and franchise schools under the Kobetsu Shingakukan brand. Waseda Academy Co., Ltd. was incorporated in 1974 and is headquartered in Tokyo, Japan.",
   "wiki": null,
   "fetched": "2026-12-14"
+ },
+ "6367.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "ダイキン工業",
+   "extract": "ダイキン工業株式会社（ダイキンこうぎょう）は、大阪府大阪市北区梅田に本社を置き、約170か国に事業展開し世界五大陸42か国に拠点を持つ空調機、化学製品メーカー。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%82%AD%E3%83%B3%E5%B7%A5%E6%A5%AD"
+  },
+  "fetched": "2026-12-16"
+ },
+ "9009.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "京成電鉄",
+   "extract": "京成電鉄株式会社 は、千葉県市川市に本社を置く、東京都区部東部と千葉県北部に鉄道路線を有する鉄道事業者。大手私鉄の一つであり、京成グループの中核企業である。",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E6%88%90%E9%9B%BB%E9%89%84"
+  },
+  "fetched": "2026-12-16"
+ },
+ "7947.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "エフピコ",
+   "extract": "株式会社エフピコ は、広島県福山市に本社を置く食品容器の製造・販売等の会社である。食品容器製造では最大手で、シェアの3割を占めている。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%95%E3%83%94%E3%82%B3"
+  },
+  "fetched": "2026-12-16"
+ },
+ "4228.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "積水化成品工業",
+   "extract": "積水化成品工業株式会社 は、発泡樹脂（EPS=発泡スチロール）を製造する最大手の企業である。",
+   "url": "https://ja.wikipedia.org/wiki/%E7%A9%8D%E6%B0%B4%E5%8C%96%E6%88%90%E5%93%81%E5%B7%A5%E6%A5%AD"
+  },
+  "fetched": "2026-12-16"
+ },
+ "1898.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "世紀東急工業",
+   "extract": "世紀東急工業株式会社（せいきとうきゅうこうぎょう）は、東京都港区に本社を置く建設会社。略称は、世紀工（せいきこう）。JPX日経中小型株指数の構成銘柄の一つ。",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%B4%80%E6%9D%B1%E6%80%A5%E5%B7%A5%E6%A5%AD"
+  },
+  "fetched": "2026-12-16"
+ },
+ "3539.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": null,
+  "fetched": "2026-12-16"
+ },
+ "4771.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": null,
+  "fetched": "2026-12-16"
+ },
+ "2294.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": null,
+  "fetched": "2026-12-16"
  }
 }
