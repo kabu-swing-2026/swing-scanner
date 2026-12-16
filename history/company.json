@@ -2807,19 +2807,23 @@
   "fetched": "2026-12-04"
  },
  "9790.T": {
-  "marketCap": 66367352832,
-  "trailingPE": 13.271592,
-  "forwardPE": 16.385912,
-  "priceToBook": 2.1202269,
-  "dividendYield": 2.44,
+  "marketCap": 66677481472,
+  "trailingPE": 13.33361,
+  "forwardPE": 16.46248,
+  "priceToBook": 2.1301343,
+  "dividendYield": 2.34,
   "returnOnEquity": 0.16935,
   "revenueGrowth": -0.034,
   "operatingMargins": 0.42556998,
   "fullTimeEmployees": 556,
   "website": "https://hd.fukuicompu.co.jp",
   "longBusinessSummary": "Fukui Computer Holdings,Inc. develops and sells package CAD products for the construction industry in Japan. The company offers ARCHITREND Zero, a 3D architectural CAD system for design works; ARCHITREND ONE, a design connect service; ARCHITREND VR, a virtual space experience system; Madorichi, a floor plan creation app; Rinobechi, a survey app for ipad/iphone; ARCHITREND Modelio, a housing presentation software; ARCHITREND Renovation Palette, a renovation photo simulator; DandAll, an equipment and material delivery and lifting service; one-site plus, a field digitalization tool; ARCHITREND Modelio, a housing presentation software; ARCHITREND One, a design connect service; and ARCHITREND land subdivision simulation, a residential land development planning software. In addition, it provides GLOOBE, a BIM architectural design and construction support system; iplanview, a housing sales platform; GLOOBE VR, a virtual space experience system; 3Dcatalog.com, a building material, equipment, and housing site; Recofit, an AI-powered building material and renovation; ARCHI Box, a presentation data sharing device; application support tool; and GLOOBE model viewer. The company was formerly known as Fukui Computer, Inc. and changed its name to Fukui Computer Holdings,Inc. in July 2012. Fukui Computer Holdings,Inc. was incorporated in 1979 and is based in Fukui, Japan.",
-  "wiki": null,
-  "fetched": "2026-12-04"
+  "wiki": {
+   "title": "福井コンピュータホールディングス",
+   "extract": "福井コンピュータホールディングス株式会社 は、福井県福井市に本社を置く独立系大手ソフトメーカーグループの持株会社である。東証プライム上場。",
+   "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E4%BA%95%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
+  },
+  "fetched": "2026-12-17"
  },
  "4053.T": {
   "marketCap": 23458000896,
@@ -3330,11 +3334,11 @@
   "fetched": "2026-12-10"
  },
  "6070.T": {
-  "marketCap": 32699654144,
-  "trailingPE": 9.892876,
-  "forwardPE": 14.019358,
-  "priceToBook": 1.960646,
-  "dividendYield": 4.38,
+  "marketCap": 33971044352,
+  "trailingPE": 10.277518,
+  "forwardPE": 14.564442,
+  "priceToBook": 2.0368774,
+  "dividendYield": 4.24,
   "returnOnEquity": 0.21250999,
   "revenueGrowth": 0.052,
   "operatingMargins": 0.107889995,
@@ -3342,7 +3346,7 @@
   "website": "https://www.careerlink.co.jp",
   "longBusinessSummary": "Careerlink Co., Ltd. provides human resource services in Japan. It offers personnel services for BPO-related businesses, including dispatching of personnel to BPO businesses that are struggling from labor shortages; CRM-related services; general office work services, such as dispatching of human resources for various general administrative work and office work. Careerlink Co., Ltd. was incorporated in 1996 and is headquartered in Tokyo, Japan.",
   "wiki": null,
-  "fetched": "2026-12-10"
+  "fetched": "2026-12-17"
  },
  "9706.T": {
   "marketCap": null,
@@ -3705,34 +3709,42 @@
   "fetched": "2026-12-16"
  },
  "3539.T": {
-  "marketCap": null,
-  "trailingPE": null,
-  "forwardPE": null,
-  "priceToBook": null,
-  "dividendYield": null,
-  "returnOnEquity": null,
-  "revenueGrowth": null,
-  "operatingMargins": null,
-  "fullTimeEmployees": null,
-  "website": null,
-  "longBusinessSummary": null,
-  "wiki": null,
-  "fetched": "2026-12-16"
+  "marketCap": 82745425920,
+  "trailingPE": 16.824255,
+  "forwardPE": 8.288608,
+  "priceToBook": 1.6984552,
+  "dividendYield": 1.53,
+  "returnOnEquity": 0.103590004,
+  "revenueGrowth": 0.038,
+  "operatingMargins": 0.04328,
+  "fullTimeEmployees": 1543,
+  "website": "https://www.jm-holdings.co.jp",
+  "longBusinessSummary": "JM Holdings Co.,Ltd. engages in the supermarket and other business in Japan. The company is involved in the restaurant, event-related, and outsourcing businesses, as well as wholesale and retail of meat. It also engages in the facility operation and management, and rice retail businesses. JM Holdings Co.,Ltd. was formerly known as Japan Meat Co.,Ltd. The company was founded in 1945 and is headquartered in Tsuchiura, Japan.",
+  "wiki": {
+   "title": "JMホールディングス",
+   "extract": "株式会社ジャパンミート は、茨城県を中心に関東地方で店舗を展開するスーパーマーケットチェーン。株式会社JMホールディングスの完全子会社。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%83%9F%E3%83%BC%E3%83%88"
+  },
+  "fetched": "2026-12-17"
  },
  "4771.T": {
-  "marketCap": null,
-  "trailingPE": null,
-  "forwardPE": null,
-  "priceToBook": null,
-  "dividendYield": null,
-  "returnOnEquity": null,
-  "revenueGrowth": null,
-  "operatingMargins": null,
-  "fullTimeEmployees": null,
-  "website": null,
-  "longBusinessSummary": null,
-  "wiki": null,
-  "fetched": "2026-12-16"
+  "marketCap": 46448205824,
+  "trailingPE": 13.049623,
+  "forwardPE": 44.539005,
+  "priceToBook": 2.8393059,
+  "dividendYield": 1.9,
+  "returnOnEquity": 0.23787001,
+  "revenueGrowth": 0.309,
+  "operatingMargins": 0.21099001,
+  "fullTimeEmployees": 990,
+  "website": "https://www.fmltd.co.jp",
+  "longBusinessSummary": "F&M Co.,Ltd. provides management support and accounting services for medium and small businesses, and individual business owners. It operates through five segments: Accounting Services Business, Consulting services business, Business Solution Business, Real Estate rental Business and System development business segments. The company offers accounting services for individual business owners and small businesses; and consulting services provides various information services to the general affairs and accounting departments of small and medium-sized enterprises, ISO/P mark/HACCP certification service, and subsidy application support services. It also provides Office Station, an ala carte type human resource and labor cloud software; back-office consulting for small and medium-sized enterprises; financial and subsidy application support services for small and medium-sized enterprises; ISO and privacy mark consulting; support services for accounting firms; and support services for social insurance and labor consultant offices. In addition, the company operates a computer classroom for seniors, as well as business school for business owners, executives, and business successors. The company was formerly known as The Flower Co. and changed its name to F&M Co.,Ltd. in December 1993. F&M Co.,Ltd. was incorporated in 1990 and is headquartered in Osaka, Japan.",
+  "wiki": {
+   "title": "エフアンドエム",
+   "extract": "株式会社エフアンドエムは、大阪府吹田市に本社を置く中小企業向け情報サービス会社。東京証券取引所スタンダード市場上場企業。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%95%E3%82%A2%E3%83%B3%E3%83%89%E3%82%A8%E3%83%A0"
+  },
+  "fetched": "2026-12-17"
  },
  "2294.T": {
   "marketCap": null,
