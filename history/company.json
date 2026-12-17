@@ -38,14 +38,14 @@
   "fetched": "2026-12-14"
  },
  "9434.T": {
-  "marketCap": 11505116381184,
-  "trailingPE": 20.662651,
-  "forwardPE": 20.716135,
-  "priceToBook": 3.6890788,
-  "dividendYield": 3.66,
+  "marketCap": 11687204749312,
+  "trailingPE": 20.989672,
+  "forwardPE": 21.044003,
+  "priceToBook": 3.7474647,
+  "dividendYield": 3.61,
   "returnOnEquity": 0.14992,
   "revenueGrowth": 0.139,
-  "operatingMargins": 0.12744,
+  "operatingMargins": 0.13504,
   "fullTimeEmployees": 58432,
   "website": "https://www.softbank.jp",
   "longBusinessSummary": "SoftBank Corp., together with its subsidiaries, provides mobile communications and fixed-line telecommunications and ISP services in Japan. It operates through Consumer, Enterprise, Distribution, Media/E-commerce, Financial, and others segments. The Consumer segment offers mobile services to individual customers; sells mobile devices; broadband, and supplies electric power. The Enterprise segment provides mobile services to enterprise customers; data centers, cloud services, security, global services, AI, and digital marketing. The Distribution segment sells software, mobile accessories, IoT products. The Media E-Commerce segment provides internet, communication, and advertising related services. The Financial segment offers cashless payment services such as QR code, payments and credit cards, financial services such as banking and asset management, and credit cards, electronic money. It also engages in the planning and production of digital media and content. The company was formerly known as SoftBank Mobile Corp. and changed its name to SoftBank Corp. in May 2015. SoftBank Corp. was incorporated in 1986 and is headquartered in Minato, Japan.",
@@ -54,7 +54,7 @@
    "extract": "ソフトバンク株式会社 は、携帯電話などの移動体通信（MNO）や、長距離・国際通信を提供する日本の大手総合通信キャリア。2015年7月1日に、旧商号のソフトバンクモバイル株式会社から変更した。持株会社であるソフトバンクグループ株式会社（SBG）の連結子会社。東京都港区の東京ポートシティ竹芝に本社を置く。",
    "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%83%90%E3%83%B3%E3%82%AF"
   },
-  "fetched": "2026-11-13"
+  "fetched": "2026-12-17"
  },
  "7751.T": {
   "marketCap": 4026621231104,
@@ -171,11 +171,11 @@
   "fetched": "2026-11-13"
  },
  "9532.T": {
-  "marketCap": 2225647910912,
-  "trailingPE": 18.37038,
-  "forwardPE": 20.28718,
-  "priceToBook": 1.2138948,
-  "dividendYield": 2.2,
+  "marketCap": 2214395904000,
+  "trailingPE": 18.436363,
+  "forwardPE": 20.259829,
+  "priceToBook": 1.2122583,
+  "dividendYield": 2.22,
   "returnOnEquity": 0.06929,
   "revenueGrowth": 0.121,
   "operatingMargins": 0.06937,
@@ -187,7 +187,7 @@
    "extract": "大阪ガス株式会社 は、主に近畿地方（関西エリア）を販売エリアとするガス会社。略称は大ガス（ダイガス）。東京ガス、東邦ガス、西部ガスと並ぶ大手4大都市ガス事業者の一つである。日経平均株価及びJPX日経インデックス400の構成銘柄の一つ。",
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E3%82%AC%E3%82%B9"
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-17"
  },
  "2897.T": {
   "marketCap": 853523628032,
@@ -3760,5 +3760,81 @@
   "longBusinessSummary": null,
   "wiki": null,
   "fetched": "2026-12-16"
+ },
+ "3003.T": {
+  "marketCap": 1461310849024,
+  "trailingPE": 11.865713,
+  "forwardPE": 14.127881,
+  "priceToBook": 1.5370411,
+  "dividendYield": 3.81,
+  "returnOnEquity": 0.13449,
+  "revenueGrowth": 0.274,
+  "operatingMargins": 0.22889,
+  "fullTimeEmployees": 3495,
+  "website": "https://www.hulic.co.jp",
+  "longBusinessSummary": "Hulic Co., Ltd. engages in holding, leasing, brokerage, and selling of real estate properties in Japan. Its property portfolio includes offices, bank branches, commercial facilities, hotels, and senior living facilities. The company also engages in planning, designing, assessment, order, supervision, and consulting of construction work; general construction; property and hotel management; asset management and insurance agency businesses; development and management of renewable energy power plants and storage systems; electricity retailing; consulting on other matters related to renewable energy and decarbonization; management and holding stock of agricultural company; and operation of private tuition schools under the TOMAS brand, as well as provides child education and tourism-related services. In addition, it offers renewal, renovation, and conversion of properties services. The company was formerly known as Nihonbashi Kogyo Co., Ltd and changed its name to Hulic Co., Ltd. in 2007. Hulic Co., Ltd. was incorporated in 1931 and is headquartered in Chuo, Japan.",
+  "wiki": {
+   "title": "ヒューリック",
+   "extract": "ヒューリック株式会社 は、東京都中央区日本橋大伝馬町に本社を置く不動産の保有賃貸業・投資開発事業を柱とする不動産会社。旧富士銀行（現みずほ銀行）の店舗、社宅等の不動産を多く保有しており、みずほフィナンシャルグループとの関係が強い。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%83%E3%82%AF"
+  },
+  "fetched": "2026-12-17"
+ },
+ "7867.T": {
+  "marketCap": 460034146304,
+  "trailingPE": 29.355228,
+  "forwardPE": 24.820059,
+  "priceToBook": 4.026875,
+  "dividendYield": 1.5,
+  "returnOnEquity": 0.14172,
+  "revenueGrowth": 0.264,
+  "operatingMargins": 0.09838,
+  "fullTimeEmployees": 2574,
+  "website": "https://www.takaratomy.co.jp",
+  "longBusinessSummary": "TOMY Company, Ltd. plans, together with its subsidiaries, plans, manufactures, and sells toys, toy-related products, and baby products in Japan, Asia, Europe, the Americas, and Oceania. The company offers various toy products, including cars, miniature cars, trains, dolls, fashion, role-playing items, house play, capsule toys, amusement machines, trading card games, hobby products, pretend play, care, plush toys, educational toys, robots, figures, transformation/combination, collectibles, card games, trading card games, battle, game, app games, programming, blocks, edutainment, English, drawing, making toys, communication, party, toy smartphone, toy PCs, eco toys, and accessible-design toys brands such as Tomica, Plarail, Licca-chan, Beyblade, and Transformers under brands such as Tomica, Plarail, Licca-chan, Beyblade, and Transformers. It also provides general merchandise and baby care products. In addition, the company engages in real estate rental activities. TOMY Company, Ltd. was founded in 1924 and is headquartered in Katsushika, Japan.",
+  "wiki": {
+   "title": "タカラトミー",
+   "extract": "株式会社タカラトミー は、東京都葛飾区立石に本社を置く日本の玩具メーカー。JPX日経インデックス400の構成銘柄の一つ。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%AB%E3%83%A9%E3%83%88%E3%83%9F%E3%83%BC"
+  },
+  "fetched": "2026-12-17"
+ },
+ "2612.T": {
+  "marketCap": 94169423872,
+  "trailingPE": 32.094116,
+  "forwardPE": null,
+  "priceToBook": 2.480819,
+  "dividendYield": 1.42,
+  "returnOnEquity": 0.07921,
+  "revenueGrowth": 0.051,
+  "operatingMargins": 0.09875,
+  "fullTimeEmployees": 530,
+  "website": "https://www.kadoya.com",
+  "longBusinessSummary": "Kadoya Sesame Mills Incorporated engages in the development, manufacture, and sale of sesame oil products in Japan. The company operates through the Sesame Oil and Food Sesame Business segments. The company offers cooking oil, such as pure and hot sesame oil, as well as defatted sesame. It also provides edible sesame products comprising sesame paste and roasted sesame seed; sesame seed meal; sesame paste; and related products. The company's products are used in general households and restaurants, as well as raw materials for processed food. It offers its products for retail and food service/industrial uses. The company was founded in 1858 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "かどや製油",
+   "extract": "かどや製油株式会社 は、東京都品川区北品川5丁目に本社を置く、ごま油を主とした食用油の製造販売をおこなう企業である。1858年（安政5年）創業。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%A9%E3%82%84%E8%A3%BD%E6%B2%B9"
+  },
+  "fetched": "2026-12-17"
+ },
+ "8093.T": {
+  "marketCap": 21877942272,
+  "trailingPE": 10.043387,
+  "forwardPE": null,
+  "priceToBook": 0.65490836,
+  "dividendYield": 4.22,
+  "returnOnEquity": 0.07107,
+  "revenueGrowth": 0.034,
+  "operatingMargins": 0.03865,
+  "fullTimeEmployees": 659,
+  "website": "https://www.kbk.co.jp",
+  "longBusinessSummary": "Kyokuto Boeki Kaisha, Ltd. primarily operates as an engineering trading company in Japan and internationally. The company operates through Industrial equipment related department, Industrial materials related department, and Machine parts related department segments. It is involved in the import, export, wholesale, sale, and agent services related to machinery, equipment, materials, measuring instruments, gauges, vessels, vehicles, hardware, chemical engineering products, explosives, foodstuffs, textiles and textile products, pharmaceuticals, medical devices, and other general merchandise; aircrafts; space appliances and parts; computers and parts; power generation facilities, control devices, and monitoring devices and parts; bridges; boilers; turbines; communication systems; pollution control devices, such as water treatment devices and atmospheric contamination analyzer; devices related to natural resource exploration, analysis and excavation, and parts; alcoholic beverages and drinking water; agrochemicals, herbicides, feeds, feed additives, fertilizers, and fertilizer additives and related materials; and fuel, medical supplies, fuel cells, and related materials. The company also provides repair and maintenance services related to the machinery, devices, and facilities; engages in acquisition, planning, licensing, sale, repair, maintenance, and brokering of computer system technology and software; and computer-based information processing and provision, and advertising activities. In addition, it offers general leasing, transportation, construction contracting, temporary staffing, life insurance, and non-life insurance agency services. Kyokuto Boeki Kaisha, Ltd. was incorporated in 1947 and is headquartered in Chiyoda, Japan.",
+  "wiki": {
+   "title": "極東貿易",
+   "extract": "極東貿易株式会社 は、東京都千代田区大手町2丁目に本社を置く、主として産業向け機械・設備および高機能材料を扱う独立系の大手専門商社である。商社でありながら、技術提案、導入・据付、運用・保守まで一貫した技術サポートができるエンジニアリング商社（技術商社）であることが大きな特徴。1947年（昭和22年）設立、東京証券取引所プライム市場に上場している。",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A5%B5%E6%9D%B1%E8%B2%BF%E6%98%93"
+  },
+  "fetched": "2026-12-17"
  }
 }
