@@ -57,11 +57,11 @@
   "fetched": "2026-12-17"
  },
  "7751.T": {
-  "marketCap": 4026621231104,
-  "trailingPE": 12.21621,
-  "forwardPE": 13.330023,
-  "priceToBook": 1.2103014,
-  "dividendYield": 3.34,
+  "marketCap": 4090783334400,
+  "trailingPE": 12.410881,
+  "forwardPE": 13.542443,
+  "priceToBook": 1.229588,
+  "dividendYield": 3.3,
   "returnOnEquity": 0.1103,
   "revenueGrowth": 0.049,
   "operatingMargins": 0.10321,
@@ -73,7 +73,7 @@
    "extract": "キヤノン株式会社 は、東京都大田区に本社を置く、カメラ・ビデオをはじめとする映像機器、プリンタ、複写機をはじめとする事務機器、デジタルマルチメディア機器や半導体・ディスプレイ製造装置（露光装置、蒸着装置）などを製造する日本の大手精密機器メーカーである。",
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A4%E3%83%8E%E3%83%B3"
   },
-  "fetched": "2026-11-13"
+  "fetched": "2026-12-18"
  },
  "4307.T": {
   "marketCap": 3367328022528,
@@ -228,11 +228,11 @@
   "fetched": "2026-12-16"
  },
  "9042.T": {
-  "marketCap": 1146559135744,
-  "trailingPE": 14.968663,
-  "forwardPE": 15.206225,
-  "priceToBook": 1.0011463,
-  "dividendYield": 2.03,
+  "marketCap": 1162556604416,
+  "trailingPE": 15.238935,
+  "forwardPE": 15.4184475,
+  "priceToBook": 1.0151175,
+  "dividendYield": 2.01,
   "returnOnEquity": 0.06874,
   "revenueGrowth": 0.046,
   "operatingMargins": 0.09761,
@@ -244,7 +244,7 @@
    "extract": "阪急阪神ホールディングス株式会社 は、阪急電鉄・阪神電気鉄道・阪急阪神不動産・阪急交通社・阪急阪神エクスプレスの5社を中核会社とする純粋持株会社。エイチ・ツー・オー リテイリング、東宝とともに阪急阪神東宝グループ の中核企業である。",
    "url": "https://ja.wikipedia.org/wiki/%E9%98%AA%E6%80%A5%E9%98%AA%E7%A5%9E%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
   },
-  "fetched": "2026-11-14"
+  "fetched": "2026-12-18"
  },
  "2587.T": {
   "marketCap": 1655929176064,
@@ -3836,5 +3836,81 @@
    "url": "https://ja.wikipedia.org/wiki/%E6%A5%B5%E6%9D%B1%E8%B2%BF%E6%98%93"
   },
   "fetched": "2026-12-17"
+ },
+ "4452.T": {
+  "marketCap": 3724888768512,
+  "trailingPE": 26.702557,
+  "forwardPE": 15.917877,
+  "priceToBook": 3.3771338,
+  "dividendYield": 1.91,
+  "returnOnEquity": 0.12916,
+  "revenueGrowth": 0.058,
+  "operatingMargins": 0.11258,
+  "fullTimeEmployees": 31514,
+  "website": "https://www.kao.com/jp",
+  "longBusinessSummary": "Kao Corporation develops and sells hygiene living care, health beauty care, life care, cosmetics, and chemical products in Japan. It offers fabric, kitchen, home, and sanitary care products; facial, body, hair, and oral care, hair styling and color, salon, in-bathroom health care, and warming products; and self-selection cosmetics, as well as provides cosmetics counselling services. It also provides oleo chemicals, such as oleochemicals, fat and oil derivatives, surfactants, and fragrances; water-reducing admixtures for concrete, casting sand binders, plastics additives, and process chemicals for various industries; and toners/toner binders, inkjet ink colorants, ink, fine polishing agents and cleaners for hard disk, and materials and process chemicals for semiconductor. The company was formerly known as Kao Soap Co., Ltd. and changed its name to Kao Corporation in 1982. Kao Corporation was founded in 1887 and is headquartered in Chuo, Japan.",
+  "wiki": {
+   "title": "花王",
+   "extract": "花王株式会社 は、東京都中央区日本橋茅場町一丁目に本社を置く大手消費財化学メーカーである。",
+   "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E7%8E%8B"
+  },
+  "fetched": "2026-12-18"
+ },
+ "9735.T": {
+  "marketCap": 2978184953856,
+  "trailingPE": 26.203005,
+  "forwardPE": 32.083893,
+  "priceToBook": 2.3023405,
+  "dividendYield": 1.59,
+  "returnOnEquity": 0.09358,
+  "revenueGrowth": 0.06,
+  "operatingMargins": 0.12944001,
+  "fullTimeEmployees": 65094,
+  "website": "https://www.secom.co.jp",
+  "longBusinessSummary": "SECOM CO., LTD., together with its subsidiaries, provides security services in Japan and internationally. The company operates through Security Services, Fire Protection Services, Medical Services, Insurance Services, Geospatial Information Services, BPO and ICT Services, and Others segment. Its Security Services segment offers static guard, armored car, merchandise, and other services, as well as online security systems. The Fire Protection Services segment provides fire alarm systems, fire extinguishing systems, and maintenance services to office buildings, production facilities, tunnels, cultural properties, ships, and residences. Its Medical Services segment offers home medical services, including home nursing services and pharmaceutical dispensing services and home delivery services; operation of residences for seniors; sales of electronic medical report systems, medical equipment, and pharmaceutical products; personal care services, and the leasing of real estate for medical institutions. The Insurance Services Segment provides fire insurance, automobile insurance, and cancer treatment insurance services. Its Geospatial Information Services segment offers geospatial information services to national and local governments; private sector customers; and overseas government agencies. The BPO and ICT Services segment provides business continuity planning (BCP) support, information security services, cloud-based services and authentication services centering on the data centers, as well as BPO-related services including operation of contact center services. Its Other Services segment offers real estate leasing, construction, and installation services. The company was incorporated in 1962 and is headquartered in Shibuya, Japan.",
+  "wiki": {
+   "title": "セコム",
+   "extract": "セコム株式会社 は、東京都渋谷区神宮前（原宿）に本社を置く、日本初の警備サービス会社である。警備業界では国内首位。セコムグループは、日本国内の他、海外21の国と地域に事業展開している。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%82%B3%E3%83%A0"
+  },
+  "fetched": "2026-12-18"
+ },
+ "1815.T": {
+  "marketCap": 65312235520,
+  "trailingPE": 12.286044,
+  "forwardPE": 10.077519,
+  "priceToBook": 0.84445864,
+  "dividendYield": 5.02,
+  "returnOnEquity": 0.069749996,
+  "revenueGrowth": 0.047,
+  "operatingMargins": 0.03737,
+  "fullTimeEmployees": 1837,
+  "website": "https://www.tekken.co.jp",
+  "longBusinessSummary": "Tekken Corporation engages in the civil engineering and construction work business in Japan, Asia, and internationally. It operates through Civil Engineering, Architectural Construction, Real Estate, Incidental Business, and Other segments. The company develops social infrastructure projects, such as roads, tunnels, bridges, water supply and sewage systems, and riverbank revetments; railroad infrastructure, including railway viaducts, bridges, tunnels, stations, station buildings, and railyards; and construction buildings, such as condominiums, schools, and medical and welfare facilities. It is also involved in real estate development and leasing; building renovation; consulting services; agriculture, renewable energy, and early paulownia afforestation; sale of construction equipment and environmental products; non-life insurance agency; security services; machinery rental; temporary staffing; administrative outsourcing; manufacture, sale, and transportation of materials and machinery for civil engineering and construction work; and rental and repair of machinery for civil engineering and construction work. In addition, the company provides construction and technical guidance for civil engineering and building work; planning and consulting services for civil engineering and construction projects; training and education services for architectural engineering; and business support services for construction works. Further, it engages in the planning, development, production, and sale of publications, printed materials, videos, and digital content; provision of civil engineering construction management services; operation of strawberry tourist farm; and supply and sale of electricity generated from small wood biomass gasification power and small-scale hydropower. Tekken Corporation was incorporated in 1944 and is headquartered in Chiyoda, Japan.",
+  "wiki": {
+   "title": "鉄建建設",
+   "extract": "鉄建建設株式会社（てっけんけんせつ）は、東京都千代田区に本社を置くゼネコン（総合建設業）である。東日本旅客鉄道株式会社（JR東日本）の持分法適用会社である。東京証券取引所プライム市場に上場している。なお「鉄建公団」の名称で知られた旧・日本鉄道建設公団（現在の鉄道建設・運輸施設整備支援機構）との資本的な関係は一切無い。駅・鉄道分野で大きな実績を持つ総合建設会社である。",
+   "url": "https://ja.wikipedia.org/wiki/%E9%89%84%E5%BB%BA%E5%BB%BA%E8%A8%AD"
+  },
+  "fetched": "2026-12-18"
+ },
+ "1960.T": {
+  "marketCap": 30094346240,
+  "trailingPE": 8.797128,
+  "forwardPE": null,
+  "priceToBook": 0.86259854,
+  "dividendYield": 4.31,
+  "returnOnEquity": 0.10773,
+  "revenueGrowth": 0.324,
+  "operatingMargins": 0.06216,
+  "fullTimeEmployees": 1483,
+  "website": "https://www.suntec-sec.jp",
+  "longBusinessSummary": "Sanyo Engineering & Construction Inc. engages in the electric facility construction business in Japan and internationally. The company constructs drainage facilities, engages in internal wiring construction, power supply construction, and air conditioning supply construction. It also offers indoor and outdoor electrical equipment construction, internal communication equipment construction, designs and constructs electrical and instrumentation equipment construction and installation, power transmission and distribution line construction, power generation and transformation facilities, air conditioning equipment construction, water supply and drainage equipment, high and low voltage distribution boards, various distribution boards, distribution boards, control boards, monitoring boards, operation panels, etc. Additionally, it sells and maintains electrical equipment, and generates solar power. The company was founded in 1937 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "サンテック (企業)",
+   "extract": "株式会社サンテックは、東京都千代田区に本社を置く独立系電気工事会社の大手企業である。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%83%86%E3%83%83%E3%82%AF_(%E4%BC%81%E6%A5%AD)"
+  },
+  "fetched": "2026-12-18"
  }
 }
