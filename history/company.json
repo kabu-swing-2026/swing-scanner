@@ -905,19 +905,23 @@
   "fetched": "2026-11-17"
  },
  "6191.T": {
-  "marketCap": 33863561216,
-  "trailingPE": 29.963139,
-  "forwardPE": 19.123907,
-  "priceToBook": 2.3908937,
-  "dividendYield": 9.78,
-  "returnOnEquity": 0.06568,
-  "revenueGrowth": 0.336,
-  "operatingMargins": 0.074499995,
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
   "fullTimeEmployees": null,
-  "website": "https://www.airtrip.co.jp",
-  "longBusinessSummary": "AirTrip Corp. engages in the online travel agency business in Japan. The company operates AirTrip, a website that allows users to compare and book domestic and international travel content, and offers domestic and international airline tickets and hotel products to other media outlets as travel content. It also offers inbound travel agency services and Wi-Fi router rental services for tourists visiting Japan, as well as e-mail magazine distribution, live distribution, and web media services. In addition, the company provides Kanzashi Cloud, a comprehensive accommodation plan management tool, and Wakizashi Cloud, an automation tool for cancellation fee collection. Further, it engages in IT offshore development and investment businesses, as well as regional revitalization projects, including tourism and HR tech. Additionally, the company operates a matching platform for recruitment talent, engages in the car rental business, and provides education and training for engineers and career support. The company was formerly known as Evolable Asia Corp. and changed its name to AirTrip Corp. in January 2020. AirTrip Corp. was incorporated in 2007 and is based in Tokyo, Japan.",
-  "wiki": null,
-  "fetched": "2026-12-14"
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "エアトリ",
+   "extract": "株式会社エアトリ は、東京都港区に本社を置く企業。東京証券取引所プライム市場上場。総合旅行プラットフォーム「エアトリ」の運営を中心に、エアトリグループで全23事業を展開。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%A2%E3%83%88%E3%83%AA"
+  },
+  "fetched": "2026-12-23"
  },
  "9470.T": {
   "marketCap": 46035820544,
@@ -1291,42 +1295,42 @@
   "fetched": "2026-11-20"
  },
  "8766.T": {
-  "marketCap": 16202916167680,
-  "trailingPE": 49.82744,
-  "forwardPE": 1.1713521,
-  "priceToBook": 2.0078156,
-  "dividendYield": 2.77,
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
   "returnOnEquity": null,
-  "revenueGrowth": 0.001,
-  "operatingMargins": 0.09721,
-  "fullTimeEmployees": 67526,
-  "website": "https://www.tokiomarinehd.com",
-  "longBusinessSummary": "Tokio Marine Holdings, Inc. engages in the non-life and life insurance, and financial and general businesses in Japan, the United States, and internationally. The company provides personal lines, accident and health, absence management, workers' compensation, retirement services, energy, renewables, property, natural catastrophes, aviation and space, commercial auto/motor, fine arts and specie, agriculture TNC, equestrian and blood stock, life sciences, financial lines, professional indemnity, surety, liability, professional liability, IP, political risk/violence and terrorism, trade/business interruption, product recall, cyber, crisis management insurance, contingency and events, stop loss, treaty reinsurance, business package, contractors all risks, trade credit, Japanese business, high net worth, urban and spatial development, and consulting solutions; marine, cargo, and hull; nonprofit, education, and human services; and sports entertainment, and leisure solutions. It also operates in various business areas comprising non-life insurance/PC, life insurance, reinsurance, asset management, risk management services, professional service, health and wellness, financial services, insurance related services, solution business for social issues. The company was formerly known as Millea Holdings, Inc. and changed its name to Tokio Marine Holdings, Inc. in 2008. Tokio Marine Holdings, Inc. was founded in 1879 and is headquartered in Chiyoda, Japan.",
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
   "wiki": {
    "title": "東京海上ホールディングス",
    "extract": "東京海上ホールディングス株式会社 は東京海上日動火災保険、東京海上日動あんしん生命、日新火災海上保険などを傘下に置く日本の保険持株会社。東京都千代田区大手町の常盤橋タワーに本社を置く。",
    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E6%B5%B7%E4%B8%8A%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
   },
-  "fetched": "2026-11-20"
+  "fetched": "2026-12-23"
  },
  "8630.T": {
-  "marketCap": 6165002977280,
-  "trailingPE": 21.412607,
-  "forwardPE": 25.621862,
-  "priceToBook": 1.173285,
-  "dividendYield": 2.83,
-  "returnOnEquity": 0.1443,
-  "revenueGrowth": 0.326,
-  "operatingMargins": 0.15118,
-  "fullTimeEmployees": 55702,
-  "website": "https://www.sompo-hd.com",
-  "longBusinessSummary": "Sompo Holdings, Inc., together with its subsidiaries, provides property and casualty (P&C) insurance products and services in Japan and internationally. It operates through Domestic P&C Insurance Business, Overseas Insurance Business, Domestic Life Insurance Business, Nursing Care Business, and Other segments. The company offers small-amount and short-term insurance products. It also provides life insurance; defined contribution pension fund management services; services for security, health, and wellbeing; business continuity management and planning, enterprise risk management, and cybersecurity services; comprehensive healthcare services; nursing care; risk consulting; helpdesk and arrangement services for solutions; consultation and support services for health, caregiving, retirement funds, and work-care balance; investment advisory and management services; and research and consulting services. In addition, the company engages in the sale of investment trusts; and planning, development, sale, operation support, and maintenance services for welfare operations support software. Further, it is involved in the insurance agency, extended warranty, digital-related, asset management, and other businesses. The company was formerly known as Sompo Japan Nipponkoa Holdings, Inc. and changed its name to Sompo Holdings, Inc. in October 2016. Sompo Holdings, Inc. was incorporated in 2010 and is headquartered in Shinjuku, Japan.",
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
   "wiki": {
    "title": "SOMPOホールディングス",
    "extract": "SOMPOホールディングス株式会社 は、損害保険ジャパンをはじめとする保険会社を中心とした企業グループの持株会社である。 1888年創業の日本初の火災保険会社「東京火災」を起源とする。",
    "url": "https://ja.wikipedia.org/wiki/SOMPO%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
   },
-  "fetched": "2026-11-20"
+  "fetched": "2026-12-23"
  },
  "9007.T": {
   "marketCap": 606950785024,
@@ -2792,19 +2796,23 @@
   "fetched": "2026-12-04"
  },
  "3916.T": {
-  "marketCap": 34324238336,
-  "trailingPE": 17.195572,
-  "forwardPE": 8.566176,
-  "priceToBook": 3.915427,
-  "dividendYield": 3.32,
-  "returnOnEquity": 0.23945999,
-  "revenueGrowth": -0.001,
-  "operatingMargins": 0.11691,
-  "fullTimeEmployees": 1585,
-  "website": "https://www.ditgroup.jp",
-  "longBusinessSummary": "Digital Information Technologies Corporation operates as an information services company. The company focuses on commissioned development projects for end-users and information systems in various fields, including finance, pharmaceuticals, telecommunications, distribution, transportation, manufacturing, and the public sector. Its products include WebARGUS, a website security solution; xoBlos, a platform for Excel, which automates inefficient Excel-based tasks; DD-CONNECT, an outsourcing service for electronic contracts. The company also develops embedded systems development business, software for automotive devices, mobile devices, consumer electronics, and communication equipment; and offers verification services, including various laboratory tests. In addition, it sells Data Migration Box, a data migration tool; PDF-Xchange series, PDF integration software; USB memory stick type data erasure software; as well as system sales business. Digital Information Technologies Corporation was founded in 1982 and is headquartered in Chuo, Japan.",
-  "wiki": null,
-  "fetched": "2026-12-04"
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "デジタル・インフォメーション・テクノロジー",
+   "extract": "デジタル・インフォメーション・テクノロジー株式会社 は、東京都中央区八丁堀に本社を置く日本のシステムインテグレータ。JPX日経中小型株指数の構成銘柄の一つ。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A9%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC"
+  },
+  "fetched": "2026-12-23"
  },
  "9790.T": {
   "marketCap": 66677481472,
@@ -3912,5 +3920,103 @@
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%83%86%E3%83%83%E3%82%AF_(%E4%BC%81%E6%A5%AD)"
   },
   "fetched": "2026-12-18"
+ },
+ "3252.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "地主 (企業)",
+   "extract": "地主株式会社 は、東京都千代田区丸の内に本社を置く不動産会社。旧商号は日本商業開発株式会社。",
+   "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E4%B8%BB_(%E4%BC%81%E6%A5%AD)"
+  },
+  "fetched": "2026-12-23"
+ },
+ "3864.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "三菱製紙",
+   "extract": "三菱製紙株式会社（みつびしせいし）は、三菱グループと王子グループの製紙会社。日本の製紙業界では6位。塗工紙（高級光沢紙）などの印刷用紙を中心に、情報用紙、ティッシュペーパー、製紙用パルプ、写真、フィルター、感光剤などを製造し、近年は、不織布・ガラス繊維ペーパー、リチウムイオン電池セパレーターなどに注力している。三菱金曜会及び三菱広報委員会の会員企業である。",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E8%A3%BD%E7%B4%99"
+  },
+  "fetched": "2026-12-23"
+ },
+ "2153.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": null,
+  "fetched": "2026-12-23"
+ },
+ "6718.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": null,
+  "fetched": "2026-12-23"
+ },
+ "4918.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": null,
+  "fetched": "2026-12-23"
+ },
+ "4662.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": null,
+  "fetched": "2026-12-23"
  }
 }
