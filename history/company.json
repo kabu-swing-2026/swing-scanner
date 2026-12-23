@@ -1124,11 +1124,11 @@
   "fetched": "2026-11-18"
  },
  "7701.T": {
-  "marketCap": 1313536868352,
-  "trailingPE": 20.175673,
-  "forwardPE": 21.193905,
-  "priceToBook": 2.2655935,
-  "dividendYield": 1.61,
+  "marketCap": 1490292572160,
+  "trailingPE": 22.891619,
+  "forwardPE": 24.045855,
+  "priceToBook": 2.5704622,
+  "dividendYield": 1.34,
   "returnOnEquity": 0.119090006,
   "revenueGrowth": 0.097,
   "operatingMargins": 0.13555,
@@ -1140,7 +1140,7 @@
    "extract": "株式会社島津製作所 は、京都府京都市中京区に本社を置く、精密機器、計測器、医療機器、航空機器を製造する企業である。JPX日経インデックス400の構成銘柄の一つ。",
    "url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E6%B4%A5%E8%A3%BD%E4%BD%9C%E6%89%80"
   },
-  "fetched": "2026-11-19"
+  "fetched": "2026-12-24"
  },
  "4528.T": {
   "marketCap": 1177147801600,
@@ -1485,23 +1485,23 @@
   "fetched": "2026-11-23"
  },
  "8725.T": {
-  "marketCap": null,
-  "trailingPE": null,
-  "forwardPE": null,
-  "priceToBook": null,
-  "dividendYield": null,
-  "returnOnEquity": null,
-  "revenueGrowth": null,
-  "operatingMargins": null,
-  "fullTimeEmployees": null,
-  "website": null,
-  "longBusinessSummary": null,
+  "marketCap": 7289912164352,
+  "trailingPE": 11.352386,
+  "forwardPE": 12.547723,
+  "priceToBook": 1.1275986,
+  "dividendYield": 2.69,
+  "returnOnEquity": 0.07097,
+  "revenueGrowth": -0.188,
+  "operatingMargins": 0.083950005,
+  "fullTimeEmployees": 47553,
+  "website": "https://www.ms-ad-hd.com",
+  "longBusinessSummary": "MS&AD Insurance Group Holdings, Inc., an insurance holding company, engages in the provision of insurance and financial services worldwide. It offers domestic non-life insurance; life insurance; international business; financial services; and provides risk-related services. The company also offers online automobile insurance, fire insurance, and risk consulting. The company was formerly known as Mitsui Sumitomo Insurance Group Holdings, Inc. and changed its name to MS&AD Insurance Group Holdings, Inc. in April 2010. MS&AD Insurance Group Holdings, Inc. was founded in 1918 and is headquartered in Tokyo, Japan.",
   "wiki": {
    "title": "MS&ADインシュアランスグループホールディングス",
    "extract": "MS&ADインシュアランスグループホールディングス株式会社 は三井住友海上火災保険、あいおいニッセイ同和損害保険などを傘下に置く日本の保険持株会社。東京都中央区に本社を置く。",
    "url": "https://ja.wikipedia.org/wiki/MS%26AD%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%A5%E3%82%A2%E3%83%A9%E3%83%B3%E3%82%B9%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
   },
-  "fetched": "2026-11-24"
+  "fetched": "2026-12-24"
  },
  "4684.T": {
   "marketCap": null,
@@ -2251,19 +2251,23 @@
   "fetched": "2026-12-11"
  },
  "6809.T": {
-  "marketCap": 66586238976,
-  "trailingPE": 14.5358095,
-  "forwardPE": 27.128714,
-  "priceToBook": 1.1022203,
-  "dividendYield": 4.97,
+  "marketCap": 70266191872,
+  "trailingPE": 15.339144,
+  "forwardPE": 28.628006,
+  "priceToBook": 1.1631355,
+  "dividendYield": 4.41,
   "returnOnEquity": 0.084130004,
   "revenueGrowth": 0.107,
   "operatingMargins": 0.10465,
   "fullTimeEmployees": 3083,
   "website": "https://www.toa-global.com",
   "longBusinessSummary": "TOA Corporation production and sale of public and broadcasting, communication, and other information transmission equipment in Japan. The company offers megaphones, PA systems, wireless systems, emergency/commercial broadcasting equipment, conference and meeting hall systems, video and audio systems for schools, wired microphones, speakers, maintenance systems, network-type content distribution terminals, and other audio equipment. It also provides video equipment, including network camera systems, town recorders, coaxial cable camera systems, and dummy cameras; network broadcasting and communication systems comprising IP audio, voice network equipment, and IP communication systems, as well as announcement creator, network-based content distribution terminal, and multilingual broadcasting services. In addition, the company offers disaster prevention, security, public address system, sound, and communication system solutions. Further, the company engages in the production, sale, rental, design, and installation of audio and visual equipment and other electrical and electronic devices; planning, production, and sale of audio and video software; telecommunications business; and rental and management of performance halls and studios, as well as planning and management of musical events. TOA Corporation was founded in 1934 and is headquartered in Kobe, Japan.",
-  "wiki": null,
-  "fetched": "2026-11-30"
+  "wiki": {
+   "title": "TOA (企業)",
+   "extract": "TOA株式会社 は、兵庫県神戸市中央区港島中町7丁目2番1号（ポートアイランド）に本社を置く、業務用の音響機器とセキュリティ機器の専門メーカー。みどり会の会員企業であり三和グループに属する。",
+   "url": "https://ja.wikipedia.org/wiki/TOA_(%E4%BC%81%E6%A5%AD)"
+  },
+  "fetched": "2026-12-24"
  },
  "7921.T": {
   "marketCap": null,
@@ -4018,5 +4022,100 @@
   "longBusinessSummary": null,
   "wiki": null,
   "fetched": "2026-12-23"
+ },
+ "1803.T": {
+  "marketCap": 1598326177792,
+  "trailingPE": 8.585804,
+  "forwardPE": 28.988066,
+  "priceToBook": 1.5295393,
+  "dividendYield": 3.92,
+  "returnOnEquity": 0.19167,
+  "revenueGrowth": 0.272,
+  "operatingMargins": 0.07551,
+  "fullTimeEmployees": 22278,
+  "website": "https://www.shimz.co.jp",
+  "longBusinessSummary": "Shimizu Corporation, together with its subsidiaries, engages in the construction, development, engineering, and life cycle valuation businesses in Japan and internationally. The company plans, designs, builds, repairs, manages, operates, and maintains offices, plants, schools, hospitals, and other buildings; designs, builds, and renovates tunnels, bridges, dams, urban infrastructure, and energy facilities and other public works; provides construction for manufacturing facilities, high-rise buildings, hospitals, bridges, subways, and other projects; and develops and rents real estate properties. It also provides engineering, procurement, and construction services in solar and wind power projects, environmental clean-up engineering, turn-key order fulfillment of plants, and ICT systems and engineering projects. In addition, the company offers facility operation and management services; and generates power from wooden biomass. Further, the company engages in the lease and sale of construction equipment; provision of interior finishing and rebar works; insurance agency, security, and travel agency businesses; money lending activities; and rental of various tower cranes, crawler cranes, and other construction machinery and equipment. Additionally, it involved in road construction and paving work; development, sale, and leasing of computer software; planning and management of sports facilities; landscaping of parks, green spaces, and gardens, etc. The company also engages in the hillside development, housing complexes, commercial office buildings, schools, hotels, hospitals, supermarkets, department stores, shopping centers, deep-excavation and high rises, other construction works, wafer factories, LCD panel factories, glass substrate factories, passive component factories, IC packaging factories, high-tech compounds, MRT, underground railways, and other transportation construction businesses. Shimizu Corporation was founded in 1804 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "清水建設",
+   "extract": "清水建設株式会社（しみずけんせつ）は、東京都中央区京橋に本社を置く、大手総合建設会社（スーパーゼネコン）。日経平均株価の構成銘柄の一つ。",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E5%BB%BA%E8%A8%AD"
+  },
+  "fetched": "2026-12-24"
+ },
+ "1820.T": {
+  "marketCap": 243193675776,
+  "trailingPE": 8.39238,
+  "forwardPE": 14.06068,
+  "priceToBook": 1.2270398,
+  "dividendYield": 3.92,
+  "returnOnEquity": 0.14553,
+  "revenueGrowth": 0.234,
+  "operatingMargins": 0.08307,
+  "fullTimeEmployees": 3442,
+  "website": "https://www.nishimatsu.co.jp",
+  "longBusinessSummary": "Nishimatsu Construction Co., Ltd. engages in the construction business in Japan and internationally. The company offers asset value-added services and regional environmental solutions. It also engages in the development, sale, leasing, management, and other businesses of real estate. In addition, the company's projects include offices, government offices, dams, roads, railroads, airports and harbors, landscaping, energy, agricultural and river, and water supply and sewerage; and educational, cultural and social, medical, lodging, residential, commercial, sports and leisure, industrial, logistics, sports and leisure, industrial, and environmental facilities, as well as provides welfare facilities for senior citizens. The company was formerly known as Nishimatsu Gumi Co., Ltd. and changed its name to Nishimatsu Construction Co., Ltd. in July 1948. Nishimatsu Construction Co., Ltd. was founded in 1874 and is headquartered in Minato, Japan.",
+  "wiki": {
+   "title": "西松建設",
+   "extract": "西松建設株式会社（にしまつけんせつ）は、東京都港区虎ノ門に本社がある総合建設業者（準大手ゼネコン）である。東京証券取引所プライム市場に上場している。",
+   "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%9D%BE%E5%BB%BA%E8%A8%AD"
+  },
+  "fetched": "2026-12-24"
+ },
+ "7239.T": {
+  "marketCap": 83238117376,
+  "trailingPE": 2.8042035,
+  "forwardPE": 10.008261,
+  "priceToBook": 0.6265288,
+  "dividendYield": 4.73,
+  "returnOnEquity": 0.28722998,
+  "revenueGrowth": 0.112,
+  "operatingMargins": 0.057129998,
+  "fullTimeEmployees": 8790,
+  "website": "https://www.tachi-s.co.jp",
+  "longBusinessSummary": "TACHI-S Co., Ltd., together with its subsidiaries, manufactures and sells automotive seats and seat parts in Japan, the United States, Mexico, the rest of North America, Central and South America, Southeast Asia, China, Europe, and internationally. The company offers seats for various cars, such as luxury brand cars, sports cars, mini cars, and commercial vehicles. It also provides mechanical parts comprising seat tracks, height adjusters, round recliners, side frames, and latches; trim covers, such as seat, armrest, and headrest covers; parts and medical-related products; and special vehicles. The company serves automobile manufacturers. The company was formerly known as Tachikawa Spring Co., Ltd. and changed its name to TACHI-S Co., Ltd. in April 1986. TACHI-S Co., Ltd. was incorporated in 1954 and is headquartered in Ome, Japan.",
+  "wiki": {
+   "title": "タチエス",
+   "extract": "株式会社タチエス は、東京都青梅市に本社を置く自動車用シートなど製造する企業。かつては日産グループの一員だった。取引先は日産以外にも日野自動車（トラック・バス用）など多岐にわたる。旧社名・立川スプリング株式会社。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%81%E3%82%A8%E3%82%B9"
+  },
+  "fetched": "2026-12-24"
+ },
+ "1852.T": {
+  "marketCap": 74265026560,
+  "trailingPE": 13.769185,
+  "forwardPE": null,
+  "priceToBook": 1.5011222,
+  "dividendYield": 6.06,
+  "returnOnEquity": 0.112770006,
+  "revenueGrowth": 0.005,
+  "operatingMargins": 0.04457,
+  "fullTimeEmployees": 1806,
+  "website": "https://www.asanuma.co.jp",
+  "longBusinessSummary": "Asanuma Corporation operates as a general contractor in Japan and internationally. The company undertakes a range of projects, such as schools, hospitals, hotels, water and sewer lines, and roads. Asanuma Corporation was founded in 1892 and is headquartered in Osaka, Japan.",
+  "wiki": {
+   "title": "淺沼組",
+   "extract": "株式会社淺沼組 は、大阪市浪速区にあるゼネコン（総合建設業）である。官公庁建設に実績を持っている。関西を地盤に全国展開している。同じ大阪に本社を置く竹中工務店・錢高組・鴻池組・奥村組と並ぶ在阪ゼネコンの一つ。",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B7%BA%E6%B2%BC%E7%B5%84"
+  },
+  "fetched": "2026-12-24"
+ },
+ "1929.T": {
+  "marketCap": 52195209216,
+  "trailingPE": 11.593799,
+  "forwardPE": 13.023983,
+  "priceToBook": 1.3526627,
+  "dividendYield": 3.96,
+  "returnOnEquity": 0.12462,
+  "revenueGrowth": 0.042,
+  "operatingMargins": 0.07605,
+  "fullTimeEmployees": 1206,
+  "website": "https://www.nittoc.co.jp",
+  "longBusinessSummary": "Nittoc Construction Co., Ltd. engages in construction works in Japan. The company is involved in civil engineering, carpentry, construction, scaffolding and earthwork, masonry, roofing, electrical construction, pipe construction, steel structure construction, paving, dredging, painting, waterproofing, interior finishing, landscaping, demolition, and well drilling activities, as well as tile, brick, and block construction. The company also engages in foundation works, including foundation treatment for dams, ground improvement, slop protection, and repair works; civil engineering; geological surveys and surveying; and other related activities. The company was incorporated in 1947 and is headquartered in Tokyo, Japan. Nittoc Construction Co., Ltd. operates as a subsidiary of AN Holdings Co., Ltd.",
+  "wiki": {
+   "title": "日特建設",
+   "extract": "日特建設株式会社 は、東京都中央区に本社を置く基礎工事及び斜面対策工事を中心とした総合建設業。麻生グループの一員で、株式会社麻生の連結子会社。",
+   "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%89%B9%E5%BB%BA%E8%A8%AD"
+  },
+  "fetched": "2026-12-24"
  }
 }
