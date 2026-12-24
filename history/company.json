@@ -402,19 +402,19 @@
   "fetched": "2026-11-13"
  },
  "3205.T": {
-  "marketCap": 20757143552,
-  "trailingPE": 10.067828,
+  "marketCap": 21505370112,
+  "trailingPE": 10.937283,
   "forwardPE": null,
-  "priceToBook": 2.3244245,
-  "dividendYield": 6.68,
-  "returnOnEquity": 0.25777,
-  "revenueGrowth": 0.464,
-  "operatingMargins": 0.026870001,
+  "priceToBook": 2.451034,
+  "dividendYield": 6.41,
+  "returnOnEquity": 0.23407,
+  "revenueGrowth": 0.372,
+  "operatingMargins": 0.03295,
   "fullTimeEmployees": 722,
   "website": "https://www.daidoh-limited.com",
   "longBusinessSummary": "Daidoh Limited manufactures and sells ready-made men's and women's clothing and accessories in Japan. The company offers custom made clothing products, knitted yarns, worsted fabrics, apparel, and other. It also provides OEM, as well as import and export services. In addition, the company manufactures, sells, and retails yarns, fibrous materials for apparel, and apparel. Further, it sells its products under the NEWYORKER, Brooks Brothers, and House Tartan brand names. Further, the company is involved in the leasing of real-estate properties, such as shopping center stores, office buildings, and commercial facilities. The company was founded in 1879 and is headquartered in Tokyo, Japan.",
   "wiki": null,
-  "fetched": "2026-11-13"
+  "fetched": "2026-12-25"
  },
  "7550.T": {
   "marketCap": 2076961800192,
@@ -1257,11 +1257,11 @@
   "fetched": "2026-11-20"
  },
  "7459.T": {
-  "marketCap": 669977280512,
-  "trailingPE": 15.363313,
-  "forwardPE": 18.976114,
-  "priceToBook": 1.0875037,
-  "dividendYield": 2.72,
+  "marketCap": 666657030144,
+  "trailingPE": 15.481607,
+  "forwardPE": 18.93553,
+  "priceToBook": 1.0851778,
+  "dividendYield": 2.68,
   "returnOnEquity": 0.074149996,
   "revenueGrowth": 0.029,
   "operatingMargins": 0.01348,
@@ -1273,7 +1273,7 @@
    "extract": "株式会社メディパルホールディングス は、医薬、化粧、日用雑貨を扱う卸売企業グループの持株会社である。",
    "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%87%E3%82%A3%E3%83%91%E3%83%AB%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
   },
-  "fetched": "2026-11-20"
+  "fetched": "2026-12-25"
  },
  "4343.T": {
   "marketCap": 60631080960,
@@ -1637,23 +1637,23 @@
   "fetched": "2026-11-25"
  },
  "3382.T": {
-  "marketCap": null,
-  "trailingPE": null,
-  "forwardPE": null,
-  "priceToBook": null,
-  "dividendYield": null,
-  "returnOnEquity": null,
-  "revenueGrowth": null,
-  "operatingMargins": null,
-  "fullTimeEmployees": null,
-  "website": null,
-  "longBusinessSummary": null,
+  "marketCap": 5123609198592,
+  "trailingPE": 18.048235,
+  "forwardPE": 19.594244,
+  "priceToBook": 1.3821852,
+  "dividendYield": 2.68,
+  "returnOnEquity": 0.08076999,
+  "revenueGrowth": 0.059,
+  "operatingMargins": 0.0435,
+  "fullTimeEmployees": 35967,
+  "website": "https://www.7andi.com",
+  "longBusinessSummary": "Seven & i Holdings Co., Ltd. operates convenience stores in Japan, North America, and internationally. It operates through Domestic Convenience Store Business, Overseas Convenience Store Business, Superstore Business, Financial-Related, and Others segments. The company is also involved in operating seven-eleven; online food shopping and internet shopping business; provision of multi-copy services, such as tickets; franchising and/or licensing activities; leasing, non-life insurance, life insurance, and credit card businesses. In addition, it engages in system development business; and printing and shiitake mushroom production. The company was incorporated in 2005 and is headquartered in Chiyoda, Japan.",
   "wiki": {
    "title": "セブン&アイ・ホールディングス",
    "extract": "株式会社セブン&アイ・ホールディングス は、セブン-イレブン・ジャパン、7-Eleven, Inc.（セブン-イレブン・インク）などを傘下に持つ日本の大手流通持株会社。東京都千代田区二番町に本社を置く。日経平均株価およびTOPIX Core30、JPX日経インデックス400の構成銘柄の一つ。",
    "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%96%E3%83%B3%26%E3%82%A2%E3%82%A4%E3%83%BB%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
   },
-  "fetched": "2026-11-25"
+  "fetched": "2026-12-25"
  },
  "1928.T": {
   "marketCap": null,
@@ -4117,5 +4117,197 @@
    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%89%B9%E5%BB%BA%E8%A8%AD"
   },
   "fetched": "2026-12-24"
+ },
+ "2702.T": {
+  "marketCap": 1329586503680,
+  "trailingPE": 35.62649,
+  "forwardPE": 41.898857,
+  "priceToBook": 4.3822327,
+  "dividendYield": 0.64,
+  "returnOnEquity": 0.12938,
+  "revenueGrowth": -0.029,
+  "operatingMargins": 0.13975,
+  "fullTimeEmployees": 2454,
+  "website": "https://www.mcd-holdings.co.jp",
+  "longBusinessSummary": "McDonald's Holdings Company (Japan), Ltd. owns and operates hamburger restaurant chain under the McDonald's brand in Japan. The company was formerly known as Japan McDonald's K.K. and changed its name to McDonald's Holdings Company (Japan), Ltd. in July 2002. McDonald's Holdings Company (Japan), Ltd. was founded in 1977 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "日本マクドナルドホールディングス",
+   "extract": "日本マクドナルドホールディングス株式会社 は、東京都新宿区西新宿6-5-1に本社を置く、日本マクドナルドを傘下に持つ持株会社である。東証スタンダード市場TOP20構成銘柄の一つ。アメリカのマクドナルド・コーポレーションの持分法適用関連会社。",
+   "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%83%9E%E3%82%AF%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
+  },
+  "fetched": "2026-12-25"
+ },
+ "6417.T": {
+  "marketCap": 435912572928,
+  "trailingPE": 11.421622,
+  "forwardPE": 1471.3334,
+  "priceToBook": 1.6631224,
+  "dividendYield": 4.5,
+  "returnOnEquity": 0.14852001,
+  "revenueGrowth": 0.049,
+  "operatingMargins": 0.31719,
+  "fullTimeEmployees": 895,
+  "website": "https://www.sankyo-fever.co.jp",
+  "longBusinessSummary": "Sankyo Co., Ltd. manufactures and sells game machines and ball bearing supply systems in Japan. It operates through the Pachinko Machines Business, Pachislot Machines Business, Supply Equipment Related Business, and Other Businesses segments. The Pachinko Machines Business segment produces and sells pachinko machines, machine gauges, and related parts. The Pachinko Machines Business segment produces and sells pachislot machines and sells related parts. The Supply Equipment Related Business segment produces and sells pachinko and pachislot replenishment device, card system equipment, and hall equipment peripherals. The Other Businesses segment engages in real estate rental and sale of general molded parts. It also offers planning and production of effect control software and video content for pachinko and pachislot machine development services. The company also offers mobile content services; card system equipment, and peripheral equipment for hall facilities; and operates a golf club. It sells its products under the SANKYO, Bisty, and JB brands. Sankyo Co., Ltd. was incorporated in 1960 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "SANKYO",
+   "extract": "株式会社三共 は、東京都渋谷区に本社を置く日本のパチンコメーカー。",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%85%B1_(%E3%83%91%E3%83%81%E3%83%B3%E3%82%B3)"
+  },
+  "fetched": "2026-12-25"
+ },
+ "9987.T": {
+  "marketCap": 400343072768,
+  "trailingPE": 12.132931,
+  "forwardPE": 9.710177,
+  "priceToBook": 0.9591608,
+  "dividendYield": 1.98,
+  "returnOnEquity": 0.08462,
+  "revenueGrowth": 0.041,
+  "operatingMargins": 0.012940001,
+  "fullTimeEmployees": 12717,
+  "website": "https://www.suzuken.co.jp",
+  "longBusinessSummary": "Suzuken Co., Ltd., together with its subsidiaries, primarily engages in the distribution of pharmaceuticals in Japan and internationally. The company operates in four segments: Pharmaceutical Distribution, Healthcare Product Development, Community Healthcare and Nursing Care Support, Specialty Drug Contract Distribution, and Healthcare Related Services. The Pharmaceutical Distribution Business segment purchases ethical drugs, diagnostic agents, medical equipment, medical materials, and medical food products, as well as pharmaceutical and medical equipment manufacturers, and supplies medical institutions, and insurance pharmacies. The Healthcare Product Development segment offers ethical drugs, diagnostic reagents, and medical devices and materials. The Community Healthcare and Nursing Care Support segment provides a range of pharmacy and nursing care services. The Healthcare Related Services segment offers contract distribution for manufacturers and contract distribution of orphan drugs. Suzuken Co., Ltd. was founded in 1932 and is headquartered in Nagoya, Japan.",
+  "wiki": {
+   "title": "スズケン",
+   "extract": "株式会社スズケン は、愛知県名古屋市東区に本社を置き、主として医療用医薬品卸売業を営む会社である。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BA%E3%82%B1%E3%83%B3"
+  },
+  "fetched": "2026-12-25"
+ },
+ "2784.T": {
+  "marketCap": 414244929536,
+  "trailingPE": 11.124458,
+  "forwardPE": 14.706981,
+  "priceToBook": 0.8385321,
+  "dividendYield": 3.07,
+  "returnOnEquity": 0.078590006,
+  "revenueGrowth": 0.029,
+  "operatingMargins": 0.0104,
+  "fullTimeEmployees": 12525,
+  "website": "https://www.alfresa.com",
+  "longBusinessSummary": "Alfresa Holdings Corporation, through its subsidiaries, engages in the manufacture, wholesale, marketing, and import/export of pharmaceuticals, diagnostic reagents, and medical devices/equipment in Japan and internationally. The company operates through Wholesale of Prescription Drugs and Related Products, Wholesale of Self-Medication Products, Manufacturing of Pharmaceuticals and Related Products, and Pharmacy and Related Businesses segments. It is also involved in the operation of dispensing pharmacies and conducting related businesses; ethical pharmaceuticals wholesaling business; self-medication products wholesaling business; and other medical-related businesses. In addition, the company manufactures and markets active pharmaceutical ingredients; contract distribution services in hospitals; operation, maintenance, and development of information system; supply of cell raw materials; manufacturing of specific processed cells and regenerative medicine products; and engages in insurance agency, real estate management, and sales of daily necessities and consumables activities. Alfresa Holdings Corporation was incorporated in 2003 and is based in Chiyoda, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-25"
+ },
+ "7616.T": {
+  "marketCap": 256994344960,
+  "trailingPE": 212.15979,
+  "forwardPE": null,
+  "priceToBook": 3.053932,
+  "dividendYield": 0.2,
+  "returnOnEquity": 0.00877,
+  "revenueGrowth": 0.194,
+  "operatingMargins": 0.03723,
+  "fullTimeEmployees": 5907,
+  "website": "https://www.colowide.co.jp",
+  "longBusinessSummary": "Colowide Co.,Ltd., together with its subsidiaries, engages in restaurant management business in Japan and internationally. It also engages in purchasing and selling various foodstuffs and processing sales, as well as tobacco and alcoholic beverages. The company also manufactures and sells confectioneries, baked goods, and chocolates, as well as sauces for commercial and consumer use; sells and distributes liquors and other related beverages; and provides catering services. In addition, it is involved in the planning, operation and maintenance of IT systems, call center administration services; and product development, procurement, manufacturing, and logistics for various food products, as well as provides catering services. Further, the company operates the Wolfgang Puck restaurant; and Izakaya, Japanese, and Italian Cuisine. The company operates its restaurants under the Doma Doma, Kamadoka, Gyu-Kaku, Shabu Shabu On-Yasai, Tonkatsu Kagurazaka SAKURA, FRESHNESS BURGER, Gyu-Kaku Yakiniku Shokudo, Gyu-Kaku Buffet, Ajifurai Kagurazaka SAKURA, Steak MIYA, KALUBI TAISHO, GANKO-TEI, NIGIRI-NO-TOKUBE, KATSUDOKI, KAISEN ATOM, Wagyu Steak SAKURA, CHIISANA MORI COFFEE, Grillé Mia, Kamakura Kabuto, OOTOYA Gohan-Dokoro, NAGISA BASHI CAFÉ, CANTINA, TEMPURA MATSUI, and Mitsumori names. It also provides management and franchises, as well as sells products, and supplies ingredients and other materials. Colowide Co.,Ltd. was incorporated in 1963 and is headquartered in Yokohama, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-25"
+ },
+ "6238.T": {
+  "marketCap": 47087943680,
+  "trailingPE": 22.294558,
+  "forwardPE": 16.297028,
+  "priceToBook": 2.0279987,
+  "dividendYield": 2.23,
+  "returnOnEquity": 0.09629,
+  "revenueGrowth": 0.165,
+  "operatingMargins": 0.07316,
+  "fullTimeEmployees": 565,
+  "website": "https://www.furyu.jp",
+  "longBusinessSummary": "FURYU Corporation engages in planning, developing, manufacturing, and selling photo sticker machines in Japan. The company is also involved in the planning and development of mobile services for young women; planning, development, manufacturing, and selling of amusement prizes; and planning, development, and selling of video games and animation. In addition, it produces, sells, and distributes of various animations and related products; and D2C e-commerce, including apparel, cosmetics, and miscellaneous goods. The company was founded in 1997 and is headquartered in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-25"
+ },
+ "2730.T": {
+  "marketCap": 264693530624,
+  "trailingPE": 12.052579,
+  "forwardPE": 20.52335,
+  "priceToBook": 1.0819143,
+  "dividendYield": 2.17,
+  "returnOnEquity": 0.09378,
+  "revenueGrowth": 0.062,
+  "operatingMargins": 0.04348,
+  "fullTimeEmployees": 9148,
+  "website": "https://www.edion.co.jp",
+  "longBusinessSummary": "EDION Corporation, together with its subsidiaries, operates as a home appliance retailer in Japan. It also sells personal computers, printers, multifunction devices, various office equipment, projectors, video conferencing systems, office lighting products, commercial air conditioners, digital camera drive and recorder drones, ceremony, event prizes, souvenirs, smartphones, IP phones, and mobile routers; and operates mobile shops. The company engages in robot programming education, energy management systems, real estate brokerage, photovoltaic power generation systems, renovation and housing related businesses, as well as operate as a communication internet service provider. It operates home electronics stores under the EDION brand; EDION net shop, an online shop; and franchised stores. The company was incorporated in 2002 and is headquartered in Hiroshima, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-25"
+ },
+ "1518.T": {
+  "marketCap": 96588537856,
+  "trailingPE": 15.775941,
+  "forwardPE": 12.467344,
+  "priceToBook": 1.5996772,
+  "dividendYield": 5.2,
+  "returnOnEquity": 0.116510004,
+  "revenueGrowth": -0.016,
+  "operatingMargins": 0.13968,
+  "fullTimeEmployees": 1746,
+  "website": "https://www.mitsui-matsushima.co.jp",
+  "longBusinessSummary": "Mitsui Matsushima Holdings Co., Ltd. through its subsidiaries, engages in the manufacture and sale of mask blanks, measuring instruments and production equipment for quartz devices, and related products in Japan, Australia, and internationally. The company manufactures and sells drinking straws and food containers; office equipment centering on shredders; pet foods and related products; hardware and plastic products for housing and furniture; shredders; and roll products, such as recording paper for register rolls. It also provides mask blanks for liquid crystal panels, organic EL and electronic components; measurement devices and production facilities for crystal devices and related hardware and software; insulator strings and metal fittings for overhead transmission lines and substations, and various contract tests; food processing machines; sells power transmission chains and conveyer chains; sells industrial roller chains; real estate lending for business operators and real estate brokerages; engages in holding, investment, management, and trading of stocks; and manages and operates Mitsui Minato Club. The company was formerly known as Mitsui Matsushima Co., Ltd. and changed its name to Mitsui Matsushima Holdings Co., Ltd. in 2018. Mitsui Matsushima Holdings Co., Ltd. was incorporated in 1913 and is headquartered in Fukuoka City, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-25"
+ },
+ "6745.T": {
+  "marketCap": 179276120064,
+  "trailingPE": 17.699049,
+  "forwardPE": 10.096639,
+  "priceToBook": 2.563651,
+  "dividendYield": 1.67,
+  "returnOnEquity": 0.15377,
+  "revenueGrowth": 0.07,
+  "operatingMargins": 0.12086,
+  "fullTimeEmployees": 2722,
+  "website": "https://www.hochiki.co.jp",
+  "longBusinessSummary": "Hochiki Corporation engages in the research and development, manufacture, sale, consulting, engineering, design, and maintenance of fire alarm systems, fire extinguishing, crime prevention systems, and network and security systems. The company's fire alarm systems comprise automatic fire alarm systems, emergency alarm systems, fire reporting devices, fixed water sprinkler systems, apartment house automatic fire alarm systems, high sensitivity aspirating smoke detection systems, smoke control systems, and residential use smoke alarms. Its information and communication systems include TV master antenna, public address, intercom, ITV, LAN, and network camera systems. The company's security systems include intruder detection and alarm, access control, and key management systems. Its fire-extinguishing systems comprise sprinkler, hydrant, foam fire extinguishing, CO2 fire extinguishing, N2 fire extinguishing, water cannon, and tunnel fire prevention system. The company operates in Japan and internationally. Hochiki Corporation was formerly known as Tokyo Hochiki Co., Ltd. and changed its name to Hochiki Corporation in July 1972. Hochiki Corporation was incorporated in 1918 and is based in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-25"
+ },
+ "5288.T": {
+  "marketCap": 61818052608,
+  "trailingPE": 7.984847,
+  "forwardPE": 14.714415,
+  "priceToBook": 1.1077114,
+  "dividendYield": 4.38,
+  "returnOnEquity": 0.14784001,
+  "revenueGrowth": 0.177,
+  "operatingMargins": 0.094160005,
+  "fullTimeEmployees": 2681,
+  "website": "https://www.asiapile-hd.com",
+  "longBusinessSummary": "Asia Pile Holdings Corporation, through its subsidiaries, engages in the foundation construction business in Japan and Vietnam. It is also involved in the manufacturing and construction of concrete piles, as well as steel pipe piles and cast-in-place piles. The company was formerly known as Japan Pile Corporation and changed its name to Asia Pile Holdings Corporation in October 2015. Asia Pile Holdings Corporation was founded in 1923 and is headquartered in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-25"
+ },
+ "2418.T": {
+  "marketCap": 29292165120,
+  "trailingPE": 9.603308,
+  "forwardPE": null,
+  "priceToBook": 0.77310914,
+  "dividendYield": 2.24,
+  "returnOnEquity": 0.07261,
+  "revenueGrowth": 0.107,
+  "operatingMargins": 0.12732,
+  "fullTimeEmployees": 2365,
+  "website": "https://www.tsukada-global.holdings",
+  "longBusinessSummary": "TSUKADA GLOBAL HOLDINGS Inc., through its subsidiaries, engages in the planning, development, and ownership of guest houses, hotels, and restaurants in Japan and internationally. It operates through three segments: Wedding Business, Hotel Business, and Wellness and Relaxation Business. The company plans, operates, and provides wedding, banquet, and accommodation services, as well as guest house, hotel, resort, photo and outsourced wedding services; and operates The Strings Hotel Nagoya and Kimpton Shinjuku Tokyo hotel brands. It also manages and operates hotels and restaurants under the Hotel InterContinental Tokyo Bay, The Strings Hotel Tokyo InterContinental, and The Strings Hotel Tokyo Bay names; operates reflexology salon under the Queensway name; hot spring facility under Miraku Onsen SPA-HERBS name; and fitness club under the BEST STYLE name, as well as a body care salon under the GINZA BODY CARE name. In addition, the company provides food and beverage and services for wedding receptions, wedding costumes and beauty services, such as hair and make-up and bridal beauty care, wedding planning, photography and videography, flower arrangements, MCs, sound systems, and other services; and operates local wedding venues in Hawaii, USA, and Bali, as well as conducts wedding ceremonies and receptions. Further, the company engages in weddings planning, hotel management and outsourcing, and consulting services. The company was formerly known as Best Bridal Inc. and changed its name to TSUKADA GLOBAL HOLDINGS Inc. in July 2014. TSUKADA GLOBAL HOLDINGS Inc. was incorporated in 1995 and is based in Minato, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-25"
+ },
+ "6089.T": {
+  "marketCap": 29824301056,
+  "trailingPE": 10.475651,
+  "forwardPE": null,
+  "priceToBook": 1.4303529,
+  "dividendYield": 3.37,
+  "returnOnEquity": 0.13754,
+  "revenueGrowth": 0.139,
+  "operatingMargins": 0.02632,
+  "fullTimeEmployees": 9832,
+  "website": "https://willgroup.co.jp",
+  "longBusinessSummary": "Will Group, Inc. provides human resource support services in Japan and internationally. The company engages in the temporary staffing, outsourcing, and recruitment, as well as permanent placement services. It also provides sales outlets, call centers, food processing plants, nursing homes, and construction companies outsourcing services, as well as staffing and recruitment services in Singapore and Australia; and supports for construction management engineers. In addition, the company develops and operates Refcome and Refcome Teams services which revitalize referral hiring, and operating community-type rental housing for tech professionals. The company was incorporated in 2006 and is headquartered in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-25"
  }
 }
