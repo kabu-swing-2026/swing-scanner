@@ -114,11 +114,11 @@
   "fetched": "2026-11-13"
  },
  "6988.T": {
-  "marketCap": 2281640296448,
-  "trailingPE": 16.816673,
-  "forwardPE": 18.524317,
-  "priceToBook": 2.0307148,
-  "dividendYield": 2.06,
+  "marketCap": 2357462564864,
+  "trailingPE": 17.048792,
+  "forwardPE": 18.780005,
+  "priceToBook": 2.0587444,
+  "dividendYield": 2.0,
   "returnOnEquity": 0.12824,
   "revenueGrowth": 0.072,
   "operatingMargins": 0.17514,
@@ -130,7 +130,7 @@
    "extract": "日東電工株式会社 は、大阪府大阪市北区大深町（梅田地区）及び東京都港区港南（品川駅前）に本社（登記上の本店は大阪府茨木市）を置く、粘着テープなどの包装材料・半導体関連材料・光学フィルムなどを製造する株式会社である。海外売上比率は7割を超え、全世界で事業展開している。",
    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9D%B1%E9%9B%BB%E5%B7%A5"
   },
-  "fetched": "2026-11-13"
+  "fetched": "2026-12-26"
  },
  "4689.T": {
   "marketCap": 3670250094592,
@@ -4309,5 +4309,141 @@
   "longBusinessSummary": "Will Group, Inc. provides human resource support services in Japan and internationally. The company engages in the temporary staffing, outsourcing, and recruitment, as well as permanent placement services. It also provides sales outlets, call centers, food processing plants, nursing homes, and construction companies outsourcing services, as well as staffing and recruitment services in Singapore and Australia; and supports for construction management engineers. In addition, the company develops and operates Refcome and Refcome Teams services which revitalize referral hiring, and operating community-type rental housing for tech professionals. The company was incorporated in 2006 and is headquartered in Tokyo, Japan.",
   "wiki": null,
   "fetched": "2026-12-25"
+ },
+ "4507.T": {
+  "marketCap": 2826747510784,
+  "trailingPE": 11.722142,
+  "forwardPE": 17.369247,
+  "priceToBook": 1.6185923,
+  "dividendYield": 2.78,
+  "returnOnEquity": 0.15184,
+  "revenueGrowth": 0.653,
+  "operatingMargins": 0.3163,
+  "fullTimeEmployees": 6223,
+  "website": "https://www.shionogi.com",
+  "longBusinessSummary": "Shionogi & Co., Ltd. engages in the research, development, manufacture, and distribution of pharmaceuticals, diagnostic reagents, and medical devices in Japan and internationally. It is also involved in consumer healthcare business; manufacturing, sale, analytical testing, and pharmaceutical engineering of medicinal drugs and investigational drugs; contracted monitoring of epidemiological components in sewage; promotion of implementation in social infrastructure; and business related to providing data and information; develops and sells foothold; and research and development of mucosal vaccines. In addition, the company provides contract support services for experimental research; contract testing of agricultural production materials; solutions for education and healthcare, system development, human resource development, and training business; marketing support services; and IT services for medical and healthcare-related issues. The company was formerly known as Shionogi Shoten Co., Ltd. and changed its name to Shionogi & Co., Ltd. in 1943. The company was founded in 1878 and is headquartered in Kita, Japan.",
+  "wiki": {
+   "title": "塩野義製薬",
+   "extract": "塩野義製薬株式会社 は、大阪府大阪市北区大深町に本社を置く、日本国内の大手製薬企業であり、処方箋医薬品と一般用医薬品を主とする製薬企業である。公式の社名略称としてシオノギ製薬、あるいはシオノギも用いられている。",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E9%87%8E%E7%BE%A9%E8%A3%BD%E8%96%AC"
+  },
+  "fetched": "2026-12-26"
+ },
+ "7259.T": {
+  "marketCap": 1686697017344,
+  "trailingPE": 33.136253,
+  "forwardPE": 10.802051,
+  "priceToBook": 0.8049493,
+  "dividendYield": 3.04,
+  "returnOnEquity": 0.077659994,
+  "revenueGrowth": 0.069,
+  "operatingMargins": 0.04314,
+  "fullTimeEmployees": 113292,
+  "website": "https://www.aisin.com",
+  "longBusinessSummary": "Aisin Corporation manufactures and sells automotive parts, lifestyle, and energy and wellness related products in Japan. It offers mobility products, including eAxle, brakes, steering, doors and roofs, aerodynamic devices, battery frame parts, cabin monitoring, MaaS, doors and roofs, and aftermarket products, as well as thermal management-, seat-, car navigation-, and engine-related products. The company also provides automatic transmission, CVT, and manual transmission products. In addition, it offers energy solutions, such as cogeneration systems for residential use, gas heat pump air-conditioner, and peltier modules. Further, the company provides Hydraid, a water penetration technology; YYProbe, a real-time speech-to-text app; pendulum acceleration reduction system; fiber laser; and TAOC audio-related products. Aisin Corporation was founded in 1943 and is headquartered in Kariya, Japan.",
+  "wiki": {
+   "title": "アイシン",
+   "extract": "株式会社アイシン は、愛知県刈谷市に本社を置く、トヨタグループの自動車部品、エネルギー・住生活関連製品の大手メーカー。豊田自動織機・デンソーと並んでトヨタグループの御三家として位置づけられる。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%B7%E3%83%B3"
+  },
+  "fetched": "2026-12-26"
+ },
+ "3765.T": {
+  "marketCap": 147831717888,
+  "trailingPE": 50.097607,
+  "forwardPE": 13.246058,
+  "priceToBook": 1.2383252,
+  "dividendYield": 3.16,
+  "returnOnEquity": 0.04531,
+  "revenueGrowth": 0.362,
+  "operatingMargins": 0.08283,
+  "fullTimeEmployees": 1614,
+  "website": "https://www.gungho.co.jp",
+  "longBusinessSummary": "GungHo Online Entertainment, Inc. engages in the planning, development, operation, and distribution of smartphone applications and computer games in Japan, Asia, Taiwan, Thailand, the Republic of Indonesia, North America, Central and South America, and internationally. It is also involved in the planning, development, and sale of console games. The company was formerly known as ONSale Co., Ltd. and changed its name to GungHo Online Entertainment, Inc. in August 2002. GungHo Online Entertainment, Inc. was incorporated in 1998 and is based in Tokyo, Japan.",
+  "wiki": {
+   "title": "ガンホー・オンライン・エンターテイメント",
+   "extract": "ガンホー・オンライン・エンターテイメント株式会社 は、東京都千代田区丸の内に本社を置きオンラインゲームの運営を行う日本の企業。コンピュータエンターテインメント協会・日本オンラインゲーム協会正会員。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%B3%E3%83%9B%E3%83%BC%E3%83%BB%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%BB%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%86%E3%82%A4%E3%83%A1%E3%83%B3%E3%83%88"
+  },
+  "fetched": "2026-12-26"
+ },
+ "8151.T": {
+  "marketCap": 40879943680,
+  "trailingPE": 17.603098,
+  "forwardPE": 15.752155,
+  "priceToBook": 1.4543847,
+  "dividendYield": 3.54,
+  "returnOnEquity": 0.08529,
+  "revenueGrowth": 0.094,
+  "operatingMargins": 0.09155,
+  "fullTimeEmployees": null,
+  "website": "https://www.toyo.co.jp",
+  "longBusinessSummary": "TOYO Corporation provides measurement solutions in Japan. The company provides advanced measurement technologies for energy; equipment and solutions for measurement, analysis, and experimental data management to support research and development of transportation equipment such as automobiles and trains, as well as noise and vibration, and safety and durability of industrial machinery; and standard compliance testing services and solutions. It also offers test systems and analysis/monitoring systems; software development lifecycle products and services; and electromagnetic compatibility compliance testing and over the air measurement systems for 5G and connected vehicles, as well as installs, support, and maintains large parabolic antenna ground systems. In addition, the company provides ocean survey and measurement equipment for offshore, underwater, and submarine applications, as well as port areas; measurement technologies to cyber security products and services; and medical imaging solutions, including interpretation support systems for chest X-ray and CT images, and 2D and 3D preoperative digital planning tools in orthopedic surgery. Further, it develops customized products and autonomous driving/advanced driver assistance system. The company was formerly known as TOYO Trading Co., Ltd. and changed its name to TOYO Corporation in February 1977. The company was incorporated in 1946 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "東陽テクニカ",
+   "extract": "株式会社東陽テクニカ は、情報通信測定機器をはじめとする測定機器の専門商社。",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E9%99%BD%E3%83%86%E3%82%AF%E3%83%8B%E3%82%AB"
+  },
+  "fetched": "2026-12-26"
+ },
+ "147A.T": {
+  "marketCap": 54230343680,
+  "trailingPE": 54.930233,
+  "forwardPE": 39.630875,
+  "priceToBook": 4.489641,
+  "dividendYield": 0.0,
+  "returnOnEquity": 0.086330004,
+  "revenueGrowth": 0.385,
+  "operatingMargins": 0.09388,
+  "fullTimeEmployees": 201,
+  "website": "https://www.soracom.com",
+  "longBusinessSummary": "Soracom, Inc. provides Internet of Things (IoT) based platform in the Japan, the United Kingdom, and the United States. The company offers SORACOM, a platform for the development and operation of IoT-enabled products and services; SORACOM IoT Store, an online shop to purchase and test SIM cards and devices; SORACOM Professional Services which provides assistance in organizing technical elements, challenges, and action plans for large-scale commercial deployments; and SORACOM Engineering Services. It also provides Soracam, a cloud-based camera service; Soracom Mobile, a prepaid eSIM data communication service; Soracom Cloud MFA that delivers one-time authentication codes to mobile phones; and Soracom Cloud SMS Delivery which allows sending short text messages/SMS to mobile phones using an API. The company was incorporated in 2014 and is based in Minato, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-26"
+ },
+ "7971.T": {
+  "marketCap": 41455095808,
+  "trailingPE": 8.721611,
+  "forwardPE": null,
+  "priceToBook": 0.784783,
+  "dividendYield": 4.58,
+  "returnOnEquity": 0.09628,
+  "revenueGrowth": 0.028,
+  "operatingMargins": 0.04946,
+  "fullTimeEmployees": 1940,
+  "website": "https://www.toli.co.jp",
+  "longBusinessSummary": "TOLI Corporation manufactures and sells floor coverings, wallpapers, drapes, and related installation accessories in Japan and internationally. It offers vinyl tiles and sheets, carpets, wall coverings and wainscoting, curtains, baseboards, adhesives, and other materials. The company was formerly known as TOYO LINOLEUM and changed its name to TOLI Corporation in October 1991. TOLI Corporation was incorporated in 1919 and is headquartered in Itami, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-26"
+ },
+ "4234.T": {
+  "marketCap": 12392762368,
+  "trailingPE": 6.1264443,
+  "forwardPE": 17.17537,
+  "priceToBook": 0.51664495,
+  "dividendYield": 1.89,
+  "returnOnEquity": 0.087060004,
+  "revenueGrowth": 0.193,
+  "operatingMargins": 0.07186,
+  "fullTimeEmployees": 611,
+  "website": "https://www.sun-a-kaken.co.jp",
+  "longBusinessSummary": "Sun A.Kaken Company,Limited manufactures and sells packaging materials and related products in Japan. It operates through Light Packaging Materials, Industrial Materials, and Functional Materials segments. The company offers sealed bag for microwave cooking, easy peel open film lid, easy to open packaging material, PTP packaging sheets for medical products, air cushioning packaging material, emergency air mattress, and contents-resistant pack aging material; substrate material for adhesive tape, release paper, and other special tapes; surface protective film, antibacterial and anti-viral, clean room use and adhesive, and other functional products; and environmentally friendly products. Sun A.Kaken Company,Limited was incorporated in 1942 and is headquartered in Chuo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-26"
+ },
+ "6445.T": {
+  "marketCap": 25653141504,
+  "trailingPE": 11.405265,
+  "forwardPE": null,
+  "priceToBook": 0.73667014,
+  "dividendYield": 3.5,
+  "returnOnEquity": 0.06776,
+  "revenueGrowth": 0.202,
+  "operatingMargins": 0.075050004,
+  "fullTimeEmployees": 2424,
+  "website": "https://www.janome.co.jp",
+  "longBusinessSummary": "JANOME Corporation, together with its subsidiaries, manufactures and sells sewing machines in Japan, Asia, North America, Europe, and internationally. It operates through four segments: Household Appliances, Industrial Equipment, IT-Related, and Others. The company offers sewing and embroidery machines, overlocker, and CoverPro; and desktop robots, servo presses, and die-cast products. It also engages in IT software and information processing services; and real estate rental. The company was formerly known as Janome Sewing Machine Co., Ltd. and changed its name to JANOME Corporation in October 2021. JANOME Corporation was founded in 1921 and is headquartered in Hachioji, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-26"
  }
 }
