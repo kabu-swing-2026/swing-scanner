@@ -550,11 +550,11 @@
   "fetched": "2026-11-16"
  },
  "2269.T": {
-  "marketCap": 1232774889472,
-  "trailingPE": 28.905703,
-  "forwardPE": 21.709648,
-  "priceToBook": 1.5782952,
-  "dividendYield": 2.43,
+  "marketCap": 1300022689792,
+  "trailingPE": 30.482609,
+  "forwardPE": 22.893984,
+  "priceToBook": 1.6643944,
+  "dividendYield": 2.25,
   "returnOnEquity": 0.05691,
   "revenueGrowth": 0.025,
   "operatingMargins": 0.083739996,
@@ -566,7 +566,7 @@
    "extract": "明治ホールディングス株式会社 は食品メーカーの明治、製薬会社のMeiji Seika ファルマなどを傘下に持つ持株会社。2009年4月1日設立。 東京都中央区京橋に本社を置く。日経平均株価およびJPX日経インデックス400の構成銘柄の一つ。",
    "url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E6%B2%BB%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
   },
-  "fetched": "2026-11-16"
+  "fetched": "2026-12-29"
  },
  "7181.T": {
   "marketCap": null,
@@ -4445,5 +4445,186 @@
   "longBusinessSummary": "JANOME Corporation, together with its subsidiaries, manufactures and sells sewing machines in Japan, Asia, North America, Europe, and internationally. It operates through four segments: Household Appliances, Industrial Equipment, IT-Related, and Others. The company offers sewing and embroidery machines, overlocker, and CoverPro; and desktop robots, servo presses, and die-cast products. It also engages in IT software and information processing services; and real estate rental. The company was formerly known as Janome Sewing Machine Co., Ltd. and changed its name to JANOME Corporation in October 2021. JANOME Corporation was founded in 1921 and is headquartered in Hachioji, Japan.",
   "wiki": null,
   "fetched": "2026-12-26"
+ },
+ "3064.T": {
+  "marketCap": 1139772358656,
+  "trailingPE": 31.043259,
+  "forwardPE": 38.081158,
+  "priceToBook": 9.403766,
+  "dividendYield": 1.53,
+  "returnOnEquity": 0.30931,
+  "revenueGrowth": 0.159,
+  "operatingMargins": 0.14248,
+  "fullTimeEmployees": 1525,
+  "website": "https://www.monotaro.com",
+  "longBusinessSummary": "MonotaRO Co., Ltd., together with its subsidiaries, operates an online MRO products store for factories in Japan and internationally. It offers safety protective equipment, work clothes, and safety shoes; logistics, storage, and packing supplies; tapes; safety, disaster prevention, and crime prevention products; safety signs; office supplies; office furniture/lighting/cleaning supplies; cutting tools and abrasives; measurement and surveying equipment; work tools/electric and pneumatic tools; sprays, oils, greases, and paints; adhesives and repair materials; welding supplies; and plumbing, plumbing members, pumps, pneumatics, hydraulic equipment, and hoses. It also provides mechanical parts; control equipment; soldering/static countermeasure products; building hardware and materials; painting and interior supplies; air conditioning and electrical equipment; electrical materials; screws, bolts, nails, and materials; automotive, truck, motorcycle, and bicycle supplies; scientific research and development supplies; clean room supplies; kitchen equipment and store supplies; agricultural materials and gardening supplies; and medical and nursing care supplies. The company was formerly known as Sumisho Grainger Co., Ltd. and changed its name to MonotaRO Co., Ltd. in February 2006. The company was incorporated in 2000 and is headquartered in Kita, Japan. MonotaRO Co., Ltd. operates as a subsidiary of Grainger Global Holdings, Inc.",
+  "wiki": {
+   "title": "MonotaRO",
+   "extract": "株式会社MonotaRO は、大阪府大阪市に本社を置く、事業者向け工業用間接資材の通信販売会社。事業者向け「モノタロウ」と一般消費者向け「インターネットホームセンター IHC.MonotaRO」の直販ウェブサイトを運営していたが、2020年に個人ユーザー向けの「IHC.MonotaRO」を「モノタロウ」サイトに統合した。創業者は瀬戸欣哉。親会社はアメリカ合衆国で工業用間接資材の販売を行うW.W. Grainger, Inc。企業コンセプトは「現場を支えるネットストア」。",
+   "url": "https://ja.wikipedia.org/wiki/MonotaRO"
+  },
+  "fetched": "2026-12-29"
+ },
+ "2212.T": {
+  "marketCap": 857717276672,
+  "trailingPE": 19.98807,
+  "forwardPE": 22.48142,
+  "priceToBook": 1.7827232,
+  "dividendYield": 1.38,
+  "returnOnEquity": 0.089549996,
+  "revenueGrowth": 0.055,
+  "operatingMargins": 0.04697,
+  "fullTimeEmployees": 33545,
+  "website": "https://www.yamazakipan.co.jp",
+  "longBusinessSummary": "Yamazaki Baking Co., Ltd. engages in the food business in Japan. The company operates through Food Business, Distribution Business, and Other Business segments. The company offers loaf bread, sweet buns, donuts, hard rolls, and pastries; skewered rice dumplings, sweet bean filled rice cakes, pancake style sweets, steamed cakes, castella, and yokan; swiss rolls, cream puffs, snack cakes and pound cakes; and processed bread and noodles, and prepared rice. It also provides strawberry and blueberry jams, marmalade, jelly and sweet bean, ready-to-eat curry in retort pouches, and other kinds of preserves; biscuits, cookies, chocolates, and rice-derived confectionery; and coffee and juice under the Yamazaki brand, as well as fillings of various confectionary products; and cream, curry fillings, stuffing for Chinese filled buns, croquettes, meat patty, and mayonnaise. In addition, the company is involved in logistics business; designing equipment for food manufacturing; supervision; construction contracting; office work; non-life insurance agency; cleaning of food manufacturing machinery; manufacturing and sale of cleaning agents; operation of instore baking and the convenience store business. The company was incorporated in 1948 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "山崎製パン",
+   "extract": "山崎製パン株式会社 は、東京都千代田区岩本町に本社を置く日本の製パン企業。製パン業界で日本国内最大であり、フジパングループ本社、敷島製パンとともに製パン大手3社を構成する。世界ではメキシコに本拠を置き北米・南米に展開するグルーポ・ビンボに次ぎ第2位の規模である。",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B4%8E%E8%A3%BD%E3%83%91%E3%83%B3"
+  },
+  "fetched": "2026-12-29"
+ },
+ "4733.T": {
+  "marketCap": 805894291456,
+  "trailingPE": 40.305298,
+  "forwardPE": 44.4205,
+  "priceToBook": 4.6346974,
+  "dividendYield": 1.2,
+  "returnOnEquity": 0.11773,
+  "revenueGrowth": 0.161,
+  "operatingMargins": 0.47191003,
+  "fullTimeEmployees": 1065,
+  "website": "https://www.obc.co.jp",
+  "longBusinessSummary": "OBIC Business Consultants Co., Ltd. develops and manufactures solution technologies and related products for enterprise operations in Japan. The company offers packaged software for accounting, personnel, and payroll, and related peripheral operations. It also provides cloud services. The company was incorporated in 1980 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "オービックビジネスコンサルタント",
+   "extract": "株式会社オービックビジネスコンサルタント は、東京都新宿区西新宿に本社を置く、ERPソフトウェアの開発を行う日本のIT企業。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%93%E3%83%83%E3%82%AF%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88"
+  },
+  "fetched": "2026-12-29"
+ },
+ "4072.T": {
+  "marketCap": 38633279488,
+  "trailingPE": 12.253234,
+  "forwardPE": 13.211009,
+  "priceToBook": 1.4920789,
+  "dividendYield": 2.8,
+  "returnOnEquity": 0.11054,
+  "revenueGrowth": -0.064,
+  "operatingMargins": 0.054899998,
+  "fullTimeEmployees": 1036,
+  "website": "https://www.ds-hd.co.jp",
+  "longBusinessSummary": "Densan System Holdings Co., Ltd., together with its subsidiaries, provides information and collection agency services in Japan. It offers solutions for data processing, systems integration, and software development, including integrated payment, payment acceptance, and settlement services, as well as information technology services. The company also provides cloud services; data entry works; digital and credit guarantee type payment services; payment processing system; computer system development, maintenance, operation, and quality inspection; information system planning, design, management, operation, and consulting; sales of computer-related equipment and peripherals; and worker dispatch business related to information processing. In addition, it is involved in the planning, development, operation, and sale of ASP systems for the oil sales industry; IT consulting; website design and construction; system design and construction; internet service management; internet information provision; import and sale of cybersecurity products; cybersecurity business consulting; and optical fiber, multimedia, data transfer systems. The company was formerly known as Densan System Co., Ltd. and changed its name to Densan System Holdings Co., Ltd. in July 2021. The company was founded in 1967 and is headquartered in Gifu, Japan.",
+  "wiki": {
+   "title": "電算システムホールディングス",
+   "extract": "株式会社電算システム は、岐阜県岐阜市に本社を置くシステムインテグレーター。",
+   "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E7%AE%97%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0"
+  },
+  "fetched": "2026-12-29"
+ },
+ "5946.T": {
+  "marketCap": 73613148160,
+  "trailingPE": 23.095797,
+  "forwardPE": 17.644663,
+  "priceToBook": 0.52428657,
+  "dividendYield": 2.21,
+  "returnOnEquity": 0.02316,
+  "revenueGrowth": 0.046,
+  "operatingMargins": 0.05092,
+  "fullTimeEmployees": 1166,
+  "website": "https://www.chofu.co.jp",
+  "longBusinessSummary": "Chofu Seisakusho Co., Ltd., together with its subsidiaries, manufactures and sells residential appliances under the Chofu and Sunpot brands in Japan. The company offers water heaters comprising oil water heaters, oil bath boilers, gas water heaters, gas bath boilers, electric water heaters, and EcoCute heat pump water heaters; air conditioning equipment consisting of oil stoves, gas stoves, hot water heating systems, geothermal heat pumps, and snow melting systems; and system equipment, such as system bathrooms, artificial marble bathtubs, and system kitchens. It also provides solar equipment, including solar water heaters, solar-powered hot water systems, solar underfloor ventilation fans, and solar photovoltaic and solar thermal hybrid modules; kitchen-related products; agricultural equipment; and centralized control systems. In addition, the company is involved in engineering services, such as proposing, designing, and constructing energy-efficient thermal energy supply systems; maintenance of central heating systems; installation of oil and gas equipment; maintenance of various systems; and software development and sales. It exports its products to Europe, North America, and Oceania. Chofu Seisakusho Co., Ltd. was incorporated in 1950 and is headquartered in Shimonoseki, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-29"
+ },
+ "6167.T": {
+  "marketCap": 24645425152,
+  "trailingPE": 14.833609,
+  "forwardPE": 20.50571,
+  "priceToBook": 1.171138,
+  "dividendYield": 3.14,
+  "returnOnEquity": 0.08039,
+  "revenueGrowth": 0.462,
+  "operatingMargins": 0.11185,
+  "fullTimeEmployees": 1078,
+  "website": "https://www.fujidie.co.jp",
+  "longBusinessSummary": "Fuji Die Co.,Ltd. engages in the manufacture and sale of wear-resistant tools in Japan and internationally. The company provides die and plug; rolls; motor core, power compacting, and battery-related mold; car manufacturing, kneading and extruding, cold forgiving, precise cutting, steel, ceramic, and tungsten-based alloy tool. It offers tools for drawing, extruding, and rolling processes, which are used in transportation machinery, construction materials, and infrastructure-related facilities; tools and dies for manufacturing beverage and food cans; molds for manufacturing optical elements; forging molds and tools; and high-pressure tools, as well as cemented carbide for motor lamination stamping and nano grade cemented carbide. The company was founded in 1949 and is headquartered in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-29"
+ },
+ "5018.T": {
+  "marketCap": 28336357376,
+  "trailingPE": 11.190381,
+  "forwardPE": 14.949202,
+  "priceToBook": 1.1276985,
+  "dividendYield": 1.93,
+  "returnOnEquity": 0.10965,
+  "revenueGrowth": 0.236,
+  "operatingMargins": 0.103,
+  "fullTimeEmployees": 797,
+  "website": "https://www.moresco.co.jp",
+  "longBusinessSummary": "MORESCO Corporation, together with its subsidiaries, develops, manufactures, and sells chemical products in Japan, China, Southeast/South Asia, and North America. The company offers die casting lubricants, including water-soluble minimum quantity spray type lubricant, water-soluble diluted type, powder release agent, as well as for zinc, magnesium, and squeeze and low speed processes; water soluble cutting fluids; and hot melt adhesives. It also provides radiation resistant lubricating oil and greases; and sodium, calcium, barium, synthetic sulfonates, as well as packaged rust-preventative, packaged emulsified oil, and packaged soluble oil additive; gas and water vapor transmittance measurement device; plunger lubricants; high vacuum pump oil; synthetic lubricating oils; and hard disk surface lubricant. In addition, the company offers heat transfer medium; flexible organic photovoltaics; lubricant for hot forging; fire-resistant hydraulic fluid and other products; high temperature lubricating oils and greases, such as L/LM/RX series, LE series, MO series, LS-E/R series, BS series, and High temperature greases; liquid paraffin, purified liquid paraffin, and lubricants and grease for food machinery; organic device sealant; and wastewater treatment agents and equipment comprising emulsion breaker wastewater treatment agents, coagulant treatment equipment, and UF membrane wastewater treatment equipment. Its products are used in automobiles, iron and steel, construction materials, fibers, food, packaging materials, nuclear power related, plastic, sanitary and daily goods, cosmetics/pharmaceuticals, factory and equipment related, electronic equipment and home electric appliances, aircraft, industrial machinery, wastewater treatment, and other applications. The company was formerly known as Matsumura Oil Reserch Corp. and changed its name to MORESCO Corporation in 2009. MORESCO Corporation was incorporated in 1958 and is headquartered in Kobe, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-29"
+ },
+ "4886.T": {
+  "marketCap": 64557133824,
+  "trailingPE": 12.792468,
+  "forwardPE": 13.30948,
+  "priceToBook": 0.88000005,
+  "dividendYield": 2.93,
+  "returnOnEquity": 0.069970004,
+  "revenueGrowth": 0.145,
+  "operatingMargins": 0.08285,
+  "fullTimeEmployees": 1611,
+  "website": "https://www.aska-pharma-hd.co.jp",
+  "longBusinessSummary": "ASKA Pharmaceutical Holdings Co.,Ltd., through its subsidiaries, engages in the pharmaceutical, animal health, and other businesses in Japan. The company researches, develops, manufactures, and markets pharmaceutical products in the areas of internal medicine, obstetrics and gynecology, and urology; and research, manufactures, imports, exports, and sells veterinary medicines and medical devices, feed and feed additives, reagents, agrochemicals, industrial chemicals, hygiene products, and food products and their raw materials. It is also involved in the clinical examination and biological testing activities; engages in the manufacturing, sales, import, and distribution of prescription drugs, over-the-counter drugs, health foods, and other products; and offers quasi-drugs, food supplements, and medical devices. The company was founded in 1920 and is headquartered in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-29"
+ },
+ "5959.T": {
+  "marketCap": 44472143872,
+  "trailingPE": 12.386336,
+  "forwardPE": 12.014302,
+  "priceToBook": 0.6981992,
+  "dividendYield": 3.19,
+  "returnOnEquity": 0.05919,
+  "revenueGrowth": 0.077,
+  "operatingMargins": 0.071040004,
+  "fullTimeEmployees": 966,
+  "website": "https://www.okabe.co.jp",
+  "longBusinessSummary": "Okabe Co., Ltd., together with its subsidiaries, manufactures and sells construction and civil engineering products in Japan, North America, and internationally. It offers temporary construction products, such as clamps, scaffolding, inserts for scaffolding, temporary pass, and safety products; concrete formwork products, including separator, cone, form tie, flat rib, overtightening restrainer, corner fastener, panel adjuster, slab jointer, bottom pipe supporting hook, and leakage cover; items for h-beam, sheet pile method, insulation, and other formwork; water stop/disposal products; insert and rooftop protection products; and chamfers. The company also provides rebar work products, which include joints, pile head, spacers, footing beam stand for foundation, and beam lowering stand for beam, as well as civil engineering products. Okabe Co., Ltd. was founded in 1917 and is headquartered in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-29"
+ },
+ "9332.T": {
+  "marketCap": 24117309440,
+  "trailingPE": 10.62565,
+  "forwardPE": 8.152794,
+  "priceToBook": 1.308661,
+  "dividendYield": 3.48,
+  "returnOnEquity": 0.12807,
+  "revenueGrowth": 0.059,
+  "operatingMargins": 0.03127,
+  "fullTimeEmployees": 2921,
+  "website": "https://www.nisso-hd.com",
+  "longBusinessSummary": "NISSO HOLDINGS Co., Ltd provides human resources solutions services in Japan. The company engages in the provision of General Human Resources Services for the manufacturing industry, including temporary staffing, manufacturing process outsourcing, and engineering personnel services, as well as administrative staffing and placement; and development of production management and equipment maintenance systems. It also operates facility and home care; develops contract and packaged software; constructs network systems; and offers consulting services and outsourcing business for various security services. In addition, the company offers manufacturing dispatch and contracting services; BPO; and home-based nursing care, as well as incidental or related operations services. NISSO HOLDINGS Co., Ltd was founded in 1971 and is headquartered in Yokohama, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-29"
+ },
+ "8793.T": {
+  "marketCap": 93225754624,
+  "trailingPE": 8.479561,
+  "forwardPE": 12.413893,
+  "priceToBook": 0.6814001,
+  "dividendYield": 3.48,
+  "returnOnEquity": 0.06973,
+  "revenueGrowth": 0.283,
+  "operatingMargins": 0.04862,
+  "fullTimeEmployees": 924,
+  "website": "https://www.necap.co.jp",
+  "longBusinessSummary": "NEC Capital Solutions Limited provides financial services in Japan and internationally. The company operates through four segments: Leasing Business, Finance Business, Investment Business, and Other Business. The Leasing Business segment is involved in the leasing, rental, and installment sale of information communication equipment, office equipment, and other various facilities and equipment; and sale of goods related to leasing, sale of properties due to expiration or early cancellation, maintenance services for leased equipment, etc. The Finance Business segment comprises money lending, factoring, securities investment, etc. for the purpose of receiving dividend income. The Investment Business segment engages in investment in venture companies for the purpose of receiving proceeds from the sale of securities, etc., as well as assets, real estate, and advisory businesses. The Other Business segment includes businesses in the field of energy, tourism, agriculture, healthcare, PFI/PPP business, generation and sale of solar power, and other services. The company offers financial services, such as factoring, settlement and collection agency, and receivables flow management. It serves government agencies, local governments, large corporations, and small and medium-sized enterprises. The company was formerly known as NEC Leasing Co., Ltd. and changed its name to NEC Capital Solutions Limited in November 2008. NEC Capital Solutions Limited was incorporated in 1970 and is headquartered in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-29"
  }
 }
