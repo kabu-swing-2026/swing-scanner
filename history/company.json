@@ -569,23 +569,23 @@
   "fetched": "2026-12-29"
  },
  "7181.T": {
-  "marketCap": null,
-  "trailingPE": null,
-  "forwardPE": null,
-  "priceToBook": null,
-  "dividendYield": null,
-  "returnOnEquity": null,
-  "revenueGrowth": null,
-  "operatingMargins": null,
-  "fullTimeEmployees": null,
-  "website": null,
-  "longBusinessSummary": null,
+  "marketCap": 1968491462656,
+  "trailingPE": 12.291921,
+  "forwardPE": 7.9316216,
+  "priceToBook": 0.43298537,
+  "dividendYield": 2.54,
+  "returnOnEquity": 0.03881,
+  "revenueGrowth": -0.05,
+  "operatingMargins": 0.20526,
+  "fullTimeEmployees": 18935,
+  "website": "https://www.jp-life.japanpost.jp",
+  "longBusinessSummary": "Japan Post Insurance Co., Ltd. engages in the provision of life insurance products and services in Japan. The company also offers agency services for other insurance companies, including foreign insurance companies and financial institutions; personal and asset accumulation pension insurances; and reinsurances, as well as handles the administration of postal life insurance contracts. In addition, the company is involved in the acquisition of real estate and securities, securities lending, and deposits businesses; information system design, development, maintenance, and operation contracting; and investment management business, such as investment advisory and agency business. It offers its products through directly managed sales offices and post offices to individual and corporate customers. The company was incorporated in 2006 and is headquartered in Tokyo, Japan.",
   "wiki": {
    "title": "かんぽ生命保険",
    "extract": "株式会社かんぽ生命保険 は、東京都千代田区大手町に本社を置く、日本郵政グループの生命保険会社。日本郵政の子会社。東証プライム上場企業。",
    "url": "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%82%93%E3%81%BD%E7%94%9F%E5%91%BD%E4%BF%9D%E9%99%BA"
   },
-  "fetched": "2026-11-25"
+  "fetched": "2026-12-30"
  },
  "8227.T": {
   "marketCap": 765352083456,
@@ -992,11 +992,11 @@
   "fetched": "2026-11-18"
  },
  "1814.T": {
-  "marketCap": 39330213888,
-  "trailingPE": 7.6836247,
+  "marketCap": 45209473024,
+  "trailingPE": 8.832208,
   "forwardPE": null,
-  "priceToBook": 1.4684765,
-  "dividendYield": 6.1,
+  "priceToBook": 1.687991,
+  "dividendYield": 5.32,
   "returnOnEquity": 0.20442,
   "revenueGrowth": 0.043,
   "operatingMargins": 0.07744,
@@ -1008,7 +1008,7 @@
    "extract": "大末建設株式会社（だいすえけんせつ、 は、大阪市中央区に本社を置く建設会社でゼネコン。東証プライム上場。みどり会の会員企業であり三和グループに属している。",
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9C%AB%E5%BB%BA%E8%A8%AD"
   },
-  "fetched": "2026-11-18"
+  "fetched": "2026-12-30"
  },
  "4847.T": {
   "marketCap": 40532918272,
@@ -2012,11 +2012,11 @@
   "fetched": "2026-11-26"
  },
  "8001.T": {
-  "marketCap": 15858980093952,
-  "trailingPE": 16.503222,
-  "forwardPE": 3.561883,
-  "priceToBook": 2.3364272,
-  "dividendYield": 1.94,
+  "marketCap": 16273805148160,
+  "trailingPE": 16.968504,
+  "forwardPE": 3.6623046,
+  "priceToBook": 2.4022992,
+  "dividendYield": 1.87,
   "returnOnEquity": 0.14679,
   "revenueGrowth": 0.099,
   "operatingMargins": 0.04908,
@@ -2028,7 +2028,7 @@
    "extract": "伊藤忠商事株式会社 は、大阪府大阪市北区梅田と東京都港区北青山に本社を置く大手総合商社。登記上の本店は大阪本社。",
    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E5%BF%A0%E5%95%86%E4%BA%8B"
   },
-  "fetched": "2026-11-27"
+  "fetched": "2026-12-30"
  },
  "9504.T": {
   "marketCap": 385346109440,
@@ -4626,5 +4626,88 @@
   "longBusinessSummary": "NEC Capital Solutions Limited provides financial services in Japan and internationally. The company operates through four segments: Leasing Business, Finance Business, Investment Business, and Other Business. The Leasing Business segment is involved in the leasing, rental, and installment sale of information communication equipment, office equipment, and other various facilities and equipment; and sale of goods related to leasing, sale of properties due to expiration or early cancellation, maintenance services for leased equipment, etc. The Finance Business segment comprises money lending, factoring, securities investment, etc. for the purpose of receiving dividend income. The Investment Business segment engages in investment in venture companies for the purpose of receiving proceeds from the sale of securities, etc., as well as assets, real estate, and advisory businesses. The Other Business segment includes businesses in the field of energy, tourism, agriculture, healthcare, PFI/PPP business, generation and sale of solar power, and other services. The company offers financial services, such as factoring, settlement and collection agency, and receivables flow management. It serves government agencies, local governments, large corporations, and small and medium-sized enterprises. The company was formerly known as NEC Leasing Co., Ltd. and changed its name to NEC Capital Solutions Limited in November 2008. NEC Capital Solutions Limited was incorporated in 1970 and is headquartered in Tokyo, Japan.",
   "wiki": null,
   "fetched": "2026-12-29"
+ },
+ "9602.T": {
+  "marketCap": 1551123873792,
+  "trailingPE": 40.924053,
+  "forwardPE": 7.581734,
+  "priceToBook": 2.9614089,
+  "dividendYield": 1.3,
+  "returnOnEquity": 0.07391,
+  "revenueGrowth": -0.097,
+  "operatingMargins": 0.16288,
+  "fullTimeEmployees": 4088,
+  "website": "https://toho.co.jp",
+  "longBusinessSummary": "Toho Co., Ltd., together with its subsidiaries, engages in the film business in Japan, North America, Asia, and internationally. It operates through Film Business, IP and Anime Business, Theatrical Business, Real Estate Business, and Other segments. The company is involved in the planning and production of films; utilization of rights, including video streaming; management of cinema complexes; and other video production, art production, and advertising activities. It also engages in the development, production, and rights management of TOHO animation titles, as well as licensing operations for Godzilla; production and exhibition of theatrical plays; and management of entertainment production. In addition, the company is involved in the leasing of office buildings and commercial facilities; road maintenance, repair, and cleaning; and building maintenance, including cleaning, facility management, and security for buildings. Further, it engages in distribution to movie theatres; licensing of merchandising rights; sales and merchandising activities; and operation of sports facilities. Toho Co., Ltd. was incorporated in 1932 and is headquartered in Chiyoda, Japan.",
+  "wiki": {
+   "title": "東宝",
+   "extract": "東宝株式会社 は、東京都千代田区有楽町（日比谷地区）の東宝日比谷ビルに本社を置く、映画・演劇の製作配給・興行や不動産業を行う阪急阪神東宝グループの企業。松竹・東映とともに日本の映画会社「御三家」と呼ばれ、3社の中では連結売上高は最大規模。2つの直営演劇劇場（帝国劇場・新館シアタークリエ）を保有する。",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%AE%9D"
+  },
+  "fetched": "2026-12-30"
+ },
+ "1663.T": {
+  "marketCap": 106843742208,
+  "trailingPE": 14.087483,
+  "forwardPE": 13.32445,
+  "priceToBook": 0.9537521,
+  "dividendYield": 2.88,
+  "returnOnEquity": 0.07689,
+  "revenueGrowth": 0.234,
+  "operatingMargins": 0.1144,
+  "fullTimeEmployees": 691,
+  "website": "https://www.k-and-o-energy.co.jp",
+  "longBusinessSummary": "K&O Energy Group Inc., together with its subsidiaries, engages in the development, production, supply, and sale of natural gas and iodine in Japan. It is also involved in the supply and sale of city gas, LP gas, compressed natural gas, brine water, gas equipment, and electricity; production and sale of iodine compounds; and provision of civil engineering, plumbing, well drilling, geological and water quality surveys, digging of geothermal wells, and gas fitting services. The company was incorporated in 2014 and is headquartered in Mobara, Japan.",
+  "wiki": {
+   "title": "K&Oエナジーグループ",
+   "extract": "K&Oエナジーグループ株式会社は、関東天然瓦斯開発株式会社とその子会社であった大多喜ガス株式会社が共同株式移転により設立した持株会社。天然ガスの開発・採取から小売までを一貫して提供する体制とすべく設立された。",
+   "url": "https://ja.wikipedia.org/wiki/K%26O%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97"
+  },
+  "fetched": "2026-12-30"
+ },
+ "5302.T": {
+  "marketCap": 54675841024,
+  "trailingPE": 23.54489,
+  "forwardPE": 11.477222,
+  "priceToBook": 1.0332675,
+  "dividendYield": 3.83,
+  "returnOnEquity": 0.04738,
+  "revenueGrowth": 0.013,
+  "operatingMargins": 0.14351,
+  "fullTimeEmployees": 667,
+  "website": "https://www.carbon.co.jp",
+  "longBusinessSummary": "Nippon Carbon Co., Ltd. engages in the manufacture and sale of carbon products in Japan. The company provides carbon fiber products, such as molded heat insulating materials for high temperature furnaces; CARBORON, a soft felt used in heat insulators for high temperature furnaces; C/C Composite, a lightweight carbon material used in heat resistant composite structural members, high temperature furnace materials, trays, and jigs; and CARBEST, a carbon fiber packing material. It offers specialty carbon products, including isotropic graphite; high purity treatment graphite used for manufacturing device components for silicon and compound semiconductors, and optical fibers; carbon products for mechanical components comprising bearings, vane materials, seals, packaging, rings, and mechanical seals; BESCOAT, a silicon carbide coated products; and SC CARBON sliding composites. In addition, the company offers artificial graphite electrodes for use in high power electric arc furnaces; silicon carbide continuous fibers, such as Nicalon, Hi-Nicalon, and Hi-Nicalon Type S for use as composite reinforcement in ceramic, plastic, and other materials; and lithiumion secondary batteries used for cellular and smart phones, NBPC, tablet terminals, power tools, hybrid automobiles, and electric automobiles. Further, it provides impervious graphite RESBON, a corrosion resistant material; NICABEADS, which are surface coated micro bead shape materials; and NICAFILM, a flexible graphite sheet made from natural graphite. Nippon Carbon Co., Ltd. was incorporated in 1915 and is headquartered in Chuo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-30"
+ },
+ "1301.T": {
+  "marketCap": 57778085888,
+  "trailingPE": 7.9951305,
+  "forwardPE": 16.91023,
+  "priceToBook": 0.711325,
+  "dividendYield": 3.31,
+  "returnOnEquity": 0.089779995,
+  "revenueGrowth": 0.094,
+  "operatingMargins": 0.03289,
+  "fullTimeEmployees": 2542,
+  "website": "https://www.kyokuyo.co.jp",
+  "longBusinessSummary": "Kyokuyo Co., Ltd. engages in the marine products, fresh produce, food, and logistics service businesses in Japan and internationally. It operates through Fishery Products Business, Fresh Food Business, Food Business, Logistics Services, and Other segments. The company purchases, processes, and sells seafood; processes and sells raw food products, such as sushi toppings and sashimi, fishing and farming of bonito, tuna; as well as fishing, cultivating, and breeding and purchasing. It also manufactures and sells frozen food for commercial use, frozen food for retail use, seafood delicacies; and canned food products. In addition, the company is involved in refrigerated warehouse operations; and is involved in the insurance agency business. Kyokuyo Co., Ltd. was incorporated in 1937 and is headquartered in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-30"
+ },
+ "3633.T": {
+  "marketCap": 12324495360,
+  "trailingPE": 8.630468,
+  "forwardPE": 22.306255,
+  "priceToBook": 3.4677818,
+  "dividendYield": 13.36,
+  "returnOnEquity": 0.45712003,
+  "revenueGrowth": 0.014,
+  "operatingMargins": 0.088520005,
+  "fullTimeEmployees": 307,
+  "website": "https://pepabo.com",
+  "longBusinessSummary": "GMO Pepabo, Inc. provides internet services in Japan. It operates through Domain and Hosting Business, EC Support Business, Handmade Business, Financial Support Business, and Others segments. The Domain and Hosting Business segment offers Lollipop, a rental server for website operations; Hetemur, a high-speed all-SSD rental server; Muumuu domain acquisition service; Goope website creation service; Suzuri Album, an album/photo sharing service; and Osaipo, an online wallet payment service. The E-commerce Support Business segment provides Color Me Shop, an e-commerce website construction service; Color Me Repeat, a repeat mail order service; and SUZURI, an e-commerce platform for creation and sale of original goods. The Handmade Business segment offers minne, an online handmade goods marketplace. The Financial Support Business segment provides FREENANCE, a factoring service for freelancers. The Others segment offers GMO Renshu, a contact and collection service for teams and classrooms; and GMO Soku-Res AI, an implementation support service; Alive Studio, delivers screen design service; and Metaverse utilization package, supporting creators and track record in producing and selling in-house events and 3D content to support companies and local governments. The company was formerly known as Paperboy&Co., Inc. and changed its name to GMO Pepabo, Inc. in April 2014. The company was founded in 2003 and is headquartered in Tokyo, Japan. GMO Pepabo, Inc. operates as a subsidiary of GMO internet group, Inc.",
+  "wiki": null,
+  "fetched": "2026-12-30"
  }
 }
