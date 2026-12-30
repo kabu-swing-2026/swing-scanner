@@ -4666,19 +4666,23 @@
   "fetched": "2026-12-30"
  },
  "5302.T": {
-  "marketCap": 54675841024,
-  "trailingPE": 23.54489,
-  "forwardPE": 11.477222,
-  "priceToBook": 1.0332675,
-  "dividendYield": 3.83,
+  "marketCap": 54254448640,
+  "trailingPE": 23.363426,
+  "forwardPE": 11.388765,
+  "priceToBook": 1.025304,
+  "dividendYield": 3.85,
   "returnOnEquity": 0.04738,
   "revenueGrowth": 0.013,
   "operatingMargins": 0.14351,
   "fullTimeEmployees": 667,
   "website": "https://www.carbon.co.jp",
   "longBusinessSummary": "Nippon Carbon Co., Ltd. engages in the manufacture and sale of carbon products in Japan. The company provides carbon fiber products, such as molded heat insulating materials for high temperature furnaces; CARBORON, a soft felt used in heat insulators for high temperature furnaces; C/C Composite, a lightweight carbon material used in heat resistant composite structural members, high temperature furnace materials, trays, and jigs; and CARBEST, a carbon fiber packing material. It offers specialty carbon products, including isotropic graphite; high purity treatment graphite used for manufacturing device components for silicon and compound semiconductors, and optical fibers; carbon products for mechanical components comprising bearings, vane materials, seals, packaging, rings, and mechanical seals; BESCOAT, a silicon carbide coated products; and SC CARBON sliding composites. In addition, the company offers artificial graphite electrodes for use in high power electric arc furnaces; silicon carbide continuous fibers, such as Nicalon, Hi-Nicalon, and Hi-Nicalon Type S for use as composite reinforcement in ceramic, plastic, and other materials; and lithiumion secondary batteries used for cellular and smart phones, NBPC, tablet terminals, power tools, hybrid automobiles, and electric automobiles. Further, it provides impervious graphite RESBON, a corrosion resistant material; NICABEADS, which are surface coated micro bead shape materials; and NICAFILM, a flexible graphite sheet made from natural graphite. Nippon Carbon Co., Ltd. was incorporated in 1915 and is headquartered in Chuo, Japan.",
-  "wiki": null,
-  "fetched": "2026-12-30"
+  "wiki": {
+   "title": "日本カーボン",
+   "extract": "日本カーボン株式会社 は、東京都中央区に本社を置く炭素製品の大手メーカーである。JPX日経中小型株指数の構成銘柄の一つ。",
+   "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%AB%E3%83%BC%E3%83%9C%E3%83%B3"
+  },
+  "fetched": "2026-12-31"
  },
  "1301.T": {
   "marketCap": 57778085888,
@@ -4709,5 +4713,141 @@
   "longBusinessSummary": "GMO Pepabo, Inc. provides internet services in Japan. It operates through Domain and Hosting Business, EC Support Business, Handmade Business, Financial Support Business, and Others segments. The Domain and Hosting Business segment offers Lollipop, a rental server for website operations; Hetemur, a high-speed all-SSD rental server; Muumuu domain acquisition service; Goope website creation service; Suzuri Album, an album/photo sharing service; and Osaipo, an online wallet payment service. The E-commerce Support Business segment provides Color Me Shop, an e-commerce website construction service; Color Me Repeat, a repeat mail order service; and SUZURI, an e-commerce platform for creation and sale of original goods. The Handmade Business segment offers minne, an online handmade goods marketplace. The Financial Support Business segment provides FREENANCE, a factoring service for freelancers. The Others segment offers GMO Renshu, a contact and collection service for teams and classrooms; and GMO Soku-Res AI, an implementation support service; Alive Studio, delivers screen design service; and Metaverse utilization package, supporting creators and track record in producing and selling in-house events and 3D content to support companies and local governments. The company was formerly known as Paperboy&Co., Inc. and changed its name to GMO Pepabo, Inc. in April 2014. The company was founded in 2003 and is headquartered in Tokyo, Japan. GMO Pepabo, Inc. operates as a subsidiary of GMO internet group, Inc.",
   "wiki": null,
   "fetched": "2026-12-30"
+ },
+ "6586.T": {
+  "marketCap": 1361173676032,
+  "trailingPE": 15.840376,
+  "forwardPE": 21.632055,
+  "priceToBook": 1.3669302,
+  "dividendYield": 3.9,
+  "returnOnEquity": 0.09012,
+  "revenueGrowth": 0.085,
+  "operatingMargins": 0.14319,
+  "fullTimeEmployees": 18071,
+  "website": "https://www.makita.co.jp",
+  "longBusinessSummary": "Makita Corporation engages in the production and sales of electric power tools, pneumatic tools, and gardening and household equipment in Japan, Europe, North America, Asia, Central and South America, Oceania, The Middle East, and Africa. The company offers construction and building tools, such as cordless impact driver, cordless circular saw, cordless belt sander, cordless multi tool, cordless impact wrench, and cordless framing nailer. It also provides gardening tools, including cordless pruning saw, cordless pole hedge trimmer, cordless edger, cordless blower, cordless scarifier, and cordless pole saw. In addition, the company offers cleaning tools, including cordless vacuum sweeper, cordless cleaner, cordless pressure washer, cordless polisher scrubber, as well as cordless cooler & warmer box, cordless job site speaker, and cordless bar light. Further, it provides parts, repairs, and accessories. The company was formerly known as Makita Electric Works, Ltd. and changed its name to Makita Corporation in April 1991. Makita Corporation was founded in 1915 and is headquartered in Anjo, Japan.",
+  "wiki": {
+   "title": "マキタ",
+   "extract": "株式会社マキタ は、愛知県安城市に本社を置く日本の大手総合電動工具メーカーである。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%AD%E3%82%BF"
+  },
+  "fetched": "2026-12-31"
+ },
+ "3050.T": {
+  "marketCap": 238566916096,
+  "trailingPE": 14.238438,
+  "forwardPE": 11.787671,
+  "priceToBook": 0.8076536,
+  "dividendYield": 2.77,
+  "returnOnEquity": 0.05843,
+  "revenueGrowth": 0.073,
+  "operatingMargins": 0.0553,
+  "fullTimeEmployees": 4982,
+  "website": "https://www.dcm-hc.co.jp",
+  "longBusinessSummary": "DCM Holdings Co., Ltd. engages in the home improvement and e-commerce businesses in Japan. It operates specialty shops that sell gardening supplies, heavy machinery, agricultural equipment, outdoor materials, and plants; work supplies, hardware, tools, paints, repairs, woods, and construction materials; car supplies, sports, toys, bicycles, leisure, and pet supplies; daily necessities, stationery, healthcare and beauty products, and food products; interior, bedding, furniture and storage, dining and kitchen, and bath and toiletries; and home appliances, heating and cooling, electrical materials and lighting, AV information and housing equipment, and exteriors. The company is also involved in the insurance agency business, residential building construction, and wholesale of consumer electronics and camera products under the MAXZEN brand. DCM Holdings Co., Ltd. was incorporated in 2006 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "DCMホールディングス",
+   "extract": "DCMホールディングス株式会社 は大手ホームセンター（HC）のDCMなどを傘下に持つ、DCMグループの持株会社。",
+   "url": "https://ja.wikipedia.org/wiki/DCM%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
+  },
+  "fetched": "2026-12-31"
+ },
+ "9743.T": {
+  "marketCap": 71941193728,
+  "trailingPE": 16.215103,
+  "forwardPE": 21.155914,
+  "priceToBook": 2.0566103,
+  "dividendYield": 4.72,
+  "returnOnEquity": 0.12968999,
+  "revenueGrowth": -0.063,
+  "operatingMargins": 0.053639997,
+  "fullTimeEmployees": 1579,
+  "website": "https://www.tanseisha.co.jp",
+  "longBusinessSummary": "Tanseisha Co., Ltd. engages in the research, planning, design, layout, production, construction, and operation of commercial, public, hospitality, event, and business and cultural spaces in Japan. The company's research and planning services comprise consulting, research and analysis, planning, coordination, branding, and project management; and design and layout services comprising design concept, basic layout, and execution design, as well as the proposal for creative media spaces. Its production and construction services comprising design supervision, production and construction, and technical direction for chain stores, such as fashion and fast-food stores, and multimedia spaces; and operation services, which include operational planning and maintenance, and promotional planning, as well as assessment, inspection, and effectiveness measurement. In addition, the company engages in rental and sales of office equipment, human resources support, website utilization, advertising, and information provision services. Tanseisha Co., Ltd. was founded in 1946 and is headquartered in Tokyo, Japan.",
+  "wiki": {
+   "title": "丹青社",
+   "extract": "株式会社丹青社 は、東京都港区に本社を置く商業施設・展示施設の内装・展示物等の製作を行う会社。",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E9%9D%92%E7%A4%BE"
+  },
+  "fetched": "2026-12-31"
+ },
+ "4481.T": {
+  "marketCap": 65065578496,
+  "trailingPE": 15.689964,
+  "forwardPE": 16.332575,
+  "priceToBook": 4.454705,
+  "dividendYield": 3.57,
+  "returnOnEquity": 0.28636998,
+  "revenueGrowth": 0.093,
+  "operatingMargins": 0.25496,
+  "fullTimeEmployees": 1332,
+  "website": "https://www.basenet.co.jp",
+  "longBusinessSummary": "Base Co., Ltd., together with its subsidiaries, engages in the computer software development and related work in Japan. It provides services in the areas of system integration, ERP solutions, and ICT solutions. Base Co., Ltd. was incorporated in 1997 and is based in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-31"
+ },
+ "8125.T": {
+  "marketCap": 100837277696,
+  "trailingPE": 30.241575,
+  "forwardPE": 19.556414,
+  "priceToBook": 1.0304344,
+  "dividendYield": 4.95,
+  "returnOnEquity": 0.034649998,
+  "revenueGrowth": 0.12,
+  "operatingMargins": 0.055419996,
+  "fullTimeEmployees": 2160,
+  "website": "https://www.wakita.co.jp",
+  "longBusinessSummary": "Wakita & Co.,LTD., engages in the construction equipment, trading, and real estate businesses in Japan and internationally. The company rents generators, welders, and compressors; cars and vehicle machines; road compaction machines; concrete equipment, light machinery tools, earthmoving and heavy machinery, and machines for soil improvement and foundation construction; submersible pumps and water treatment equipment; and small lifting, carrying, and house equipment. It also provides storage batteries, welding and washing machines, floodlights and LED floodlights, blowers, plate compactors, blades, portable band saws, vacuum and compact cleaners, evaporative and spot coolers, brush cutters, trucks, oil-fired portable heaters, and small snow blowers. In addition, the company offers pile construction management systems; and used construction machines. Further, the company engages in the sale of karaoke-related video and audio equipment; and sale and rental of nursing care products and equipment. Additionally, it engages in rental office buildings and rental apartments, hotel management, and condominium sales businesses; sale, leasing, import, and export of cargo handling equipment; sale and rental of outdoor toilet units; crane lifting business; and sale and rental of surveying equipment. Wakita & Co.,LTD. was incorporated in 1949 and is headquartered in Osaka, Japan.",
+  "wiki": {
+   "title": "ワキタ",
+   "extract": "株式会社ワキタ は、大阪府大阪市西区江戸堀に本社を置く土木・建築機械のリースならびに各種店舗の企画・開発ほか不動産事業などをおこなう専門商社である。みどり会の会員企業であり三和グループに属している。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AF%E3%82%AD%E3%82%BF"
+  },
+  "fetched": "2026-12-31"
+ },
+ "3486.T": {
+  "marketCap": 31166377984,
+  "trailingPE": 10.886383,
+  "forwardPE": null,
+  "priceToBook": 1.9993829,
+  "dividendYield": 5.12,
+  "returnOnEquity": 0.1924,
+  "revenueGrowth": -0.323,
+  "operatingMargins": 0.091359995,
+  "fullTimeEmployees": 155,
+  "website": "https://www.global-link-m.com",
+  "longBusinessSummary": "Global Link Management Inc. operates as a real estate solution company in Japan. The company engages in investment, design, development, sales, and management of mansions. The company is also involved in management of properties and rental management business. It engages in real estate building, land planning, revitalization and development business. The company constructs hotels, office buildings, and commercial facilities. Global Link Management Inc. was incorporated in 2005 and is based in Tokyo, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-31"
+ },
+ "2429.T": {
+  "marketCap": 52933910528,
+  "trailingPE": 7.9871097,
+  "forwardPE": 8.384121,
+  "priceToBook": 1.0287498,
+  "dividendYield": 9.52,
+  "returnOnEquity": 0.13897,
+  "revenueGrowth": 0.43,
+  "operatingMargins": 0.03556,
+  "fullTimeEmployees": 60880,
+  "website": "https://www.world-hd.co.jp",
+  "longBusinessSummary": "World Holdings Co., Ltd. engages in human resources and education, information and telecommunications, real estate, and agricultural park businesses in Japan. The company offers subcontracting, business process outsourcing, temporary staffing services, research and development, manufacturing, electromechanical design development, information technology system design development, and medical and biotechnology research and development services. It is also involved in the planning, development, and sale of condominiums; renovation of condominiums and detached houses; rental property brokerage and real estate brokerage businesses; development, manufacturing, sale, and rental of prefabricated houses; real estate fund management; and the management and collection of receivables. In addition, the company engages in the operation of mobile phone stores and call centers; management of agricultural parks; electronics manufacturing services; power supply businesses; and electronic device repair services. The company was formerly known as WORLD INTEC Co., Ltd. The company was incorporated in 1993 and is headquartered in Fukuoka City, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-31"
+ },
+ "1930.T": {
+  "marketCap": 48624107520,
+  "trailingPE": 9.169694,
+  "forwardPE": null,
+  "priceToBook": 1.0109593,
+  "dividendYield": 2.68,
+  "returnOnEquity": 0.11391,
+  "revenueGrowth": 0.295,
+  "operatingMargins": 0.10308,
+  "fullTimeEmployees": 1354,
+  "website": "https://www.rikudenko.co.jp",
+  "longBusinessSummary": "Hokuriku Electrical Construction Co.,Ltd. engages in the construction business in Japan. The company is involved in electrical contracting, telecommunications, ventilating and air conditioning, plumbing, firefighting facilities, pipework construction, civil engineering work, and steel structure works. It also provides businesses related to electrical, steam, and other energy. In addition, the company sells, leases, and manages real estate properties. Hokuriku Electrical Construction Co.,Ltd. was incorporated in 1944 and is headquartered in Toyama, Japan.",
+  "wiki": null,
+  "fetched": "2026-12-31"
  }
 }
