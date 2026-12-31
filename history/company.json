@@ -95,23 +95,23 @@
   "fetched": "2026-11-13"
  },
  "7453.T": {
-  "marketCap": 2571332222976,
-  "trailingPE": 33.676308,
-  "forwardPE": 30.757507,
-  "priceToBook": 6.2592225,
-  "dividendYield": 0.8,
-  "returnOnEquity": 0.2061,
-  "revenueGrowth": 0.203,
-  "operatingMargins": 0.111999996,
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
   "fullTimeEmployees": null,
-  "website": "https://ryohin-keikaku.jp",
-  "longBusinessSummary": "Ryohin Keikaku Co., Ltd. engages in the retail of household goods, and food items in Japan and internationally. The company conducts programs regarding disaster prevention into daily life using familiar daily products and initiatives with developing countries; engages in video production, home sales, renewable energy business, and product development and production management. It also engages in the sales of mobile; sells native products through online stores; farmland and mountain foothills conservation; production, consulting, and design of residential, offices, and public spaces; design of office fixtures and related products; construction of large-scale wooden structures; distributes and sells vegetables; and sales of detached houses and apartment renovations. In addition, it operates MUJI to GO offers travel products; MUJI and ReMUJI sells reuse and recycling of some products; MUJI STAY, an accommodation service under MUJI HOTEL, MUJI BASE, MUJI room, and MUJI Camp names; MUJI 500 offers fundamental and daily life product shop dedicated mainly to products priced at 500 yen or less; Café&Meal provides meals, desserts, and drinks; IDÉE, an interior brand offers furniture and accessories, textiles and green products, vintage items, music, and books; healthcare center; develops school gardens into plots to lease as a space for huts with vegetable gardens unders MUJI HUT name; operates campsites; and MUJI HOUSE, one room space solution. Ryohin Keikaku Co., Ltd. was incorporated in 1979 and is headquartered in Tokyo, Japan.",
+  "website": null,
+  "longBusinessSummary": null,
   "wiki": {
    "title": "良品計画",
    "extract": "株式会社良品計画 は、無印良品やMUJIブランドの小売店舗・商品開発と製造・販売を展開する製造小売企業である。",
    "url": "https://ja.wikipedia.org/wiki/%E8%89%AF%E5%93%81%E8%A8%88%E7%94%BB"
   },
-  "fetched": "2026-11-13"
+  "fetched": "2027-01-01"
  },
  "6988.T": {
   "marketCap": 2357462564864,
@@ -973,23 +973,23 @@
   "fetched": "2026-11-18"
  },
  "9075.T": {
-  "marketCap": 231765131264,
-  "trailingPE": 13.758782,
-  "forwardPE": 24.267904,
-  "priceToBook": 0.8104102,
-  "dividendYield": 1.57,
-  "returnOnEquity": 0.06266,
-  "revenueGrowth": 0.075,
-  "operatingMargins": 0.03802,
-  "fullTimeEmployees": 22501,
-  "website": "https://www.fukutsu.co.jp",
-  "longBusinessSummary": "Fukuyama Transporting Co., Ltd. operates as a logistics company primarily in Japan. It operates through Transporting, Chartered Transportation Services, Logistics, and International Operations segments. The company offers freight transportation services using approximately 16,000 vehicles, such as tractors, trailers, and large and small trucks, as well as sea, rail, and air. It also provides warehousing, packaging, and port operation services; customs clearance and freight handling; security; staffing; and vehicle maintenance services. In addition, the company offers insurance and travel agency and real estate rental services, as well as operates convenience stores. Further, it engages in sports and recreational facilities management; industrial and household waste collection and disposal; printing; agency for liability insurance; life insurance sales promotion; and product sale and sale on consignment businesses. The company was incorporated in 1948 and is headquartered in Fukuyama, Japan.",
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
   "wiki": {
    "title": "福山通運",
    "extract": "福山通運株式会社 は、広島県福山市東深津町に本社を置く大手運送会社。東京証券取引所プライム市場上場。",
    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B1%B1%E9%80%9A%E9%81%8B"
   },
-  "fetched": "2026-11-18"
+  "fetched": "2027-01-01"
  },
  "1814.T": {
   "marketCap": 45209473024,
@@ -1634,7 +1634,7 @@
    "extract": "日本製鉄株式会社 は、東京都千代田区丸の内に本社を置く、日本最大手の鉄鋼メーカー（高炉メーカー）。また日本製鉄グループ全体の事業持株会社である。日経平均株価およびTOPIX Large70、JPX日経インデックス400の構成銘柄の一つ。キャッチコピーは「世界は鉄でできている。」",
    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E8%A3%BD%E9%89%84"
   },
-  "fetched": "2026-11-25"
+  "fetched": "2027-01-01"
  },
  "3382.T": {
   "marketCap": 5123609198592,
@@ -2301,7 +2301,7 @@
    "extract": "株式会社ブリヂストン は、東京都中央区京橋に本社を置く日本のタイヤメーカー。石橋正二郎 によって創設された。日経平均株価およびTOPIX Large70、JPX日経インデックス400の構成銘柄の一つ。",
    "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AA%E3%83%82%E3%82%B9%E3%83%88%E3%83%B3"
   },
-  "fetched": "2026-12-01"
+  "fetched": "2027-01-01"
  },
  "9020.T": {
   "marketCap": null,
@@ -2320,7 +2320,7 @@
    "extract": "東日本旅客鉄道株式会社 は、東日本を中心として旅客鉄道等を運営する日本の鉄道事業者。JRグループの旅客鉄道会社の一つ。通称はJR東日本（ジェイアールひがしにほん）、英語略称はJR East。きっぷの地紋には「E」と記されている。コーポレートカラーは緑色。本社は東京都渋谷区。東京証券取引所プライム市場上場企業。日経平均株価およびTOPIX Large70の構成銘柄の一つ。",
    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%97%A5%E6%9C%AC%E6%97%85%E5%AE%A2%E9%89%84%E9%81%93"
   },
-  "fetched": "2026-12-01"
+  "fetched": "2027-01-01"
  },
  "9022.T": {
   "marketCap": null,
@@ -2339,7 +2339,7 @@
    "extract": "東海旅客鉄道株式会社 は、東海地方を中心として旅客鉄道等を運営する日本の鉄道事業者。JRグループの旅客鉄道会社の一つ。通称はJR東海（ジェイアールとうかい）、英語略称はJR Central。コーポレートカラーはオレンジ色。本社は愛知県名古屋市（JRセントラルタワーズ）と東京都港区（JR東海品川ビル）。東京証券取引所プライム市場・名古屋証券取引所プレミア市場上場企業。日経平均株価およびTOPIX Large70、JPX日経インデックス400の構成銘柄の一つ。",
    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%B5%B7%E6%97%85%E5%AE%A2%E9%89%84%E9%81%93"
   },
-  "fetched": "2026-12-01"
+  "fetched": "2027-01-01"
  },
  "2502.T": {
   "marketCap": null,
@@ -4849,5 +4849,148 @@
   "longBusinessSummary": "Hokuriku Electrical Construction Co.,Ltd. engages in the construction business in Japan. The company is involved in electrical contracting, telecommunications, ventilating and air conditioning, plumbing, firefighting facilities, pipework construction, civil engineering work, and steel structure works. It also provides businesses related to electrical, steam, and other energy. In addition, the company sells, leases, and manages real estate properties. Hokuriku Electrical Construction Co.,Ltd. was incorporated in 1944 and is headquartered in Toyama, Japan.",
   "wiki": null,
   "fetched": "2026-12-31"
+ },
+ "8058.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "三菱商事",
+   "extract": "三菱商事株式会社 は、東京都千代田区丸の内に本社を置く三菱グループの大手総合商社。日経平均株価および読売株価指数、TOPIX Core30、JPX日経インデックス400の構成銘柄の一つ。　",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%8F%B1%E5%95%86%E4%BA%8B"
+  },
+  "fetched": "2027-01-01"
+ },
+ "4746.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": {
+   "title": "東計電算",
+   "extract": "株式会社東計電算（とうけいでんさん）は、神奈川県川崎市中原区に本社を置く独立系のシステムインテグレーター。業種別・業務別の情報システム提供やデータセンターサービス等を行っている。",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E8%A8%88%E9%9B%BB%E7%AE%97"
+  },
+  "fetched": "2027-01-01"
+ },
+ "3569.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": null,
+  "fetched": "2027-01-01"
+ },
+ "1871.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": null,
+  "fetched": "2027-01-01"
+ },
+ "2918.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": null,
+  "fetched": "2027-01-01"
+ },
+ "4377.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": null,
+  "fetched": "2027-01-01"
+ },
+ "3321.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": null,
+  "fetched": "2027-01-01"
+ },
+ "4992.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": null,
+  "fetched": "2027-01-01"
+ },
+ "3678.T": {
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
+  "wiki": null,
+  "fetched": "2027-01-01"
  }
 }
