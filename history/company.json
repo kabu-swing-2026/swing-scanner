@@ -2509,23 +2509,23 @@
   "fetched": "2026-12-02"
  },
  "6758.T": {
-  "marketCap": 25288792604672,
-  "trailingPE": 20.559109,
-  "forwardPE": 23.684498,
-  "priceToBook": 2.9635084,
-  "dividendYield": 0.81,
-  "returnOnEquity": 0.15049,
-  "revenueGrowth": 0.103,
-  "operatingMargins": 0.15024,
-  "fullTimeEmployees": 94900,
-  "website": "https://www.sony.com",
-  "longBusinessSummary": "Sony Group Corporation develops, designs, produces, manufactures, supplies, and sells electronic equipment, instruments, and devices for consumer, professional, and industrial use in Japan, the United States, Europe, China, the Asia-Pacific, and internationally. The company operates through Game & Network Services, Music, Pictures, Entertainment Technology & Services, and Imaging & Sensing Solutions. It develops, designs, produces, manufactures, provides, and sells smartphones and image sensors; plans, produces, manufactures, and sells music software, performances and merchandise, song lyrics and music management, licensing, animation works, and game applications. The company is also involved in the production, acquisition, sale, and distribution of motion pictures and television programs; operates television networks and direct-to-consumer distribution services; insurance business, including life insurance and non-life insurance; internet banking; production and sale of digital software add-on content; manufacturing and sales of home video game consoles; and interchangeable lens, projectors, and medical equipment. It has a strategic partnership with TCL Electronics Holdings Limited in the home entertainment sector; and a non-binding memorandum of understanding with Taiwan Semiconductor Manufacturing Company Limited for a strategic partnership regarding the development and manufacturing of image sensors. The company was formerly known as Sony Corporation and changed its name to Sony Group Corporation in April 2021. Sony Group Corporation was incorporated in 1946 and is headquartered in Tokyo, Japan.",
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
   "wiki": {
    "title": "ソニーグループ",
    "extract": "ソニーグループ株式会社 は、ソニー株式会社などを傘下に持つ持株会社。テクノロジーとエンターテインメントを中心として世界的に事業を展開する日本の多国籍コングロマリット企業である。東京都港区港南（品川駅前）のソニーシティに本社を置く。",
    "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%8B%E3%83%BC%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97"
   },
-  "fetched": "2026-12-03"
+  "fetched": "2027-01-02"
  },
  "9064.T": {
   "marketCap": 729076465664,
@@ -4772,19 +4772,19 @@
   "fetched": "2026-12-31"
  },
  "4481.T": {
-  "marketCap": 65065578496,
-  "trailingPE": 15.689964,
-  "forwardPE": 16.332575,
-  "priceToBook": 4.454705,
-  "dividendYield": 3.57,
-  "returnOnEquity": 0.28636998,
-  "revenueGrowth": 0.093,
-  "operatingMargins": 0.25496,
-  "fullTimeEmployees": 1332,
-  "website": "https://www.basenet.co.jp",
-  "longBusinessSummary": "Base Co., Ltd., together with its subsidiaries, engages in the computer software development and related work in Japan. It provides services in the areas of system integration, ERP solutions, and ICT solutions. Base Co., Ltd. was incorporated in 1997 and is based in Tokyo, Japan.",
+  "marketCap": null,
+  "trailingPE": null,
+  "forwardPE": null,
+  "priceToBook": null,
+  "dividendYield": null,
+  "returnOnEquity": null,
+  "revenueGrowth": null,
+  "operatingMargins": null,
+  "fullTimeEmployees": null,
+  "website": null,
+  "longBusinessSummary": null,
   "wiki": null,
-  "fetched": "2026-12-31"
+  "fetched": "2027-01-02"
  },
  "8125.T": {
   "marketCap": 100837277696,
@@ -4900,8 +4900,12 @@
   "fullTimeEmployees": null,
   "website": null,
   "longBusinessSummary": null,
-  "wiki": null,
-  "fetched": "2027-01-01"
+  "wiki": {
+   "title": "セーレン",
+   "extract": "セーレン株式会社 は、福井県福井市に本社を置く日本の繊維メーカーである。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%BC%E3%83%AC%E3%83%B3"
+  },
+  "fetched": "2027-01-02"
  },
  "1871.T": {
   "marketCap": null,
@@ -4915,8 +4919,12 @@
   "fullTimeEmployees": null,
   "website": null,
   "longBusinessSummary": null,
-  "wiki": null,
-  "fetched": "2027-01-01"
+  "wiki": {
+   "title": "ピーエス・コンストラクション",
+   "extract": "ピーエス・コンストラクション株式会社 は、大成建設のグループ会社（ゼネコン）である。かつてはUBE三菱セメントの関連会社で、太平洋セメントとも関係が深かった。JPX日経中小型株指数の構成銘柄の一つ。旧社名は株式会社ピーエス三菱。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%83%BC%E3%82%A8%E3%82%B9%E3%83%BB%E3%82%B3%E3%83%B3%E3%82%B9%E3%83%88%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3"
+  },
+  "fetched": "2027-01-02"
  },
  "2918.T": {
   "marketCap": null,
@@ -4930,8 +4938,12 @@
   "fullTimeEmployees": null,
   "website": null,
   "longBusinessSummary": null,
-  "wiki": null,
-  "fetched": "2027-01-01"
+  "wiki": {
+   "title": "わらべや日洋ホールディングス",
+   "extract": "わらべや日洋ホールディングス株式会社 は、東京都新宿区に本社を置く日本の食品加工企業グループの持株会社。子会社のわらべや日洋食品株式会社、わらべや北海道株式会社、わらべや中部株式会社、わらべや関西株式会社、わらべやデリカ株式会社にて、主にセブン-イレブン向けに弁当・サンドイッチ・惣菜などの中食（なかしょく）製品を製造販売しており、一日最大300万食を生産している。本項ではグループ企業全体について記述する。",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%8F%E3%82%89%E3%81%B9%E3%82%84%E6%97%A5%E6%B4%8B%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
+  },
+  "fetched": "2027-01-02"
  },
  "4377.T": {
   "marketCap": null,
@@ -4946,7 +4958,7 @@
   "website": null,
   "longBusinessSummary": null,
   "wiki": null,
-  "fetched": "2027-01-01"
+  "fetched": "2027-01-02"
  },
  "3321.T": {
   "marketCap": null,
